@@ -36,7 +36,8 @@ fi
 
 read -rp "¿Proteger la web con usuario y contraseña hasta que la revise el abogado? (s/n): " PRIVADA
 
-# 3. Puerto libre
+# 3. Puerto libre (primero paro la versión anterior de Sin Bando, si la hay)
+command -v pm2 >/dev/null && pm2 delete sinbando >/dev/null 2>&1 || true
 PUERTO=3010
 while ss -ltn "( sport = :$PUERTO )" | grep -q ":$PUERTO"; do PUERTO=$((PUERTO + 1)); done
 ok "Usaré el puerto interno $PUERTO."
@@ -52,6 +53,9 @@ PORT=$PUERTO
 EOF
   chmod 600 .env.production
   ok "Creado .env.production (sin Supabase de momento)."
+else
+  sed -i "s|^NEXT_PUBLIC_SITE_URL=.*|NEXT_PUBLIC_SITE_URL=https://$DOMINIO|; s|^PORT=.*|PORT=$PUERTO|" .env.production
+  ok "Actualizado .env.production con el dominio y el puerto."
 fi
 
 # 5. Instalar y compilar
@@ -65,7 +69,8 @@ if ! command -v pm2 >/dev/null; then
   sudo npm install -g pm2
 fi
 pm2 delete sinbando >/dev/null 2>&1 || true
-PORT=$PUERTO pm2 start npm --name sinbando --cwd "$DIR" -- start -- -p "$PUERTO"
+# Solo escucha en 127.0.0.1: desde fuera únicamente se entra por nginx
+PORT=$PUERTO pm2 start npm --name sinbando --cwd "$DIR" -- start -- -p "$PUERTO" -H 127.0.0.1
 pm2 save
 ok "La web está arrancada en el puerto $PUERTO."
 
