@@ -1,0 +1,40 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Sello } from "@/components/Sello";
+import { VideoVertical } from "@/components/VideoVertical";
+import { nombresPartidos, todosLosCasos } from "@/lib/consultas";
+import { videoDeCaso } from "@/lib/videos";
+
+export const metadata: Metadata = {
+  title: "Vídeos",
+  description: "Cada caso explicado en menos de un minuto, con su estado judicial.",
+};
+
+export default function Videos() {
+  const casos = todosLosCasos()
+    .map((c) => ({ caso: c, video: videoDeCaso(c.slug) }))
+    .filter((x) => x.video);
+
+  return (
+    <div className="contenedor pagina">
+      <header className="pagina-cabeza">
+        <h1>Vídeos</h1>
+        <p>Cada caso explicado en menos de un minuto. Debajo de cada vídeo tienes la ficha completa con los documentos.</p>
+      </header>
+      <ul className="galeria-videos">
+        {casos.map(({ caso, video }) => (
+          <li key={caso.slug}>
+            <VideoVertical mp4={video!.mp4} poster={video!.poster} titulo={caso.titulo} />
+            <div className="galeria-texto">
+              <Sello estado={caso.estado} />
+              <h2>
+                <Link href={`/casos/${caso.slug}`}>{caso.titulo}</Link>
+              </h2>
+              <p>{nombresPartidos(caso.partidos)}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}

@@ -5,6 +5,8 @@ import { GraficoDeuda } from "@/components/GraficoDeuda";
 import { Hemiciclo, LeyendaEscanos } from "@/components/Hemiciclo";
 import { Sello } from "@/components/Sello";
 import { TarjetaCaso } from "@/components/TarjetaCaso";
+import { VideoVertical } from "@/components/VideoVertical";
+import { videoDeCaso } from "@/lib/videos";
 import { TiraEstados } from "@/components/BarraEstados";
 import {
   estadosPorPartido,
@@ -26,6 +28,11 @@ export default function Portada() {
   // En la hoja del expediente: un caso de cada estado distinto, para que se vea la variedad
   const vistos = new Set<string>();
   const portadaCasos = casos.filter((c) => (vistos.has(c.estado) ? false : vistos.add(c.estado))).slice(0, 6);
+  const conVideo = [...casos]
+    .sort((a, b) => b.actualizado.localeCompare(a.actualizado) || a.titulo.localeCompare(b.titulo, "es"))
+    .map((c) => ({ caso: c, video: videoDeCaso(c.slug) }))
+    .filter((x) => x.video)
+    .slice(0, 4);
   const destacados = [...casos].sort((a, b) => b.actualizado.localeCompare(a.actualizado)).slice(0, 6);
 
   return (
@@ -113,6 +120,34 @@ export default function Portada() {
           </ul>
         </div>
       </section>
+
+      {conVideo.length > 0 && (
+        <section className="seccion seccion-gris" aria-labelledby="titulo-videos">
+          <div className="contenedor">
+            <div className="seccion-cabeza revelar">
+              <div>
+                <h2 id="titulo-videos">Cada caso en menos de un minuto</h2>
+                <p>Vídeos cortos con lo esencial: qué pasó, quién está implicado y en qué punto está.</p>
+              </div>
+              <Link className="enlace-flecha" href="/videos">
+                Todos los vídeos
+              </Link>
+            </div>
+            <ul className="galeria-videos galeria-portada">
+              {conVideo.map(({ caso, video }) => (
+                <li key={caso.slug}>
+                  <VideoVertical mp4={video!.mp4} poster={video!.poster} titulo={caso.titulo} />
+                  <div className="galeria-texto">
+                    <h3>
+                      <Link href={`/casos/${caso.slug}`}>{caso.titulo}</Link>
+                    </h3>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       <section className="seccion seccion-noche" aria-labelledby="titulo-movimientos">
         <div className="contenedor">

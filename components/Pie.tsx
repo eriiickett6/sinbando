@@ -17,6 +17,7 @@ export function Pie() {
           <h2 id="pie-explora">Explora</h2>
           <ul>
             <li><Link href="/casos">Casos</Link></li>
+            <li><Link href="/videos">Vídeos</Link></li>
             <li><Link href="/personas">Personas</Link></li>
             <li><Link href="/partidos">Partidos</Link></li>
             <li><Link href="/comunidades">Deuda</Link></li>

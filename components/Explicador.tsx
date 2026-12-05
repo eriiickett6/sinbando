@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { Escenario, type Escena } from "./Escenas";
 
 // Reproductor del vídeo explicativo: pasa las escenas solo, con pausa y navegación.
-export function Explicador({ escenas, titulo, mp4 }: { escenas: Escena[]; titulo: string; mp4?: string }) {
+export function Explicador({ escenas, titulo }: { escenas: Escena[]; titulo: string }) {
   const [i, setI] = useState(0);
   const [reproduciendo, setReproduciendo] = useState(false);
   const escena = escenas[i];
@@ -57,11 +57,6 @@ export function Explicador({ escenas, titulo, mp4 }: { escenas: Escena[]; titulo
         <span className="explicador-paso">
           {i + 1} / {escenas.length}: {escena.titulo}
         </span>
-        {mp4 && (
-          <a className="explicador-descarga" href={mp4} download>
-            Descargar para redes (MP4 vertical)
-          </a>
-        )}
       </figcaption>
     </figure>
   );

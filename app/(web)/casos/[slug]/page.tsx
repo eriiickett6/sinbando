@@ -4,9 +4,9 @@ import { notFound } from "next/navigation";
 import { escenasDeCaso } from "@/components/Escenas";
 import { Explicador } from "@/components/Explicador";
 import { Sello } from "@/components/Sello";
-import { existsSync } from "node:fs";
+import { VideoVertical } from "@/components/VideoVertical";
+import { videoDeCaso } from "@/lib/videos";
 import { copiaLocal } from "@/lib/documentos";
-import path from "node:path";
 import { TarjetaCaso } from "@/components/TarjetaCaso";
 import { casoPorSlug, partidoPorSlug, todosLosCasos } from "@/lib/consultas";
 import { ESTADOS } from "@/lib/estado";
@@ -31,9 +31,7 @@ export default async function FichaCaso({ params }: { params: Params }) {
   const relacionados = todosLosCasos()
     .filter((c) => c.slug !== caso.slug && c.partidos.some((p) => caso.partidos.includes(p)))
     .slice(0, 3);
-  // El MP4 vertical solo se enlaza si existe (lo genera scripts/grabar-videos.py)
-  const rutaMp4 = `/videos/${caso.slug}.mp4`;
-  const mp4 = existsSync(path.join(process.cwd(), "public", rutaMp4)) ? rutaMp4 : undefined;
+  const video = videoDeCaso(caso.slug);
 
   return (
     <article>
@@ -46,19 +44,24 @@ export default async function FichaCaso({ params }: { params: Params }) {
               <li aria-current="page">{caso.titulo}</li>
             </ol>
           </nav>
-          <header className="ficha-cabeza">
-            <h1>{caso.titulo}</h1>
-            <Sello estado={caso.estado} grande />
-            <p className="estado-explicado">{ESTADOS[caso.estado].explicacion}</p>
-            <p className="entradilla">{caso.entradilla}</p>
-          </header>
+          <div className={video ? "ficha-arriba con-video" : "ficha-arriba"}>
+            <header className="ficha-cabeza">
+              <h1>{caso.titulo}</h1>
+              <Sello estado={caso.estado} grande />
+              <p className="estado-explicado">{ESTADOS[caso.estado].explicacion}</p>
+              <p className="entradilla">{caso.entradilla}</p>
+            </header>
+            {video && <VideoVertical mp4={video.mp4} poster={video.poster} titulo={caso.titulo} cargar="metadata" />}
+          </div>
         </div>
       </div>
 
-      <section className="contenedor video-caso" aria-labelledby="t-video">
-        <h2 id="t-video" className="sr">Vídeo explicativo</h2>
-        <Explicador escenas={escenasDeCaso(caso)} titulo={caso.titulo} mp4={mp4} />
-      </section>
+      {!video && (
+        <section className="contenedor video-caso" aria-labelledby="t-video">
+          <h2 id="t-video" className="sr">Vídeo explicativo</h2>
+          <Explicador escenas={escenasDeCaso(caso)} titulo={caso.titulo} />
+        </section>
+      )}
 
       <div className="contenedor ficha">
         <div className="ficha-texto">

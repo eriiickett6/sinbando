@@ -57,6 +57,9 @@ async def grabar_caso(navegador, base, slug):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", unido, "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
                         "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-shortest", "-movflags", "+faststart", final_tmp], check=True)
         os.replace(final_tmp, os.path.join(SALIDA, f"{slug}.mp4"))
+        # Imagen de portada para el reproductor de la web
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "3.5", "-i", os.path.join(SALIDA, f"{slug}.mp4"),
+                        "-frames:v", "1", "-vf", "scale=540:960", "-q:v", "4", os.path.join(SALIDA, f"{slug}.jpg")], check=True)
     await pagina.close()
 
 
