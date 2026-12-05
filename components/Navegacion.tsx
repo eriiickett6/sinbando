@@ -9,6 +9,7 @@ const ENLACES = [
   { href: "/partidos", texto: "Partidos" },
   { href: "/comunidades", texto: "Deuda" },
   { href: "/pactos", texto: "Pactos" },
+  { href: "/documentos", texto: "Documentos" },
   { href: "/como-funciona", texto: "Cómo funciona" },
 ];
 

@@ -21,6 +21,7 @@ export function Pie() {
             <li><Link href="/partidos">Partidos</Link></li>
             <li><Link href="/comunidades">Deuda</Link></li>
             <li><Link href="/pactos">Pactos</Link></li>
+            <li><Link href="/documentos">Documentos oficiales</Link></li>
           </ul>
         </nav>
         <nav aria-labelledby="pie-web">

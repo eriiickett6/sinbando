@@ -46,6 +46,29 @@ middleware.ts        Content-Security-Policy con nonce por petición
 
 Pendiente cuando haya tráfico: cambiar el límite en memoria (`lib/limite.ts`) por Redis si se usan varias instancias, y añadir Cloudflare Turnstile al formulario si llegan envíos de spam.
 
+## Vídeos explicativos
+
+Cada ficha tiene un vídeo animado que se reproduce en la propia web (componente `Explicador`). Las escenas salen de los datos del caso, así que al añadir un caso su vídeo aparece solo.
+
+Para las redes hay un MP4 vertical (1080x1920) de cada caso en `public/videos/`. Para volver a grabarlos tras cambiar un caso:
+
+```bash
+npm run build && npm run start &          # la web tiene que estar arrancada
+pip install playwright && playwright install chromium
+python3 scripts/grabar-videos.py http://localhost:3000            # todos
+python3 scripts/grabar-videos.py http://localhost:3000 kitchen    # solo uno
+```
+
+## Documentos oficiales
+
+`/documentos` lista todos los documentos oficiales que citan las fichas. Para guardar una copia de los PDF públicos (BOE, Banco de España, tribunales) con su huella SHA-256, ejecuta en el servidor antes de compilar:
+
+```bash
+node scripts/descargar-documentos.mjs
+```
+
+Solo descarga PDF de dominios oficiales y se sirven como descarga, nunca dentro de la web.
+
 ## Conectar Supabase
 
 1. Crea un proyecto en Supabase y ejecuta `supabase/schema.sql` en el editor SQL.
@@ -60,8 +83,14 @@ Con esto el formulario de rectificación ya guarda en la base de datos. Los caso
 En un VPS Ubuntu con Node 20 o superior (aunque ya tenga otras webs):
 
 ```bash
-cd ~ && unzip sinbando.zip && cd sinbando
+cd ~ && git clone <tu-repo> sinbando && cd sinbando
 bash deploy/instalar.sh
+```
+
+Para actualizar:
+
+```bash
+cd ~/sinbando && git pull && node scripts/descargar-documentos.mjs && npm ci && npm run build && pm2 restart sinbando
 ```
 
 El script pide el dominio, comprueba que el DNS apunta al VPS, busca un puerto libre, compila, arranca con PM2, añade un sitio nuevo en nginx sin tocar los demás y saca el certificado HTTPS. Opcionalmente protege la web con usuario y contraseña mientras está en pruebas.

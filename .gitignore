@@ -4,3 +4,6 @@ node_modules
 .env.local
 *.tsbuildinfo
 next-env.d.ts
+
+# Copias de documentos oficiales (se descargan en el servidor)
+public/documentos/

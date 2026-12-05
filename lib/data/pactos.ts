@@ -20,7 +20,7 @@ export const PACTOS: HitoPacto[] = [
     titulo: "Se publica la Ley de Amnistía",
     texto: "El BOE publica la Ley Orgánica 1/2024, parte del acuerdo de investidura del PSOE con Junts y ERC.",
     partidos: ["PSOE", "Junts", "ERC"],
-    fuente: { titulo: "Ley Orgánica 1/2024 (BOE)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2024-11776" },
+    fuente: { titulo: "Ley Orgánica 1/2024, de amnistía (BOE)", url: "https://www.boe.es/boe/dias/2024/06/11/pdfs/BOE-A-2024-11776.pdf" },
   },
   {
     fecha: "2023-11-16",

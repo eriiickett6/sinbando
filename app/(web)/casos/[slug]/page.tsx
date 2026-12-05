@@ -1,7 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { escenasDeCaso } from "@/components/Escenas";
+import { Explicador } from "@/components/Explicador";
 import { Sello } from "@/components/Sello";
+import { existsSync } from "node:fs";
+import { copiaLocal } from "@/lib/documentos";
+import path from "node:path";
 import { TarjetaCaso } from "@/components/TarjetaCaso";
 import { casoPorSlug, partidoPorSlug, todosLosCasos } from "@/lib/consultas";
 import { ESTADOS } from "@/lib/estado";
@@ -26,6 +31,9 @@ export default async function FichaCaso({ params }: { params: Params }) {
   const relacionados = todosLosCasos()
     .filter((c) => c.slug !== caso.slug && c.partidos.some((p) => caso.partidos.includes(p)))
     .slice(0, 3);
+  // El MP4 vertical solo se enlaza si existe (lo genera scripts/grabar-videos.py)
+  const rutaMp4 = `/videos/${caso.slug}.mp4`;
+  const mp4 = existsSync(path.join(process.cwd(), "public", rutaMp4)) ? rutaMp4 : undefined;
 
   return (
     <article>
@@ -46,6 +54,11 @@ export default async function FichaCaso({ params }: { params: Params }) {
           </header>
         </div>
       </div>
+
+      <section className="contenedor video-caso" aria-labelledby="t-video">
+        <h2 id="t-video" className="sr">Vídeo explicativo</h2>
+        <Explicador escenas={escenasDeCaso(caso)} titulo={caso.titulo} mp4={mp4} />
+      </section>
 
       <div className="contenedor ficha">
         <div className="ficha-texto">
@@ -134,6 +147,12 @@ export default async function FichaCaso({ params }: { params: Params }) {
                   </a>
                   <span className="tipo-fuente" data-tipo={f.tipo}>
                     {f.tipo === "oficial" ? "Documento oficial" : "Prensa"}
+                    {copiaLocal(f.url) && (
+                      <>
+                        {" "}
+                        <a href={copiaLocal(f.url)}>copia guardada</a>
+                      </>
+                    )}
                   </span>
                 </li>
               ))}
