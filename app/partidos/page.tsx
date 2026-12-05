@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { todosLosCasos } from "@/lib/consultas";
+import { TiraEstados } from "@/components/BarraEstados";
+import { estadosPorPartido } from "@/lib/consultas";
 import { PARTIDOS, PARTIDOS_PENDIENTES } from "@/lib/data/partidos";
 
 export const metadata: Metadata = {
@@ -10,21 +11,23 @@ export const metadata: Metadata = {
 
 export default function Partidos() {
   return (
-    <div className="contenedor">
-      <h1>Partidos</h1>
-      <p className="lectura">
-        Un partido aparece aquí cuando tiene al menos un caso que cumple nuestro criterio de publicación. Que un partido
-        tenga menos casos no significa que esté limpio: puede que todavía no lo hayamos documentado.
-      </p>
+    <div className="contenedor pagina">
+      <header className="pagina-cabeza">
+        <h1>Partidos</h1>
+        <p>
+          Un partido aparece aquí cuando tiene al menos un caso que cumple nuestro criterio. Que tenga menos fichas no
+          significa que esté limpio: puede que aún no lo hayamos documentado.
+        </p>
+      </header>
       <ul className="partidos">
         {PARTIDOS.map((p) => {
-          const total = todosLosCasos({ partido: p.slug }).length;
+          const datos = estadosPorPartido(p.slug);
+          const total = datos.reduce((s, d) => s + d.total, 0);
           return (
-            <li key={p.slug}>
+            <li key={p.slug} className="partido">
               <Link href={`/partidos/${p.slug}`}>{p.nombre}</Link>
-              <span>
-                {total} {total === 1 ? "caso" : "casos"}
-              </span>
+              <p>{total === 1 ? "1 caso" : `${total} casos`}</p>
+              <TiraEstados datos={datos} alto={8} />
             </li>
           );
         })}

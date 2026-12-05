@@ -5,7 +5,7 @@ export const metadata: Metadata = { title: "Privacidad", robots: { index: false 
 
 export default function Privacidad() {
   return (
-    <div className="contenedor prosa">
+    <div className="contenedor pagina prosa">
       <h1>Privacidad</h1>
       <p>Esta web no usa cookies de seguimiento ni herramientas de analítica de terceros.</p>
       <h2>Formulario de rectificación</h2>

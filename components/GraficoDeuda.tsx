@@ -33,7 +33,7 @@ export function GraficoDeuda() {
         <desc id="gd-d">{descripcion}</desc>
         <line className="limite" x1={x(limite)} x2={x(limite)} y1={arriba - 6} y2={altoTotal - 26} />
         <text className="suave" x={x(limite) - 6} y={altoTotal - 8} textAnchor="end" fontSize="13">
-          Límite legal, {limite} %
+          {`Límite legal, ${limite} %`}
         </text>
         {filas.map((f, i) => {
           const y = arriba + i * (alto + sep);
@@ -42,9 +42,9 @@ export function GraficoDeuda() {
               <text x={izq - 10} y={y + alto / 2 + 5} textAnchor="end" fontSize="14">
                 {f.ccaa}
               </text>
-              <rect className={clase(f.slug)} x={izq} y={y} width={x(f.pctPib) - izq} height={alto} />
+              <rect className={`${clase(f.slug)} crecer`} x={izq} y={y} width={x(f.pctPib) - izq} height={alto} />
               <text x={Math.max(x(f.pctPib), x(limite)) + 8} y={y + alto / 2 + 5} fontSize="14" fontWeight="600">
-                {numero(f.pctPib, 1)} %
+                {`${numero(f.pctPib, 1)} %`}
               </text>
             </g>
           );
@@ -54,7 +54,7 @@ export function GraficoDeuda() {
       <svg className="grafico-estrecho" viewBox={`0 0 360 ${altoM}`} aria-hidden="true">
         <line className="limite" x1={xm(limite)} x2={xm(limite)} y1={altoM - 30} y2={altoM - 18} />
         <text className="suave" x={xm(limite) + 4} y={altoM - 6} fontSize="12">
-          Límite legal, {limite} %
+          {`Límite legal, ${limite} %`}
         </text>
         {filas.map((f, i) => {
           const y = i * filaM;
@@ -63,10 +63,10 @@ export function GraficoDeuda() {
               <text x={0} y={y + 14} fontSize="13">
                 {f.ccaa}
               </text>
-              <rect className={clase(f.slug)} x={0} y={y + 20} width={xm(f.pctPib)} height={20} />
+              <rect className={`${clase(f.slug)} crecer`} x={0} y={y + 20} width={xm(f.pctPib)} height={20} />
               <line className="limite" x1={xm(limite)} x2={xm(limite)} y1={y + 17} y2={y + 43} />
               <text x={Math.max(xm(f.pctPib), xm(limite)) + 6} y={y + 35} fontSize="13" fontWeight="600">
-                {numero(f.pctPib, 1)} %
+                {`${numero(f.pctPib, 1)} %`}
               </text>
             </g>
           );

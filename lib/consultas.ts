@@ -38,3 +38,32 @@ export function recuentoPorEstado(): { estado: Estado; total: number }[] {
 export function ultimaActualizacion(): string {
   return CASOS.map((c) => c.actualizado).sort().at(-1) ?? "";
 }
+
+export interface PersonaEnCaso {
+  nombre: string;
+  papel: string;
+  estado: Estado;
+  detalle: string;
+  caso: { slug: string; titulo: string };
+  partidos: string[];
+}
+
+export function todasLasPersonas(): PersonaEnCaso[] {
+  return CASOS.flatMap((c) =>
+    c.personas.map((p) => ({ ...p, caso: { slug: c.slug, titulo: c.titulo }, partidos: c.partidos })),
+  ).sort((a, b) => ESTADOS[a.estado].orden - ESTADOS[b.estado].orden || a.nombre.localeCompare(b.nombre, "es"));
+}
+
+export function ultimosMovimientos(n = 8) {
+  return CASOS.flatMap((c) => c.hitos.map((h) => ({ ...h, caso: { slug: c.slug, titulo: c.titulo }, estado: c.estado })))
+    .sort((a, b) => b.fecha.localeCompare(a.fecha))
+    .slice(0, n);
+}
+
+export function estadosPorPartido(slug: string) {
+  const mapa = new Map<Estado, number>();
+  for (const c of CASOS) if (c.partidos.includes(slug)) mapa.set(c.estado, (mapa.get(c.estado) ?? 0) + 1);
+  return [...mapa.entries()]
+    .map(([estado, total]) => ({ estado, total }))
+    .sort((a, b) => ESTADOS[a.estado].orden - ESTADOS[b.estado].orden);
+}

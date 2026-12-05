@@ -1,0 +1,61 @@
+import type { Metadata } from "next";
+import { Hemiciclo, LeyendaEscanos } from "@/components/Hemiciclo";
+import { CONGRESO_2026, PACTOS } from "@/lib/data/pactos";
+import { fechaLarga } from "@/lib/formato";
+
+export const metadata: Metadata = {
+  title: "Pactos de gobierno",
+  description: "Investiduras, acuerdos y resultados electorales desde 2023, y el reparto del Congreso tras el 29-N.",
+};
+
+export default function Pactos() {
+  return (
+    <div className="contenedor pagina">
+      <header className="pagina-cabeza">
+        <h1>Pactos de gobierno</h1>
+        <p>Quién ha apoyado a quién para gobernar, y a cambio de qué, desde las elecciones de 2023.</p>
+      </header>
+
+      <section className="seccion hemiciclo-bloque" aria-labelledby="t-congreso">
+        <Hemiciclo />
+        <div>
+          <h2 id="t-congreso">El Congreso tras el 29 de noviembre de 2026</h2>
+          <p>Escrutinio provisional. Hacen falta {CONGRESO_2026.mayoria} escaños para la mayoría absoluta.</p>
+          <LeyendaEscanos />
+          <p className="aviso">
+            Fuente:{" "}
+            <a href={CONGRESO_2026.fuente.url} rel="noopener noreferrer nofollow">
+              {CONGRESO_2026.fuente.titulo}
+            </a>
+            . Se actualizará con el escrutinio definitivo de la Junta Electoral Central.
+          </p>
+        </div>
+      </section>
+
+      <section aria-labelledby="t-linea">
+        <h2 id="t-linea">Cronología</h2>
+        <ol className="linea">
+          {PACTOS.map((p) => (
+            <li key={p.fecha} className="revelar">
+              <time dateTime={p.fecha}>{fechaLarga(p.fecha)}</time>
+              <h3>{p.titulo}</h3>
+              <p>{p.texto}</p>
+              <ul className="etiquetas" aria-label="Partidos implicados">
+                {p.partidos.map((s) => (
+                  <li key={s}>{s}</li>
+                ))}
+              </ul>
+              {p.fuente && (
+                <p className="aviso">
+                  <a href={p.fuente.url} rel="noopener noreferrer nofollow">
+                    {p.fuente.titulo}
+                  </a>
+                </p>
+              )}
+            </li>
+          ))}
+        </ol>
+      </section>
+    </div>
+  );
+}

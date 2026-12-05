@@ -1,85 +1,205 @@
 import Link from "next/link";
-import { FilaCaso } from "@/components/FilaCaso";
+import { BarraEstados } from "@/components/BarraEstados";
+import { Contador } from "@/components/Contador";
 import { GraficoDeuda } from "@/components/GraficoDeuda";
+import { Hemiciclo, LeyendaEscanos } from "@/components/Hemiciclo";
 import { Sello } from "@/components/Sello";
-import { recuentoPorEstado, todosLosCasos } from "@/lib/consultas";
+import { TarjetaCaso } from "@/components/TarjetaCaso";
+import { TiraEstados } from "@/components/BarraEstados";
+import {
+  estadosPorPartido,
+  recuentoPorEstado,
+  todasLasPersonas,
+  todosLosCasos,
+  ultimosMovimientos,
+} from "@/lib/consultas";
 import { DEUDA_FUENTE, DEUDA_TOTAL } from "@/lib/data/deuda";
+import { CONGRESO_2026 } from "@/lib/data/pactos";
 import { PARTIDOS } from "@/lib/data/partidos";
-import { numero } from "@/lib/formato";
+import { fechaLarga } from "@/lib/formato";
 
 export default function Portada() {
   const casos = todosLosCasos();
   const recuento = recuentoPorEstado();
+  const personas = todasLasPersonas();
+  const movimientos = ultimosMovimientos(7);
+  // En la hoja del expediente: un caso de cada estado distinto, para que se vea la variedad
+  const vistos = new Set<string>();
+  const portadaCasos = casos.filter((c) => (vistos.has(c.estado) ? false : vistos.add(c.estado))).slice(0, 6);
+  const destacados = [...casos].sort((a, b) => b.actualizado.localeCompare(a.actualizado)).slice(0, 6);
 
   return (
-    <div className="contenedor">
-      <section className="portada" aria-labelledby="titulo-portada">
-        <h1 id="titulo-portada">Lo bueno y lo malo de todos.</h1>
-        <span className="sello sello-grande sello-marca">Con papeles</span>
-        <p>
-          Casos de corrupción, deuda y pactos de todos los partidos. Cada dato va con su sentencia o su documento
-          oficial, y cada caso dice en qué punto está: condenado, en juicio o archivado.
-        </p>
-      </section>
-
-      <section className="estados" aria-labelledby="titulo-estados">
-        <h2 id="titulo-estados">En qué punto están los {casos.length} casos</h2>
-        <ul className="estados-lista">
-          {recuento.map((r) => (
-            <li key={r.estado}>
-              <Link href={`/casos?estado=${r.estado}`}>
-                <Sello estado={r.estado} />
-                <span className="cuenta">{r.total}</span>
+    <>
+      <section className="heroe" aria-labelledby="titulo-portada">
+        <div className="contenedor">
+          <div className="heroe-texto">
+            <h1 id="titulo-portada">Lo bueno y lo malo de todos.</h1>
+            <span className="heroe-sello">Con papeles</span>
+            <p>
+              Casos de corrupción, deuda y pactos de todos los partidos. Cada dato lleva su sentencia o su documento
+              oficial, y cada caso dice en qué punto está: condenado, en juicio o archivado.
+            </p>
+            <div className="heroe-acciones">
+              <Link className="boton boton-claro" href="/casos">
+                Ver los {casos.length} casos
               </Link>
-            </li>
-          ))}
-        </ul>
+              <Link className="boton boton-fantasma" href="/como-funciona">
+                Cómo leer un caso
+              </Link>
+            </div>
+          </div>
+
+          <div className="expediente" aria-label="Muestra de casos con su estado">
+            <div className="hoja hoja-1" aria-hidden="true" />
+            <div className="hoja hoja-2" aria-hidden="true" />
+            <div className="hoja hoja-3">
+              <header>
+                <span>Expediente Sin Bando</span>
+                <span>{fechaLarga(casos[0].actualizado)}</span>
+              </header>
+              <ol>
+                {portadaCasos.map((c) => (
+                  <li key={c.slug}>
+                    <Link href={`/casos/${c.slug}`}>{c.titulo}</Link>
+                    <Sello estado={c.estado} />
+                  </li>
+                ))}
+              </ol>
+              <footer>Un caso de cada situación judicial. Pulsa en cualquiera para ver la ficha.</footer>
+            </div>
+          </div>
+        </div>
       </section>
 
-      <section className="bloque" aria-labelledby="titulo-casos">
-        <div className="bloque-cabeza">
-          <h2 id="titulo-casos">Casos</h2>
-          <Link href="/casos">Filtrar por partido o estado</Link>
+      <section className="cifras-banda" aria-label="Sin Bando en cifras">
+        <div className="contenedor">
+          <dl>
+            <div>
+              <dt>casos documentados</dt>
+              <dd><Contador valor={casos.length} /></dd>
+            </div>
+            <div>
+              <dt>personas con su situación judicial</dt>
+              <dd><Contador valor={personas.length} /></dd>
+            </div>
+            <div>
+              <dt>partidos con fichas</dt>
+              <dd><Contador valor={PARTIDOS.length} /></dd>
+            </div>
+            <div>
+              <dt>millones de euros de deuda autonómica</dt>
+              <dd><Contador valor={DEUDA_TOTAL.ccaaMillones} /></dd>
+            </div>
+          </dl>
         </div>
-        <ul className="casos">
-          {casos.map((c) => (
-            <FilaCaso key={c.slug} caso={c} />
-          ))}
-        </ul>
       </section>
 
-      <section className="bloque" aria-labelledby="titulo-deuda">
-        <div className="bloque-cabeza">
-          <h2 id="titulo-deuda">Lo que deben las comunidades</h2>
-          <Link href="/comunidades">Ver todas las cifras</Link>
+      <section className="seccion" aria-labelledby="titulo-casos">
+        <div className="contenedor">
+          <div className="seccion-cabeza revelar">
+            <div>
+              <h2 id="titulo-casos">En qué punto está cada caso</h2>
+              <p>Cada color es una situación judicial. Pulsa en una para ver solo esos casos.</p>
+            </div>
+            <Link className="enlace-flecha" href="/casos">
+              Todos los casos y filtros
+            </Link>
+          </div>
+          <BarraEstados datos={recuento} />
+          <ul className="casos revelar">
+            {destacados.map((c) => (
+              <TarjetaCaso key={c.slug} caso={c} />
+            ))}
+          </ul>
         </div>
-        <p className="lectura">
-          Las comunidades autónomas deben {numero(DEUDA_TOTAL.ccaaMillones)} millones de euros, el{" "}
-          {numero(DEUDA_TOTAL.ccaaPctPib, 1)} % del PIB. La ley fija un máximo del {DEUDA_TOTAL.limiteLegalPct} % y
-          solo cinco lo cumplen. Datos del {DEUDA_FUENTE.periodo}.
-        </p>
-        <GraficoDeuda />
       </section>
 
-      <section className="bloque" aria-labelledby="titulo-partidos">
-        <div className="bloque-cabeza">
-          <h2 id="titulo-partidos">Partidos</h2>
-          <Link href="/metodologia">Por qué estos partidos</Link>
-        </div>
-        <ul className="partidos">
-          {PARTIDOS.map((p) => {
-            const total = todosLosCasos({ partido: p.slug }).length;
-            return (
-              <li key={p.slug}>
-                <Link href={`/partidos/${p.slug}`}>{p.siglas}</Link>
-                <span>
-                  {total} {total === 1 ? "caso" : "casos"}
-                </span>
+      <section className="seccion seccion-noche" aria-labelledby="titulo-movimientos">
+        <div className="contenedor">
+          <div className="seccion-cabeza revelar">
+            <div>
+              <h2 id="titulo-movimientos">Últimos movimientos en los tribunales</h2>
+              <p>Sentencias, juicios e imputaciones más recientes de todos los casos.</p>
+            </div>
+          </div>
+          <ol className="movimientos">
+            {movimientos.map((m) => (
+              <li key={m.caso.slug + m.fecha} className="revelar" data-estado={m.estado}>
+                <time dateTime={m.fecha}>{fechaLarga(m.fecha)}</time>
+                <div>
+                  <Link href={`/casos/${m.caso.slug}`}>{m.caso.titulo}</Link>
+                  <p>{m.texto}</p>
+                </div>
               </li>
-            );
-          })}
-        </ul>
+            ))}
+          </ol>
+        </div>
       </section>
-    </div>
+
+      <section className="seccion" aria-labelledby="titulo-partidos">
+        <div className="contenedor">
+          <div className="seccion-cabeza revelar">
+            <div>
+              <h2 id="titulo-partidos">Partidos</h2>
+              <p>
+                Que un partido tenga menos fichas no significa que esté limpio: puede que aún no hayamos documentado sus
+                casos.
+              </p>
+            </div>
+            <Link className="enlace-flecha" href="/metodologia">
+              Cómo elegimos los casos
+            </Link>
+          </div>
+          <ul className="partidos revelar">
+            {PARTIDOS.map((p) => {
+              const datos = estadosPorPartido(p.slug);
+              const total = datos.reduce((s, d) => s + d.total, 0);
+              return (
+                <li key={p.slug} className="partido">
+                  <Link href={`/partidos/${p.slug}`}>{p.siglas}</Link>
+                  <p>{total === 1 ? "1 caso" : `${total} casos`}</p>
+                  <TiraEstados datos={datos} alto={8} />
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      </section>
+
+      <section className="seccion seccion-noche" aria-labelledby="titulo-deuda">
+        <div className="contenedor deuda-grid">
+          <div className="revelar">
+            <h2 id="titulo-deuda">Lo que deben las comunidades</h2>
+            <p className="cifra-gigante">
+              <Contador valor={DEUDA_TOTAL.ccaaMillones} /> <small>millones de euros</small>
+            </p>
+            <p>
+              Es el {DEUDA_TOTAL.ccaaPctPib.toLocaleString("es-ES")} % del PIB de España. La ley fija un máximo del{" "}
+              {DEUDA_TOTAL.limiteLegalPct} % por comunidad y solo cinco lo cumplen. Datos del Banco de España,{" "}
+              {DEUDA_FUENTE.periodo}.
+            </p>
+            <Link href="/comunidades">Ver todas las cifras</Link>
+          </div>
+          <GraficoDeuda />
+        </div>
+      </section>
+
+      <section className="seccion" aria-labelledby="titulo-congreso">
+        <div className="contenedor hemiciclo-bloque">
+          <Hemiciclo />
+          <div className="revelar">
+            <h2 id="titulo-congreso">El Congreso que sale del 29-N</h2>
+            <p>
+              Reparto provisional de los 350 escaños. Hacen falta {CONGRESO_2026.mayoria} para gobernar con mayoría
+              absoluta.
+            </p>
+            <LeyendaEscanos />
+            <p className="aviso">
+              <Link href="/pactos">Todos los pactos de gobierno desde 2023</Link>
+            </p>
+          </div>
+        </div>
+      </section>
+    </>
   );
 }

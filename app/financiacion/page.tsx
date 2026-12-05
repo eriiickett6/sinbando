@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 
 export default function Financiacion() {
   return (
-    <div className="contenedor prosa">
+    <div className="contenedor pagina prosa">
       <h1>Quién nos paga</h1>
       <p>Sin Bando se financia con publicidad, con la cuota de sus miembros y con patrocinios de la newsletter.</p>
       <h2>Lo que no aceptamos</h2>

@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Sello } from "@/components/Sello";
-import { casoPorSlug, partidoPorSlug } from "@/lib/consultas";
+import { TarjetaCaso } from "@/components/TarjetaCaso";
+import { casoPorSlug, partidoPorSlug, todosLosCasos } from "@/lib/consultas";
 import { ESTADOS } from "@/lib/estado";
 import { fechaLarga } from "@/lib/formato";
 
@@ -22,25 +23,31 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
 export default async function FichaCaso({ params }: { params: Params }) {
   const caso = casoPorSlug((await params).slug);
   if (!caso) notFound();
+  const relacionados = todosLosCasos()
+    .filter((c) => c.slug !== caso.slug && c.partidos.some((p) => caso.partidos.includes(p)))
+    .slice(0, 3);
 
   return (
-    <article className="contenedor">
-      <nav className="miga" aria-label="Estás aquí">
-        <ol>
-          <li><Link href="/">Portada</Link></li>
-          <li><Link href="/casos">Casos</Link></li>
-          <li aria-current="page">{caso.titulo}</li>
-        </ol>
-      </nav>
+    <article>
+      <div className="ficha-heroe">
+        <div className="contenedor">
+          <nav className="miga" aria-label="Estás aquí">
+            <ol>
+              <li><Link href="/">Portada</Link></li>
+              <li><Link href="/casos">Casos</Link></li>
+              <li aria-current="page">{caso.titulo}</li>
+            </ol>
+          </nav>
+          <header className="ficha-cabeza">
+            <h1>{caso.titulo}</h1>
+            <Sello estado={caso.estado} grande />
+            <p className="estado-explicado">{ESTADOS[caso.estado].explicacion}</p>
+            <p className="entradilla">{caso.entradilla}</p>
+          </header>
+        </div>
+      </div>
 
-      <header className="ficha-cabeza">
-        <h1>{caso.titulo}</h1>
-        <Sello estado={caso.estado} grande />
-        <p className="estado-explicado">{ESTADOS[caso.estado].explicacion}</p>
-        <p className="entradilla">{caso.entradilla}</p>
-      </header>
-
-      <div className="ficha">
+      <div className="contenedor ficha">
         <div className="ficha-texto">
           <section aria-labelledby="t-resumen">
             <h2 id="t-resumen">Qué pasó</h2>
@@ -88,8 +95,7 @@ export default async function FichaCaso({ params }: { params: Params }) {
                     <tr key={p.nombre}>
                       <th scope="row">
                         {p.nombre}
-                        <br />
-                        <span className="tipo-fuente">{p.papel}</span>
+                        <span className="papel-persona">{p.papel}</span>
                       </th>
                       <td><Sello estado={p.estado} /></td>
                       <td>{p.detalle}</td>
@@ -125,8 +131,10 @@ export default async function FichaCaso({ params }: { params: Params }) {
                   <a href={f.url} rel="noopener noreferrer nofollow" target="_blank">
                     {f.titulo}
                     <span className="sr"> (se abre en otra pestaña)</span>
-                  </a>{" "}
-                  <span className="tipo-fuente">{f.tipo === "oficial" ? "Documento oficial" : "Prensa"}</span>
+                  </a>
+                  <span className="tipo-fuente" data-tipo={f.tipo}>
+                    {f.tipo === "oficial" ? "Documento oficial" : "Prensa"}
+                  </span>
                 </li>
               ))}
             </ul>
@@ -152,15 +160,12 @@ export default async function FichaCaso({ params }: { params: Params }) {
             )}
             <dt>Partido</dt>
             <dd>
-              {caso.partidos.map((s, i) => {
-                const p = partidoPorSlug(s);
-                return (
-                  <span key={s}>
-                    {i > 0 && ", "}
-                    <Link href={`/partidos/${s}`}>{p?.siglas ?? s}</Link>
-                  </span>
-                );
-              })}
+              {caso.partidos.map((s, i) => (
+                <span key={s}>
+                  {i > 0 && ", "}
+                  <Link href={`/partidos/${s}`}>{partidoPorSlug(s)?.siglas ?? s}</Link>
+                </span>
+              ))}
               <br />
               {caso.relacionPartido}
             </dd>
@@ -168,9 +173,24 @@ export default async function FichaCaso({ params }: { params: Params }) {
             <dd>{caso.tribunal}</dd>
             <dt>Periodo de los hechos</dt>
             <dd>{caso.periodo}</dd>
+            <dt>Personas en la ficha</dt>
+            <dd>{caso.personas.length}</dd>
           </dl>
         </aside>
       </div>
+
+      {relacionados.length > 0 && (
+        <section className="relacionados" aria-labelledby="t-relacionados">
+          <div className="contenedor">
+            <h2 id="t-relacionados">Otros casos del mismo partido</h2>
+            <ul className="casos">
+              {relacionados.map((c) => (
+                <TarjetaCaso key={c.slug} caso={c} />
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
     </article>
   );
 }

@@ -5,9 +5,11 @@ import { usePathname } from "next/navigation";
 
 const ENLACES = [
   { href: "/casos", texto: "Casos" },
+  { href: "/personas", texto: "Personas" },
   { href: "/partidos", texto: "Partidos" },
-  { href: "/comunidades", texto: "Comunidades" },
-  { href: "/metodologia", texto: "Cómo trabajamos" },
+  { href: "/comunidades", texto: "Deuda" },
+  { href: "/pactos", texto: "Pactos" },
+  { href: "/como-funciona", texto: "Cómo funciona" },
 ];
 
 export function Navegacion() {

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function Metodologia() {
   const estados = (Object.keys(ESTADOS) as Estado[]).sort((a, b) => ESTADOS[a].orden - ESTADOS[b].orden);
   return (
-    <div className="contenedor prosa">
+    <div className="contenedor pagina prosa">
       <h1>Cómo trabajamos</h1>
       <p>
         Contamos lo que dicen los documentos: sentencias, autos, el BOE, el Tribunal de Cuentas y el Banco de España.
@@ -27,6 +27,9 @@ export default function Metodologia() {
       </p>
 
       <h2>Qué significa cada sello</h2>
+      <p>
+        Hay una explicación más completa en <Link href="/como-funciona">Cómo funciona la justicia</Link>.
+      </p>
       <div className="tabla-scroll">
         <table>
           <thead>

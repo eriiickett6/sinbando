@@ -7,20 +7,33 @@ export function Pie() {
   return (
     <footer className="pie">
       <div className="contenedor">
-        <div>
-          <p>
-            <strong>{SITE.nombre}</strong>. {SITE.lema}
-          </p>
-          <p>Última revisión de los casos: {fechaLarga(ultimaActualizacion())}.</p>
+        <div className="pie-marca">
+          <Link href="/" className="marca">
+            <span>Sin</span>Bando
+          </Link>
+          <p>{SITE.lema} Última revisión de los casos: {fechaLarga(ultimaActualizacion())}.</p>
         </div>
-        <nav aria-label="Sobre la web">
+        <nav aria-labelledby="pie-explora">
+          <h2 id="pie-explora">Explora</h2>
           <ul>
+            <li><Link href="/casos">Casos</Link></li>
+            <li><Link href="/personas">Personas</Link></li>
+            <li><Link href="/partidos">Partidos</Link></li>
+            <li><Link href="/comunidades">Deuda</Link></li>
+            <li><Link href="/pactos">Pactos</Link></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="pie-web">
+          <h2 id="pie-web">Sobre la web</h2>
+          <ul>
+            <li><Link href="/como-funciona">Cómo funciona la justicia</Link></li>
             <li><Link href="/metodologia">Cómo trabajamos</Link></li>
             <li><Link href="/financiacion">Quién nos paga</Link></li>
             <li><Link href="/rectificar">Pedir una rectificación</Link></li>
           </ul>
         </nav>
-        <nav aria-label="Información legal">
+        <nav aria-labelledby="pie-legal">
+          <h2 id="pie-legal">Legal</h2>
           <ul>
             <li><Link href="/aviso-legal">Aviso legal</Link></li>
             <li><Link href="/privacidad">Privacidad</Link></li>

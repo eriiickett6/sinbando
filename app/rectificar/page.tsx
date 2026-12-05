@@ -17,7 +17,7 @@ export default async function Rectificar({ searchParams }: { searchParams: Param
   const casoInicial = casos.some((c) => c.slug === pedido) ? (pedido as string) : "";
 
   return (
-    <div className="contenedor">
+    <div className="contenedor pagina">
       <h1>Pedir una rectificación</h1>
       <p className="lectura">
         Si eres parte de un caso o ves un dato incorrecto, cuéntanos qué hay que cambiar. Si aportas un documento, lo

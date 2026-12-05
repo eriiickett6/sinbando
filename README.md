@@ -75,3 +75,6 @@ No toca el cortafuegos. Si activas `ufw`, permite antes tu puerto de SSH (por ej
 - [ ] Kitchen: comprobar si ya hay sentencia.
 - [ ] Caso 3%: confirmar fecha del juicio.
 - [ ] Comprobar dominio y nombres en redes.
+- [ ] Erial: comprobar si el Supremo ya ha resuelto el recurso de Zaplana.
+- [ ] Mediador: fecha del juicio.
+- [ ] Pactos: sustituir el escrutinio provisional del 29-N por el definitivo de la Junta Electoral Central.

@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { FilaCaso } from "@/components/FilaCaso";
-import { partidoPorSlug, todosLosCasos } from "@/lib/consultas";
+import { BarraEstados } from "@/components/BarraEstados";
+import { TarjetaCaso } from "@/components/TarjetaCaso";
+import { estadosPorPartido, partidoPorSlug, todosLosCasos } from "@/lib/consultas";
 
 type Params = Promise<{ slug: string }>;
 
@@ -18,7 +19,7 @@ export default async function FichaPartido({ params }: { params: Params }) {
   const casos = todosLosCasos({ partido: partido.slug });
 
   return (
-    <div className="contenedor">
+    <div className="contenedor pagina">
       <nav className="miga" aria-label="Estás aquí">
         <ol>
           <li><Link href="/">Portada</Link></li>
@@ -26,15 +27,18 @@ export default async function FichaPartido({ params }: { params: Params }) {
           <li aria-current="page">{partido.siglas}</li>
         </ol>
       </nav>
-      <h1>{partido.nombre}</h1>
-      {partido.nota && <p className="lectura">{partido.nota}</p>}
-      <p className="lectura">
-        Que un caso aparezca aquí no significa que el partido esté condenado. Cada ficha explica qué relación tiene el
-        partido con el caso.
-      </p>
+      <header className="pagina-cabeza">
+        <h1>{partido.nombre}</h1>
+        {partido.nota && <p>{partido.nota}</p>}
+        <p>
+          Que un caso aparezca aquí no significa que el partido esté condenado. Cada ficha explica qué relación tiene el
+          partido con el caso.
+        </p>
+      </header>
+      <BarraEstados datos={estadosPorPartido(partido.slug)} />
       <ul className="casos">
         {casos.map((c) => (
-          <FilaCaso key={c.slug} caso={c} />
+          <TarjetaCaso key={c.slug} caso={c} />
         ))}
       </ul>
     </div>
