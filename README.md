@@ -1,0 +1,77 @@
+# Sin Bando
+
+Web de casos de corrupción, deuda y pactos de todos los partidos, cada dato con su documento oficial y su estado judicial.
+
+Next.js 15 (App Router) + TypeScript. Sin frameworks de CSS ni librerías de gráficos: todo el HTML se genera en el servidor y el navegador solo carga JavaScript para la navegación y el formulario.
+
+## Arrancar en local
+
+```bash
+npm install
+cp .env.example .env.local   # rellena las variables
+npm run dev                   # http://localhost:3000
+```
+
+## Estructura
+
+```
+app/                 Páginas (portada, casos, partidos, comunidades, rectificar, legales)
+app/rectificar/      Formulario de rectificación + Server Action con validación
+components/          Sello de estado, fila de caso, gráfico de deuda, cabecera y pie
+lib/data/            Datos de los casos, partidos y deuda (fuente de verdad hasta migrar a Supabase)
+lib/consultas.ts     Única capa de acceso a datos: al migrar a Supabase solo cambia este archivo
+lib/estado.ts        Los 11 estados judiciales, sus nombres y su explicación
+supabase/schema.sql  Tablas, RLS, historial de cambios de estado y permisos
+deploy/nginx.conf    Proxy inverso para tu VPS
+middleware.ts        Content-Security-Policy con nonce por petición
+```
+
+## Añadir o actualizar un caso
+
+1. Edita `lib/data/casos.ts`. Cada persona lleva su propio `estado`.
+2. Cambia `actualizado` a la fecha de hoy.
+3. Añade la sentencia o el auto del CENDOJ en `fuentes` con `tipo: "oficial"`.
+4. Nunca pongas `condena_firme` sin una sentencia que lo diga.
+
+## Seguridad
+
+- **CSP estricta con nonce** (`middleware.ts`): sin `unsafe-inline` ni `unsafe-eval` en producción. Solo se ejecutan scripts firmados por Next en cada petición.
+- **Cabeceras** (`next.config.ts`): HSTS con preload, `X-Frame-Options: DENY`, `nosniff`, `Referrer-Policy`, `Permissions-Policy`, COOP y CORP. Sin cabecera `X-Powered-By`.
+- **Formulario de rectificación**: validación en servidor con Zod, campo trampa contra robots, límite de 3 envíos por hora e IP, límite de tamaño de 64 KB en Server Actions y comprobación de origen que hace Next por defecto. La IP se guarda solo como hash con sal.
+- **Parámetros de URL**: los filtros solo aceptan valores de una lista cerrada; cualquier otro se ignora.
+- **Enlaces externos** con `rel="noopener noreferrer nofollow"`.
+- **Supabase**: RLS en todas las tablas. La clave anon solo puede leer datos publicados e insertar rectificaciones en columnas concretas. La escritura es solo para usuarios de la tabla `editores`. Cada cambio de estado judicial queda en `historial_estados`.
+- **Sin cookies ni analítica de terceros.** Fuentes tipográficas servidas desde el propio dominio.
+- `/.well-known/security.txt` para avisos de seguridad.
+
+Pendiente cuando haya tráfico: cambiar el límite en memoria (`lib/limite.ts`) por Redis si se usan varias instancias, y añadir Cloudflare Turnstile al formulario si llegan envíos de spam.
+
+## Conectar Supabase
+
+1. Crea un proyecto en Supabase y ejecuta `supabase/schema.sql` en el editor SQL.
+2. Copia la URL y la clave **anon** en `.env.local` (`SUPABASE_URL`, `SUPABASE_ANON_KEY`). Nunca la `service_role`.
+3. Pon una cadena larga y aleatoria en `IP_HASH_SALT` (`openssl rand -hex 32`).
+4. Da de alta a los editores: crea el usuario en Supabase Auth y añade su id a la tabla `editores`.
+
+Con esto el formulario de rectificación ya guarda en la base de datos. Los casos siguen leyéndose de `lib/data` hasta que se carguen en Supabase y se cambie `lib/consultas.ts`.
+
+## Desplegar en tu VPS
+
+En un VPS Ubuntu con Node 20 o superior (aunque ya tenga otras webs):
+
+```bash
+cd ~ && unzip sinbando.zip && cd sinbando
+bash deploy/instalar.sh
+```
+
+El script pide el dominio, comprueba que el DNS apunta al VPS, busca un puerto libre, compila, arranca con PM2, añade un sitio nuevo en nginx sin tocar los demás y saca el certificado HTTPS. Opcionalmente protege la web con usuario y contraseña mientras está en pruebas.
+
+No toca el cortafuegos. Si activas `ufw`, permite antes tu puerto de SSH (por ejemplo `sudo ufw allow 2626/tcp`) o te quedarás fuera del servidor.
+
+## Antes de publicar
+
+- [ ] Abogado: aviso legal, privacidad y revisión de las 11 fichas.
+- [ ] Descargar cada sentencia del CENDOJ y comprobar penas y fechas.
+- [ ] Kitchen: comprobar si ya hay sentencia.
+- [ ] Caso 3%: confirmar fecha del juicio.
+- [ ] Comprobar dominio y nombres en redes.

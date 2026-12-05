@@ -1,0 +1,68 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Sello } from "@/components/Sello";
+import { ESTADOS } from "@/lib/estado";
+import type { Estado } from "@/lib/types";
+
+export const metadata: Metadata = {
+  title: "Cómo trabajamos",
+  description: "Criterios para publicar un caso, cómo etiquetamos el estado judicial y cómo corregimos errores.",
+};
+
+export default function Metodologia() {
+  const estados = (Object.keys(ESTADOS) as Estado[]).sort((a, b) => ESTADOS[a].orden - ESTADOS[b].orden);
+  return (
+    <div className="contenedor prosa">
+      <h1>Cómo trabajamos</h1>
+      <p>
+        Contamos lo que dicen los documentos: sentencias, autos, el BOE, el Tribunal de Cuentas y el Banco de España.
+        Usamos la prensa para el contexto, nunca como única prueba de una condena.
+      </p>
+
+      <h2>Qué casos publicamos</h2>
+      <p>
+        Publicamos un caso cuando afecta a un cargo público o a un partido y lo lleva la Audiencia Nacional, el Tribunal
+        Supremo, un Tribunal Superior de Justicia o el Tribunal de Cuentas. El criterio es el mismo para todos los
+        partidos.
+      </p>
+
+      <h2>Qué significa cada sello</h2>
+      <div className="tabla-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Sello</th>
+              <th scope="col">Qué significa</th>
+            </tr>
+          </thead>
+          <tbody>
+            {estados.map((e) => (
+              <tr key={e}>
+                <td><Sello estado={e} /></td>
+                <td>{ESTADOS[e].explicacion}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <h2>La presunción de inocencia</h2>
+      <p>
+        Mientras no haya una sentencia, nadie es culpable. En esos casos escribimos lo que dice la acusación como
+        acusación y damos siempre la versión de la defensa. Cuando un caso se archiva o alguien es absuelto, lo
+        publicamos igual de visible.
+      </p>
+
+      <h2>Errores y rectificaciones</h2>
+      <p>
+        Cualquiera puede pedir una corrección desde el <Link href="/rectificar">formulario de rectificación</Link>.
+        Respondemos en los plazos que marca la Ley Orgánica 2/1984 y dejamos constancia del cambio en la ficha.
+      </p>
+
+      <h2>Vídeos y voces</h2>
+      <p>
+        Nuestros vídeos usan un narrador propio. Nunca imitamos ni clonamos la voz o la cara de una persona real.
+      </p>
+    </div>
+  );
+}
