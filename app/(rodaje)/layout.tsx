@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { headers } from "next/headers";
 import "../globals.css";
+import "../pelicula.css";
 
 export const metadata: Metadata = { robots: { index: false, follow: false } };
 

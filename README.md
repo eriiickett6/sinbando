@@ -50,14 +50,20 @@ Pendiente cuando haya tráfico: cambiar el límite en memoria (`lib/limite.ts`) 
 
 Cada ficha tiene un vídeo animado que se reproduce en la propia web (componente `Explicador`). Las escenas salen de los datos del caso, así que al añadir un caso su vídeo aparece solo.
 
-Para las redes hay un MP4 vertical (1080x1920) de cada caso en `public/videos/`. Para volver a grabarlos tras cambiar un caso:
+Los vídeos que se ven en la web y se suben a redes son MP4 verticales (1080x1920) con voz de narrador, guardados en `public/videos/`. Las escenas están en `components/Pelicula.tsx` y sus animaciones en `app/pelicula.css`: carpeta del expediente, texto palabra a palabra con rotulador, documento recreado que se subraya y se rodea, flechas entre implicados, fichas de personas con sello, cronología, contador de dinero y cierre.
+
+La voz es sintética (Piper, en local y sin enviar nada a internet). Para volver a grabar tras cambiar un caso:
 
 ```bash
+pip install playwright piper-tts num2words && playwright install chromium
+curl -L -o voz.tar.gz https://github.com/rhasspy/piper/releases/download/v0.0.2/voice-es-carlfm-x-low.tar.gz
+mkdir -p ~/voz && tar -xzf voz.tar.gz -C ~/voz
 npm run build && npm run start &          # la web tiene que estar arrancada
-pip install playwright && playwright install chromium
-python3 scripts/grabar-videos.py http://localhost:3000            # todos
-python3 scripts/grabar-videos.py http://localhost:3000 kitchen    # solo uno
+VOZ_PIPER=~/voz/es-carlfm-x-low.onnx python3 scripts/grabar-videos.py http://localhost:3000 kitchen   # un caso
+VOZ_PIPER=~/voz/es-carlfm-x-low.onnx python3 scripts/grabar-videos.py http://localhost:3000           # todos
 ```
+
+Cada vídeo indica que el documento es una recreación y cita el original.
 
 ## Documentos oficiales
 
