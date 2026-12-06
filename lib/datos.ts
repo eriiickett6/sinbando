@@ -185,3 +185,15 @@ export function municipioPorId(id: string) {
 export function estadoImportacion() {
   return leerDatos<Record<string, { ok: boolean; fecha: string } | number>>("estado.json")?.datos;
 }
+
+// ---------- Parlamentos autonómicos ----------
+export interface DiputadoAutonomico {
+  nombre: string;
+  grupo: string | null;
+  partido: string | null;
+  inicio: string;
+  wikidata: string;
+}
+export function diputadosAutonomicos() {
+  return leerDatos<{ actualizado: string; fuente: string; parlamentos: Record<string, DiputadoAutonomico[]> }>("autonomicos/diputados.json")?.datos;
+}

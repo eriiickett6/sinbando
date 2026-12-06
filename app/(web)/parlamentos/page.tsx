@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BarraReparto, Punto } from "@/components/Graficos";
+import { diputadosAutonomicos } from "@/lib/datos";
 import { AUTONOMIAS, PARLAMENTOS, PARLAMENTOS_FUENTE } from "@/lib/data/gobiernos";
 import { familia } from "@/lib/familias";
 import { fechaLarga } from "@/lib/formato";
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
 };
 
 export default function Parlamentos() {
+  const dips = diputadosAutonomicos();
   return (
     <div className="contenedor pagina">
       <header className="pagina-cabeza">
@@ -27,7 +29,9 @@ export default function Parlamentos() {
           const gob = AUTONOMIAS.find((a) => a.slug === p.comunidad);
           return (
             <section key={p.comunidad} className="parlamento" aria-labelledby={`p-${p.comunidad}`}>
-              <h2 id={`p-${p.comunidad}`}>{p.nombre}</h2>
+              <h2 id={`p-${p.comunidad}`}>
+                <Link href={`/parlamentos/${p.comunidad}`}>{p.nombre}</Link>
+              </h2>
               <p className="parlamento-datos">
                 {total} escaños · mayoría absoluta {mayoria} · elecciones: {p.ultimas}
               </p>
@@ -38,7 +42,10 @@ export default function Parlamentos() {
                 </p>
               )}
               <p className="nota">
-                Lista de diputados, sesiones y votaciones en la{" "}
+                <Link href={`/parlamentos/${p.comunidad}`}>
+                  {dips?.parlamentos[p.comunidad]?.length ? `Ver los ${dips.parlamentos[p.comunidad].length} diputados` : "Diputados"}
+                </Link>
+                . Sesiones y votaciones en la{" "}
                 <a href={p.web} rel="noopener">
                   web oficial
                 </a>

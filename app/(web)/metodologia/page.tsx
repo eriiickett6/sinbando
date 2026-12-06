@@ -64,7 +64,21 @@ export default function Metodologia() {
 
       <h2>Vídeos y voces</h2>
       <p>
-        Nuestros vídeos usan un narrador propio. Nunca imitamos ni clonamos la voz o la cara de una persona real.
+        Nuestros vídeos usan un narrador propio. Nunca imitamos ni clonamos la voz o la cara de una persona real. Los documentos que
+        aparecen en los vídeos son recreaciones y citan el original.
+      </p>
+
+      <h2>De dónde salen los datos de instituciones</h2>
+      <ul>
+        <li>Votaciones, diputados, iniciativas y leyes: datos abiertos del Congreso de los Diputados, descargados cada noche.</li>
+        <li>Senadores y votaciones del Senado: datos abiertos del Senado.</li>
+        <li>Alcaldes y concejales: Ministerio de Política Territorial, consulta de cargos electos locales.</li>
+        <li>Diputados autonómicos: Wikidata, filtrando los mandatos de la legislatura actual. Es la única fuente común; puede faltar alguien.</li>
+        <li>Gobiernos y escaños autonómicos: revisados a mano, con la fuente y la fecha en cada página.</li>
+      </ul>
+      <p>
+        Las votaciones de los parlamentos autonómicos y de los plenos municipales no tienen datos abiertos comunes, así que enlazamos a la
+        web oficial de cada institución.
       </p>
     </div>
   );

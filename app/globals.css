@@ -2705,3 +2705,7 @@ svg.punto { background: none; }
 .portada-subtitulo { margin: 0 0 0.2rem; font-size: 1.1rem; }
 @media (max-width: 52rem) { .portada-instituciones { grid-template-columns: 1fr; } }
 .lista-votaciones.compacta h3 { font-size: 1rem; }
+.parlamento h2 a { color: inherit; text-decoration: none; }
+.parlamento h2 a:hover { text-decoration: underline; }
+.provincias-diputados h3 { font-size: 1.02rem; margin: 0 0 0.4rem; display: flex; justify-content: space-between; border-bottom: 2px solid var(--tinta); padding-bottom: 0.25rem; }
+.provincias-diputados h3 span:first-child { display: inline-flex; align-items: center; gap: 0.4rem; }

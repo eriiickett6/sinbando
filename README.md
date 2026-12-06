@@ -133,6 +133,7 @@ Las secciones **Quién gobierna**, **Votaciones**, **Leyes**, **Congreso**, **Se
 | `scripts/importar/congreso.mjs` | Datos abiertos del Congreso | Diputados en activo, todas las votaciones del Pleno con el voto de cada diputado, iniciativas y leyes |
 | `scripts/importar/senado.mjs` | Datos abiertos del Senado | Senadores y votaciones del Pleno |
 | `scripts/importar/municipios.mjs` | Ministerio de Política Territorial (concejales.redsara.es) | Alcalde y concejales de cada ayuntamiento |
+| `scripts/importar/autonomicos.mjs` | Wikidata (CC0) | Diputados de los 17 parlamentos autonómicos en la legislatura actual |
 
 Se guardan en `datos/vivos/` (fuera de git, así `git pull` nunca choca). Mientras no haya importación, la web usa la copia de arranque de `datos/semilla/` (votaciones y diputados de la XV Legislatura).
 
