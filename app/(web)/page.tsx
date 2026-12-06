@@ -19,8 +19,12 @@ import { DEUDA_FUENTE, DEUDA_TOTAL } from "@/lib/data/deuda";
 import { CONGRESO_2026 } from "@/lib/data/pactos";
 import { PARTIDOS } from "@/lib/data/partidos";
 import { fechaLarga } from "@/lib/formato";
+import { votacionesCongreso } from "@/lib/datos";
+import { BarraVoto } from "@/components/Graficos";
+import { resultadoDe } from "@/lib/votaciones";
 
 export default function Portada() {
+  const ultimasVotaciones = (votacionesCongreso()?.votaciones ?? []).filter((v) => v.titulo).slice(0, 4);
   const casos = todosLosCasos();
   const recuento = recuentoPorEstado();
   const personas = todasLasPersonas();
@@ -168,6 +172,54 @@ export default function Portada() {
               </li>
             ))}
           </ol>
+        </div>
+      </section>
+
+      <section className="seccion" aria-labelledby="titulo-instituciones">
+        <div className="contenedor">
+          <div className="seccion-cabeza revelar">
+            <div>
+              <h2 id="titulo-instituciones">Quién te gobierna y qué vota</h2>
+              <p>Tu ayuntamiento, tus diputados y cada votación del Congreso, con datos oficiales que se actualizan cada noche.</p>
+            </div>
+          </div>
+          <div className="portada-instituciones">
+            <form className="buscador-lista" action="/municipios" role="search">
+              <label htmlFor="q-municipio">Busca tu pueblo o ciudad</label>
+              <div>
+                <input id="q-municipio" name="q" type="search" placeholder="Nombre del municipio" />
+                <button className="boton" type="submit">
+                  Buscar
+                </button>
+              </div>
+              <p className="nota">
+                O mira <Link href="/gobiernos">quién gobierna dónde</Link>, los <Link href="/congreso">diputados de tu provincia</Link> y los{" "}
+                <Link href="/parlamentos">parlamentos autonómicos</Link>.
+              </p>
+            </form>
+            <div>
+              <h3 className="portada-subtitulo">Últimas votaciones del Congreso</h3>
+              <ol className="lista-votaciones compacta">
+                {ultimasVotaciones.map((v) => (
+                  <li key={v.id}>
+                    <div className="votacion-meta">
+                      <time dateTime={v.fecha}>{fechaLarga(v.fecha)}</time>
+                      <span className="resultado" data-aprobada={v.aprobada}>
+                        {resultadoDe(v)}
+                      </span>
+                    </div>
+                    <h3>
+                      <Link href={`/votaciones/${v.id}`}>{v.titulo || v.encabezado}</Link>
+                    </h3>
+                    <BarraVoto totales={v.totales} />
+                  </li>
+                ))}
+              </ol>
+              <p className="nota">
+                <Link href="/votaciones">Todas las votaciones</Link> · <Link href="/leyes">Leyes aprobadas y derogadas</Link>
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 

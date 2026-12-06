@@ -33,6 +33,7 @@ export function Pie() {
             <li><Link href="/municipios">Ayuntamientos</Link></li>
             <li><Link href="/congreso">Diputados</Link></li>
             <li><Link href="/senado">Senado</Link></li>
+            <li><Link href="/parlamentos">Parlamentos autonómicos</Link></li>
             <li><Link href="/votaciones">Votaciones</Link></li>
             <li><Link href="/leyes">Leyes</Link></li>
           </ul>

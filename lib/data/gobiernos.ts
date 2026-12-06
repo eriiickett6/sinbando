@@ -70,3 +70,41 @@ export const CAPITALES = [
   "Santa Cruz de Tenerife", "Santander", "Segovia", "Sevilla", "Soria", "Tarragona", "Teruel", "Toledo", "Valencia/València",
   "Valladolid", "Vitoria-Gasteiz", "Zamora", "Zaragoza", "Ceuta", "Melilla",
 ];
+
+// Parlamentos autonómicos: escaños por candidatura en las últimas elecciones.
+// Puede haber cambios posteriores por diputados que dejan su grupo.
+export interface Parlamento {
+  comunidad: string; // slug de AUTONOMIAS
+  nombre: string;
+  ultimas: string;
+  web: string;
+  reparto: [siglas: string, escanos: number, familia: string][];
+}
+
+export const PARLAMENTOS: Parlamento[] = [
+  { comunidad: "andalucia", nombre: "Parlamento de Andalucía", ultimas: "17 de mayo de 2026", web: "https://www.parlamentodeandalucia.es", reparto: [["PP", 53, "pp"], ["PSOE", 28, "psoe"], ["Vox", 15, "vox"], ["Adelante Andalucía", 8, "otros"], ["Por Andalucía", 5, "sumar"]] },
+  { comunidad: "aragon", nombre: "Cortes de Aragón", ultimas: "febrero de 2026", web: "https://www.cortesaragon.es", reparto: [["PP", 26, "pp"], ["PSOE", 18, "psoe"], ["Vox", 14, "vox"], ["CHA", 6, "otros"], ["Teruel Existe", 2, "otros"], ["IU", 1, "iu"]] },
+  { comunidad: "asturias", nombre: "Junta General del Principado de Asturias", ultimas: "28 de mayo de 2023", web: "https://www.jgpa.es", reparto: [["PSOE", 19, "psoe"], ["PP", 17, "pp"], ["Vox", 4, "vox"], ["Convocatoria por Asturies", 3, "iu"], ["Podemos", 1, "podemos"], ["Foro", 1, "otros"]] },
+  { comunidad: "baleares", nombre: "Parlament de les Illes Balears", ultimas: "28 de mayo de 2023", web: "https://www.parlamentib.es", reparto: [["PP", 25, "pp"], ["PSIB-PSOE", 18, "psoe"], ["Vox", 8, "vox"], ["Més per Mallorca", 4, "otros"], ["Més per Menorca", 2, "otros"], ["Unidas Podemos", 1, "podemos"], ["Sa Unió de Formentera", 1, "otros"]] },
+  { comunidad: "canarias", nombre: "Parlamento de Canarias", ultimas: "28 de mayo de 2023", web: "https://www.parcan.es", reparto: [["PSOE", 23, "psoe"], ["CC", 19, "cc"], ["PP", 15, "pp"], ["NC-BC", 5, "otros"], ["Vox", 4, "vox"], ["ASG", 3, "otros"], ["AHI", 1, "otros"]] },
+  { comunidad: "cantabria", nombre: "Parlamento de Cantabria", ultimas: "28 de mayo de 2023", web: "https://parlamento-cantabria.es", reparto: [["PP", 15, "pp"], ["PRC", 8, "otros"], ["PSOE", 8, "psoe"], ["Vox", 4, "vox"]] },
+  { comunidad: "castilla-la-mancha", nombre: "Cortes de Castilla-La Mancha", ultimas: "28 de mayo de 2023", web: "https://www.cortesclm.es", reparto: [["PSOE", 17, "psoe"], ["PP", 12, "pp"], ["Vox", 4, "vox"]] },
+  { comunidad: "castilla-y-leon", nombre: "Cortes de Castilla y León", ultimas: "15 de marzo de 2026", web: "https://www.ccyl.es", reparto: [["PP", 33, "pp"], ["PSOE", 30, "psoe"], ["Vox", 14, "vox"], ["UPL", 3, "otros"], ["Soria ¡Ya!", 1, "otros"], ["Por Ávila", 1, "otros"]] },
+  { comunidad: "cataluna", nombre: "Parlament de Catalunya", ultimas: "12 de mayo de 2024", web: "https://www.parlament.cat", reparto: [["PSC", 42, "psoe"], ["Junts", 35, "junts"], ["ERC", 20, "erc"], ["PP", 15, "pp"], ["Vox", 11, "vox"], ["Comuns", 6, "sumar"], ["CUP", 4, "cup"], ["Aliança Catalana", 2, "otros"]] },
+  { comunidad: "comunidad-valenciana", nombre: "Corts Valencianes", ultimas: "28 de mayo de 2023", web: "https://www.cortsvalencianes.es", reparto: [["PP", 40, "pp"], ["PSPV-PSOE", 31, "psoe"], ["Compromís", 15, "compromis"], ["Vox", 13, "vox"]] },
+  { comunidad: "extremadura", nombre: "Asamblea de Extremadura", ultimas: "diciembre de 2025", web: "https://www.asambleaex.es", reparto: [["PP", 29, "pp"], ["PSOE", 18, "psoe"], ["Vox", 11, "vox"], ["Unidas por Extremadura", 7, "iu"]] },
+  { comunidad: "galicia", nombre: "Parlamento de Galicia", ultimas: "18 de febrero de 2024", web: "https://www.parlamentodegalicia.gal", reparto: [["PP", 40, "pp"], ["BNG", 25, "bng"], ["PSdeG-PSOE", 9, "psoe"], ["Democracia Ourensana", 1, "otros"]] },
+  { comunidad: "la-rioja", nombre: "Parlamento de La Rioja", ultimas: "28 de mayo de 2023", web: "https://www.parlamento-larioja.org", reparto: [["PP", 17, "pp"], ["PSOE", 12, "psoe"], ["Vox", 2, "vox"], ["Podemos-IU", 2, "podemos"]] },
+  { comunidad: "madrid", nombre: "Asamblea de Madrid", ultimas: "28 de mayo de 2023", web: "https://www.asambleamadrid.es", reparto: [["PP", 70, "pp"], ["Más Madrid", 27, "sumar"], ["PSOE", 27, "psoe"], ["Vox", 11, "vox"]] },
+  { comunidad: "murcia", nombre: "Asamblea Regional de Murcia", ultimas: "28 de mayo de 2023", web: "https://www.asambleamurcia.es", reparto: [["PP", 21, "pp"], ["PSOE", 13, "psoe"], ["Vox", 9, "vox"], ["Podemos-IU", 2, "podemos"]] },
+  { comunidad: "navarra", nombre: "Parlamento de Navarra", ultimas: "28 de mayo de 2023", web: "https://www.parlamentodenavarra.es", reparto: [["UPN", 15, "upn"], ["PSN-PSOE", 11, "psoe"], ["EH Bildu", 9, "bildu"], ["Geroa Bai", 7, "pnv"], ["PP", 3, "pp"], ["Contigo Navarra", 3, "sumar"], ["Vox", 2, "vox"]] },
+  { comunidad: "pais-vasco", nombre: "Parlamento Vasco", ultimas: "21 de abril de 2024", web: "https://www.legebiltzarra.eus", reparto: [["PNV", 27, "pnv"], ["EH Bildu", 27, "bildu"], ["PSE-EE", 12, "psoe"], ["PP", 7, "pp"], ["Sumar", 1, "sumar"], ["Vox", 1, "vox"]] },
+  { comunidad: "ceuta", nombre: "Asamblea de Ceuta", ultimas: "28 de mayo de 2023", web: "https://www.ceuta.es", reparto: [["PP", 9, "pp"], ["PSOE", 6, "psoe"], ["Vox", 5, "vox"], ["MDyC", 3, "otros"], ["Ceuta Ya!", 2, "otros"]] },
+  { comunidad: "melilla", nombre: "Asamblea de Melilla", ultimas: "28 de mayo de 2023", web: "https://www.melilla.es", reparto: [["PP", 14, "pp"], ["CpM", 5, "otros"], ["PSOE", 3, "psoe"], ["Vox", 2, "vox"], ["SML", 1, "otros"]] },
+];
+
+export const PARLAMENTOS_FUENTE = {
+  titulo: "Composition of the Spanish autonomous parliaments (Wikipedia) y resultados de las andaluzas de 2026",
+  url: "https://en.wikipedia.org/wiki/Composition_of_the_Spanish_autonomous_parliaments",
+  revisado: "2026-12-06",
+};

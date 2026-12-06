@@ -102,7 +102,7 @@ export default function Gobiernos() {
           <a href={AUTONOMIAS_FUENTE.url} rel="noopener">
             {AUTONOMIAS_FUENTE.titulo}
           </a>
-          , revisado el {fechaLarga(AUTONOMIAS_FUENTE.revisado)}. La deuda de cada comunidad está en <Link href="/comunidades">Deuda</Link>.
+          , revisado el {fechaLarga(AUTONOMIAS_FUENTE.revisado)}. Los escaños de cada partido en cada parlamento, en <Link href="/parlamentos">Parlamentos autonómicos</Link>. La deuda de cada comunidad, en <Link href="/comunidades">Deuda</Link>.
         </p>
       </section>
 

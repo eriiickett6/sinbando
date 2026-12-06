@@ -2696,3 +2696,12 @@ a.chip { text-decoration: none; display: inline-block; }
 svg.punto { background: none; }
 .votacion-ficha .pagina-cabeza h1 { font-size: clamp(1.6rem, 3.2vw, 2.5rem); line-height: 1.15; max-width: 56rem; }
 .votacion-ficha .votacion-meta { font-family: var(--sans); }
+.parlamentos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 30rem), 1fr)); gap: 2rem 2.5rem; margin-bottom: 2rem; }
+.parlamento h2 { font-size: 1.25rem; margin: 0 0 0.2rem; }
+.parlamento-datos { margin: 0 0 0.7rem; font-size: 0.88rem; color: var(--tinta-suave); }
+.parlamento-gobierno { display: flex; gap: 0.45rem; align-items: baseline; font-size: 0.92rem; margin: 0.2rem 0; }
+.parlamento .reparto { margin-bottom: 0.6rem; }
+.portada-instituciones { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 2.5rem; align-items: start; }
+.portada-subtitulo { margin: 0 0 0.2rem; font-size: 1.1rem; }
+@media (max-width: 52rem) { .portada-instituciones { grid-template-columns: 1fr; } }
+.lista-votaciones.compacta h3 { font-size: 1rem; }
