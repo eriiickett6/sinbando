@@ -14,6 +14,7 @@ export const PARTIDOS: Partido[] = [
   { slug: "udc", nombre: "Unió Democràtica de Catalunya", siglas: "Unió", nota: "Partido disuelto en 2017." },
   { slug: "cc", nombre: "Coalición Canaria", siglas: "CC" },
   { slug: "gil", nombre: "Grupo Independiente Liberal", siglas: "GIL", nota: "Partido de Jesús Gil en Marbella, ya desaparecido." },
+  { slug: "pil", nombre: "Partido de Independientes de Lanzarote", siglas: "PIL", nota: "Partido insular de Lanzarote." },
   { slug: "podemos", nombre: "Podemos", siglas: "Podemos" },
   { slug: "vox", nombre: "Vox", siglas: "Vox" },
 ];

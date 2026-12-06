@@ -2709,3 +2709,15 @@ svg.punto { background: none; }
 .parlamento h2 a:hover { text-decoration: underline; }
 .provincias-diputados h3 { font-size: 1.02rem; margin: 0 0 0.4rem; display: flex; justify-content: space-between; border-bottom: 2px solid var(--tinta); padding-bottom: 0.25rem; }
 .provincias-diputados h3 span:first-child { display: inline-flex; align-items: center; gap: 0.4rem; }
+.aviso-dinero { background: var(--papel-2); border-radius: 1rem; padding: 1.2rem 1.5rem; max-width: 52rem; }
+.aviso-dinero ul { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.3rem; }
+.ranking-dinero { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.8rem; }
+.ranking-cabeza { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.ranking-cabeza h3 { margin: 0; font-size: 1.3rem; display: flex; align-items: center; gap: 0.5rem; }
+.ranking-cabeza h3 a { color: inherit; }
+.ranking-cabeza strong { font: 750 1.6rem/1.1 var(--serif); font-variant-numeric: tabular-nums; }
+.ranking-barra { display: block; width: 100%; height: 0.7rem; margin: 0.4rem 0 0.6rem; background: var(--papel-2); border-radius: 0.3rem; }
+.ranking-dinero ul { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.25rem; font-size: 0.95rem; }
+.ranking-dinero ul span, .lista-nofirme span { color: var(--tinta-suave); }
+.lista-nofirme { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.7rem; }
+.lista-nofirme li { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
