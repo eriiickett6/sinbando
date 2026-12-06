@@ -65,6 +65,16 @@ VOZ_PIPER=~/voz/es-carlfm-x-low.onnx python3 scripts/grabar-videos.py http://loc
 
 Cada vídeo indica que el documento es una recreación y cita el original.
 
+### Documentales horizontales
+
+Además del vídeo corto, cada caso puede tener un documental horizontal (1920x1080) de varios minutos, por capítulos: apertura, qué pasó, protagonistas, esquema con flechas, lo que dicen los tribunales (hoja recreada que se subraya), lo que falta, cronología, dinero, la otra versión, en qué punto está y fuentes. Las escenas están en `components/Documental.tsx` y las animaciones en `app/documental.css`. No usan fotos de personas reales: solo ilustraciones dibujadas, documentos recreados y diagramas.
+
+```bash
+FORMATO=documental VOZ_PIPER=~/voz/es-carlfm-x-low.onnx python3 scripts/grabar-videos.py http://localhost:3000 kitchen
+```
+
+Se guardan en `public/documentales/` y aparecen solos en `/documentales` y en la ficha del caso.
+
 ## Documentos oficiales
 
 `/documentos` lista todos los documentos oficiales que citan las fichas. Para guardar una copia de los PDF públicos (BOE, Banco de España, tribunales) con su huella SHA-256, ejecuta en el servidor antes de compilar:

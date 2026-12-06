@@ -18,6 +18,7 @@ export function Pie() {
           <ul>
             <li><Link href="/casos">Casos</Link></li>
             <li><Link href="/videos">Vídeos</Link></li>
+            <li><Link href="/documentales">Documentales</Link></li>
             <li><Link href="/personas">Personas</Link></li>
             <li><Link href="/partidos">Partidos</Link></li>
             <li><Link href="/comunidades">Deuda</Link></li>

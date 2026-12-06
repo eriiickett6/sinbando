@@ -315,7 +315,7 @@
 .p-frase-caja { position: relative; }
 .p-circulo { position: absolute; left: -30px; top: -40px; width: calc(100% + 60px); height: calc(100% + 80px); overflow: visible; }
 .p-circulo ellipse { fill: none; stroke: #d6363b; stroke-width: 4; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-dasharray: 3200; stroke-dashoffset: 3200; animation: p-traza 0.9s ease-out 2.4s both; }
-@keyframes p-traza { to { stroke-dashoffset: 0; } }
+@keyframes p-traza { 0% { opacity: 0; } 2% { opacity: 1; } 100% { opacity: 1; stroke-dashoffset: 0; } }
 .p-hoja-sello { position: absolute; right: 40px; bottom: -40px; }
 .p-hoja-sello .p-sello { background: #fbfbf8; font-size: 40px; animation: p-estampa 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.2) 2.9s both; }
 .p-hoja-sello .p-sello { --c: #c0262d; }

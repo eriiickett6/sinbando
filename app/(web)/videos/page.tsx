@@ -19,7 +19,10 @@ export default function Videos() {
     <div className="contenedor pagina">
       <header className="pagina-cabeza">
         <h1>Vídeos</h1>
-        <p>Cada caso explicado en menos de un minuto. Debajo de cada vídeo tienes la ficha completa con los documentos.</p>
+        <p>
+          Cada caso explicado en un minuto, en vertical como en las redes. Si quieres verlo a fondo, mira los{" "}
+          <Link href="/documentales">documentales</Link>.
+        </p>
       </header>
       <ul className="galeria-videos">
         {casos.map(({ caso, video }) => (

@@ -28,7 +28,7 @@ const COLOR: Record<Estado, string> = {
   archivado: "#6fdc9a",
 };
 
-function SelloPeli({ estado, grande = false }: { estado: Estado; grande?: boolean }) {
+export function SelloPeli({ estado, grande = false }: { estado: Estado; grande?: boolean }) {
   return (
     <span className={grande ? "p-sello p-sello-grande" : "p-sello"} data-estado={estado}>
       {ESTADOS[estado].etiqueta}
@@ -36,13 +36,13 @@ function SelloPeli({ estado, grande = false }: { estado: Estado; grande?: boolea
   );
 }
 
-function iniciales(nombre: string) {
+export function iniciales(nombre: string) {
   const partes = nombre.replace(/^(Partido|Convergència)\s/, "").split(/\s+/).filter((p) => /^[A-ZÁÉÍÓÚÑ]/.test(p));
   return (partes[0]?.[0] ?? "") + (partes[1]?.[0] ?? "");
 }
 
 // Texto que aparece palabra a palabra; los números se marcan con rotulador
-function Palabras({ texto, clase = "" }: { texto: string; clase?: string }) {
+export function Palabras({ texto, clase = "" }: { texto: string; clase?: string }) {
   const palabras = texto.split(/\s+/);
   return (
     <p className={`p-palabras ${clase}`}>
@@ -260,7 +260,7 @@ export function tomasDeCaso(caso: Caso): Toma[] {
                 </span>
               ) : (
                 <span key={i} className="p-signo">
-                  {c}
+                  {c === " " ? "\u00a0" : c}
                 </span>
               ),
             )}

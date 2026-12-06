@@ -1,4 +1,4 @@
-"""Graba el vídeo vertical con voz (1080x1920, 30 fps) de cada caso a partir de la página /video/[slug].
+"""Graba el vídeo vertical (o con FORMATO=documental, el documental horizontal) con voz (1080x1920, 30 fps) de cada caso a partir de la página /video/[slug].
 
 Uso, con la web arrancada (npm run start):
     python3 scripts/grabar-videos.py http://localhost:3000 [slug ...]
@@ -10,9 +10,12 @@ Los vídeos y sus portadas se guardan en public/videos/.
 import asyncio, os, re, subprocess, sys, tempfile, urllib.request, wave
 
 FPS = 30
-ANCHO, ALTO = 1080, 1920
+# FORMATO=documental graba los documentales horizontales (1920x1080) de /documental/[slug] en public/documentales
+DOCUMENTAL = os.environ.get("FORMATO") == "documental"
+ANCHO, ALTO = (1920, 1080) if DOCUMENTAL else (1080, 1920)
+RUTA = "documental" if DOCUMENTAL else "video"
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SALIDA = os.path.join(RAIZ, "public", "videos")
+SALIDA = os.path.join(RAIZ, "public", "documentales" if DOCUMENTAL else "videos")
 X264 = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", "-r", str(FPS)]
 VOZ = os.environ.get("VOZ_PIPER", os.path.expanduser("~/voz/voice-es-carlfm-x-low/es-carlfm-x-low.onnx"))
 
@@ -60,7 +63,7 @@ def ffmpeg(*args):
 
 
 async def grabar_toma(pagina, base, slug, n, carpeta):
-    await pagina.goto(f"{base}/video/{slug}?e={n}", wait_until="networkidle")
+    await pagina.goto(f"{base}/{RUTA}/{slug}?e={n}", wait_until="networkidle")
     await pagina.evaluate("document.fonts.ready")
     datos = await pagina.evaluate("({...document.querySelector('main').dataset})")
     total, animacion, narracion = int(datos["escenas"]), float(datos["animacion"]), datos["narracion"]
@@ -91,7 +94,7 @@ async def grabar_toma(pagina, base, slug, n, carpeta):
     cuadros = max(1, round(resto * FPS))
     mov = os.path.join(carpeta, f"{n:02d}-b.mp4")
     ffmpeg("-i", fijo, "-vf",
-           f"scale={ANCHO * 2}:{ALTO * 2},zoompan=z='1+0.0003*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={cuadros}:s={ANCHO}x{ALTO}:fps={FPS}",
+           f"scale={ANCHO * 2}:{ALTO * 2},zoompan=z='min(1+0.0003*on,1.04)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={cuadros}:s={ANCHO}x{ALTO}:fps={FPS}",
            "-frames:v", str(cuadros), *X264, mov + ".tmp.mp4")
     os.replace(mov + ".tmp.mp4", mov)
 
@@ -125,7 +128,7 @@ async def grabar_caso(navegador, base, slug):
         ffmpeg("-i", video, "-i", audio, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "128k",
                "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-shortest", "-movflags", "+faststart", final + ".tmp.mp4")
         os.replace(final + ".tmp.mp4", final)
-        ffmpeg("-ss", "1.5", "-i", final, "-frames:v", "1", "-vf", "scale=540:960", "-q:v", "4", os.path.join(SALIDA, f"{slug}.jpg"))
+        ffmpeg("-ss", "6.5" if DOCUMENTAL else "1.5", "-i", final, "-frames:v", "1", "-vf", "scale=960:540" if DOCUMENTAL else "scale=540:960", "-q:v", "4", os.path.join(SALIDA, f"{slug}.jpg"))
     await pagina.close()
 
 

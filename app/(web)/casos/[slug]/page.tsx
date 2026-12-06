@@ -5,7 +5,7 @@ import { escenasDeCaso } from "@/components/Escenas";
 import { Explicador } from "@/components/Explicador";
 import { Sello } from "@/components/Sello";
 import { VideoVertical } from "@/components/VideoVertical";
-import { videoDeCaso } from "@/lib/videos";
+import { documentalDeCaso, videoDeCaso } from "@/lib/videos";
 import { copiaLocal } from "@/lib/documentos";
 import { TarjetaCaso } from "@/components/TarjetaCaso";
 import { casoPorSlug, partidoPorSlug, todosLosCasos } from "@/lib/consultas";
@@ -32,6 +32,7 @@ export default async function FichaCaso({ params }: { params: Params }) {
     .filter((c) => c.slug !== caso.slug && c.partidos.some((p) => caso.partidos.includes(p)))
     .slice(0, 3);
   const video = videoDeCaso(caso.slug);
+  const documental = documentalDeCaso(caso.slug);
 
   return (
     <article>
@@ -60,6 +61,14 @@ export default async function FichaCaso({ params }: { params: Params }) {
         <section className="contenedor video-caso" aria-labelledby="t-video">
           <h2 id="t-video" className="sr">Vídeo explicativo</h2>
           <Explicador escenas={escenasDeCaso(caso)} titulo={caso.titulo} />
+        </section>
+      )}
+
+      {documental && (
+        <section className="contenedor documental-caso" aria-labelledby="t-documental">
+          <h2 id="t-documental">El documental</h2>
+          <p>El caso entero, por capítulos: qué pasó, quién es quién, la cronología, el dinero y la versión de la defensa.</p>
+          <VideoVertical mp4={documental.mp4} poster={documental.poster} titulo={caso.titulo} horizontal etiqueta="Documental" />
         </section>
       )}
 

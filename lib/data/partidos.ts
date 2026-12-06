@@ -11,8 +11,11 @@ export const PARTIDOS: Partido[] = [
   },
   { slug: "junts", nombre: "Junts per Catalunya", siglas: "Junts" },
   { slug: "pnv", nombre: "Partido Nacionalista Vasco", siglas: "PNV" },
+  { slug: "udc", nombre: "Unió Democràtica de Catalunya", siglas: "Unió", nota: "Partido disuelto en 2017." },
+  { slug: "cc", nombre: "Coalición Canaria", siglas: "CC" },
+  { slug: "gil", nombre: "Grupo Independiente Liberal", siglas: "GIL", nota: "Partido de Jesús Gil en Marbella, ya desaparecido." },
   { slug: "podemos", nombre: "Podemos", siglas: "Podemos" },
   { slug: "vox", nombre: "Vox", siglas: "Vox" },
 ];
 
-export const PARTIDOS_PENDIENTES = ["Sumar", "ERC", "EH Bildu", "BNG", "Coalición Canaria", "UPN"];
+export const PARTIDOS_PENDIENTES = ["Sumar", "ERC", "EH Bildu", "BNG", "UPN"];

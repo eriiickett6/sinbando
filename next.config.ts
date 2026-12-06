@@ -36,7 +36,7 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: "/videos/:archivo+",
+        source: "/:carpeta(videos|documentales)/:archivo+",
         headers: [{ key: "Cache-Control", value: "public, max-age=86400" }],
       },
     ];
