@@ -26,6 +26,17 @@ export function Pie() {
             <li><Link href="/documentos">Documentos oficiales</Link></li>
           </ul>
         </nav>
+        <nav aria-label="Instituciones">
+          <h2>Instituciones</h2>
+          <ul>
+            <li><Link href="/gobiernos">Quién gobierna dónde</Link></li>
+            <li><Link href="/municipios">Ayuntamientos</Link></li>
+            <li><Link href="/congreso">Diputados</Link></li>
+            <li><Link href="/senado">Senado</Link></li>
+            <li><Link href="/votaciones">Votaciones</Link></li>
+            <li><Link href="/leyes">Leyes</Link></li>
+          </ul>
+        </nav>
         <nav aria-labelledby="pie-web">
           <h2 id="pie-web">Sobre la web</h2>
           <ul>

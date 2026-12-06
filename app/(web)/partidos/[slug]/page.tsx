@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BarraEstados } from "@/components/BarraEstados";
+import { PoderPartido } from "@/components/PoderPartido";
 import { TarjetaCaso } from "@/components/TarjetaCaso";
 import { estadosPorPartido, partidoPorSlug, todosLosCasos } from "@/lib/consultas";
 
@@ -41,6 +42,7 @@ export default async function FichaPartido({ params }: { params: Params }) {
           <TarjetaCaso key={c.slug} caso={c} />
         ))}
       </ul>
+      <PoderPartido slug={partido.slug} />
     </div>
   );
 }

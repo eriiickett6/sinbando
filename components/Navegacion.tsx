@@ -6,12 +6,12 @@ import { usePathname } from "next/navigation";
 const ENLACES = [
   { href: "/casos", texto: "Casos" },
   { href: "/videos", texto: "Vídeos" },
-  { href: "/documentales", texto: "Documentales" },
-  { href: "/personas", texto: "Personas" },
+  { href: "/gobiernos", texto: "Quién gobierna" },
+  { href: "/votaciones", texto: "Votaciones" },
+  { href: "/municipios", texto: "Ayuntamientos" },
+  { href: "/congreso", texto: "Congreso" },
   { href: "/partidos", texto: "Partidos" },
   { href: "/comunidades", texto: "Deuda" },
-  { href: "/pactos", texto: "Pactos" },
-  { href: "/documentos", texto: "Documentos" },
 ];
 
 export function Navegacion() {

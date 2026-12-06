@@ -1254,4 +1254,39 @@ export const CASOS: Caso[] = [
     ],
     actualizado: "2026-12-06",
   },
+  {
+    slug: "camps-gurtel-valencia",
+    titulo: "Francisco Camps y la Gürtel valenciana",
+    partidos: ["pp"],
+    relacionPartido: "Camps fue presidente de la Generalitat con el PP. Fue absuelto; el PP valenciano sí fue condenado en otra pieza por financiación ilegal.",
+    estado: "absuelto",
+    tribunal: "Audiencia Nacional y TSJ de la Comunidad Valenciana",
+    periodo: "2004 a 2009",
+    entradilla:
+      "El expresidente valenciano se sentó dos veces en el banquillo por la trama Gürtel y salió absuelto las dos: en 2012 por los trajes y en 2024 por los contratos de la Generalitat con empresas de Correa.",
+    resumen: [
+      "En enero de 2012 un jurado popular absolvió a Camps, por cinco votos a cuatro, en la causa de los trajes regalados por la trama.",
+      "La Audiencia Nacional reabrió en 2018 la investigación sobre los contratos de la Generalitat con siete empresas del Grupo Correa, que entre 2004 y 2009 recibieron contratos menores por más de 1,8 millones de euros.",
+      "En mayo de 2024 la Audiencia Nacional le absolvió de tráfico de influencias y prevaricación: no encontró prueba ni indicio de que ordenara contratar a esas empresas. Sí condenó a los cabecillas de la trama, que aceptaron sus penas.",
+    ],
+    probado: ["La trama de Correa obtuvo contratos de la Generalitat, según la sentencia, sin que conste intervención de Camps."],
+    pendiente: [],
+    personas: [
+      { nombre: "Francisco Camps", papel: "Expresidente de la Generalitat Valenciana (PP)", estado: "absuelto", detalle: "Absuelto en 2012 (trajes) y en 2024 (contratos)." },
+      { nombre: "Francisco Correa", papel: "Cabecilla de la trama Gürtel", estado: "condena_firme", detalle: "Condenado tras aceptar la pena en la pieza de los contratos." },
+      { nombre: "Álvaro Pérez, 'El Bigotes'", papel: "Responsable de la trama en Valencia", estado: "condena_firme", detalle: "Condenado tras aceptar la pena." },
+    ],
+    hitos: [
+      { fecha: "2012-01", texto: "Un jurado absuelve a Camps en la causa de los trajes." },
+      { fecha: "2018-09", texto: "La Audiencia Nacional reabre la investigación de los contratos." },
+      { fecha: "2024-05-29", texto: "La Audiencia Nacional absuelve a Camps." },
+    ],
+    dinero: { cifra: "1,8 millones €", explicacion: "Contratos menores de la Generalitat a empresas del Grupo Correa entre 2004 y 2009." },
+    defensa: "Camps sostuvo siempre que no intervino en las contrataciones y que la cuestión era política, no jurídica. La Fiscalía Anticorrupción decidió no recurrir la absolución.",
+    fuentes: [
+      { titulo: "La Audiencia Nacional absuelve a Francisco Camps (CGPJ)", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-absuelve-a-Francisco-Camps-en-el-juicio-de-Gurtel-por-los-contratos-de-la-Generalitat-a-la-empresa-del-Grupo-Correa", tipo: "oficial" },
+      { titulo: "Camps, absuelto en su última causa (Valencia Plaza)", url: "https://valenciaplaza.com/camps-absuelto-gurtel", tipo: "prensa" },
+    ],
+    actualizado: "2026-12-06",
+  },
 ];

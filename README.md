@@ -123,3 +123,25 @@ No toca el cortafuegos. Si activas `ufw`, permite antes tu puerto de SSH (por ej
 - [ ] Erial: comprobar si el Supremo ya ha resuelto el recurso de Zaplana.
 - [ ] Mediador: fecha del juicio.
 - [ ] Pactos: sustituir el escrutinio provisional del 29-N por el definitivo de la Junta Electoral Central.
+
+## Datos oficiales automáticos (Congreso, Senado y ayuntamientos)
+
+Las secciones **Quién gobierna**, **Votaciones**, **Leyes**, **Congreso**, **Senado** y **Ayuntamientos** se alimentan de datos oficiales que el servidor descarga cada noche:
+
+| Script | Fuente | Qué guarda |
+| --- | --- | --- |
+| `scripts/importar/congreso.mjs` | Datos abiertos del Congreso | Diputados en activo, todas las votaciones del Pleno con el voto de cada diputado, iniciativas y leyes |
+| `scripts/importar/senado.mjs` | Datos abiertos del Senado | Senadores y votaciones del Pleno |
+| `scripts/importar/municipios.mjs` | Ministerio de Política Territorial (concejales.redsara.es) | Alcalde y concejales de cada ayuntamiento |
+
+Se guardan en `datos/vivos/` (fuera de git, así `git pull` nunca choca). Mientras no haya importación, la web usa la copia de arranque de `datos/semilla/` (votaciones y diputados de la XV Legislatura).
+
+Para activarlo en el servidor, una sola vez:
+
+```bash
+cd ~/sinbando && bash deploy/activar-datos.sh
+```
+
+Programa la importación a las 4:37 de cada día y lanza la primera, que tarda entre 20 y 40 minutos. El registro queda en `logs/importar.log`. No hace falta reiniciar la web: lee los ficheros nuevos sola.
+
+Los gobiernos autonómicos y el Gobierno central están en `lib/data/gobiernos.ts` y se revisan a mano.
