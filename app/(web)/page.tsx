@@ -196,6 +196,9 @@ export default function Portada() {
                 O mira <Link href="/gobiernos">quién gobierna dónde</Link>, los <Link href="/congreso">diputados de tu provincia</Link> y los{" "}
                 <Link href="/parlamentos">parlamentos autonómicos</Link>.
               </p>
+              <p className="nota">
+                ¿Con qué grupo coincides tú? <Link href="/test">Haz el test con 15 votaciones reales</Link>.
+              </p>
             </form>
             <div>
               <h3 className="portada-subtitulo">Últimas votaciones del Congreso</h3>

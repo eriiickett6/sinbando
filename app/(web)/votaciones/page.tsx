@@ -50,7 +50,7 @@ export default async function Votaciones({ searchParams }: { searchParams: Busqu
         <h1>Votaciones del Congreso</h1>
         <p>
           {datos.votaciones.length.toLocaleString("es-ES")} votaciones del Pleno de la {datos.legislatura} Legislatura, con lo que votó cada
-          grupo y cada diputado. Datos abiertos del Congreso, actualizados el {fechaLarga(datos.actualizado.slice(0, 10))}.
+          grupo y cada diputado. Datos abiertos del Congreso, actualizados el {fechaLarga(datos.actualizado.slice(0, 10))}. ¿Con quién coincides tú? <Link href="/test">Haz el test</Link>.
         </p>
       </header>
 
