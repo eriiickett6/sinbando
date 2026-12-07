@@ -41,7 +41,14 @@ SELECT ?persona ?personaLabel ?ccaaLabel ?inicio ?partidoLabel ?grupoLabel WHERE
 export async function todo() {
   try {
     const url = `${ENDPOINT}?format=json&query=${encodeURIComponent(CONSULTA)}`;
-    const json = JSON.parse(await descargar(url, { intentos: 3 }));
+    const json = JSON.parse(await descargar(url, {
+      intentos: 4,
+      // Wikidata exige un User-Agent que identifique el proyecto; los de navegador reciben 429.
+      cabeceras: {
+        "User-Agent": "SinBando/1.0 (https://github.com/eriiickett6/sinbando; web de transparencia política) node-fetch",
+        Accept: "application/sparql-results+json",
+      },
+    }));
     const filas = json.results?.bindings ?? [];
     const parlamentos = {};
     const vistos = new Set();

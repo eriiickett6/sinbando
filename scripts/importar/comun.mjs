@@ -16,20 +16,22 @@ const CABECERAS = {
 
 export const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
 
-export async function descargar(url, { intentos = 4, referer, binario = false } = {}) {
+export async function descargar(url, { intentos = 4, referer, binario = false, cabeceras = {} } = {}) {
   for (let i = 1; ; i++) {
     try {
-      const res = await fetch(url, { headers: { ...CABECERAS, ...(referer ? { Referer: referer } : {}) }, signal: AbortSignal.timeout(60000) });
+      const res = await fetch(url, { headers: { ...CABECERAS, ...(referer ? { Referer: referer } : {}), ...cabeceras }, signal: AbortSignal.timeout(60000) });
       if (!res.ok) {
-        const error = new Error(`GET ${url} -> ${res.status}`);
+        const error = new Error(`GET ${url.slice(0, 120)} -> ${res.status}`);
         error.estado = res.status;
+        error.espera = Number(res.headers.get("retry-after")) || 0;
         throw error;
       }
       return binario ? Buffer.from(await res.arrayBuffer()) : await res.text();
     } catch (err) {
       // Un 404 no se arregla reintentando.
       if (err.estado === 404 || i >= intentos) throw err;
-      await esperar(800 * i);
+      // 429 = demasiadas peticiones: se espera lo que pida el servidor (o 30 s, 60 s...).
+      await esperar(err.estado === 429 ? Math.max(err.espera * 1000, 30000 * i) : 800 * i);
     }
   }
 }
