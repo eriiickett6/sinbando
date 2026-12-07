@@ -28,8 +28,8 @@ export async function descargar(url, { intentos = 4, referer, binario = false, c
       }
       return binario ? Buffer.from(await res.arrayBuffer()) : await res.text();
     } catch (err) {
-      // Un 404 no se arregla reintentando.
-      if (err.estado === 404 || i >= intentos) throw err;
+      // Un 404 o un 403 (bloqueo) no se arreglan reintentando.
+      if (err.estado === 404 || err.estado === 403 || i >= intentos) throw err;
       // 429 = demasiadas peticiones: se espera lo que pida el servidor (o 30 s, 60 s...).
       await esperar(err.estado === 429 ? Math.max(err.espera * 1000, 30000 * i) : 800 * i);
     }
