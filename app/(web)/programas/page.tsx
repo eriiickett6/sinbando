@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { FUENTES, MEDIDAS, PARTIDOS_PROGRAMA, PERFILES } from "@/lib/data/programas";
+import { ETIQUETAS_UE, FUENTES, MEDIDAS, OBLIGACIONES_UE, PARTIDOS_PROGRAMA, PERFILES } from "@/lib/data/programas";
 import { Comparador } from "./Comparador";
 
 export const metadata: Metadata = {
@@ -28,6 +28,33 @@ export default function Programas() {
           menos pisos). Son promesas de campaña, no leyes, y salen de resúmenes publicados por medios: cada una enlaza al suyo.
         </p>
       </aside>
+
+      <section className="bloque obligaciones-ue" aria-labelledby="t-ue">
+        <h2 id="t-ue">
+          <span className="sello-ue">UE</span> Lo que no depende de quién gobierne
+        </h2>
+        <p>
+          Algunas cosas que aparecen en los programas, o que ninguno menciona, son en realidad obligaciones de la Unión Europea: España
+          tiene que cumplirlas gane quien gane. En las medidas verás estas etiquetas:{" "}
+          {Object.values(ETIQUETAS_UE).map((e, i) => (
+            <span key={e}>
+              {i > 0 && ", "}«{e}»
+            </span>
+          ))}
+          .
+        </p>
+        <ul className="lista-obligaciones">
+          {OBLIGACIONES_UE.map((o) => (
+            <li key={o.titulo}>
+              <h3>{o.titulo}</h3>
+              <p>{o.texto}</p>
+              <a href={o.fuente.url} target="_blank" rel="noopener nofollow" className="fuente-mini">
+                {o.fuente.titulo}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
 
       <Comparador perfiles={PERFILES} partidos={PARTIDOS_PROGRAMA} medidas={MEDIDAS} fuentes={FUENTES} />
 

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import type { Efecto, Medida, Perfil } from "@/lib/data/programas";
+import { ETIQUETAS_UE, type Efecto, type Medida, type Perfil } from "@/lib/data/programas";
 
 type Partido = { id: string; nombre: string; escanos: number; slug?: string; nota?: string };
 type Fuente = { titulo: string; url: string };
@@ -22,6 +22,7 @@ export function Comparador({
 }) {
   const [elegidos, setElegidos] = useState<Perfil[]>([]);
   const [verTodo, setVerTodo] = useState(false);
+  const [soloUE, setSoloUE] = useState(false);
 
   const alternar = (p: Perfil) => setElegidos((e) => (e.includes(p) ? e.filter((x) => x !== p) : [...e, p]));
 
@@ -36,7 +37,7 @@ export function Comparador({
   const porPartido = useMemo(
     () =>
       partidos.map((p) => {
-        const suyas = medidas.filter((m) => m.partido === p.id);
+        const suyas = medidas.filter((m) => m.partido === p.id && (!soloUE || m.ue));
         const relevantes = elegidos.length === 0 ? suyas : suyas.filter((m) => efectoPara(m));
         return {
           ...p,
@@ -47,7 +48,7 @@ export function Comparador({
         };
       }),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [elegidos, partidos, medidas],
+    [elegidos, partidos, medidas, soloUE],
   );
 
   const Item = ({ m, efecto }: { m: Medida; efecto?: Efecto }) => (
@@ -55,6 +56,17 @@ export function Comparador({
       {efecto && <span className="medida-efecto">{ETIQUETA[efecto]}</span>}
       <span className="medida-tema">{m.tema}</span>
       <p>{m.texto}</p>
+      {m.ue && (
+        <details className="nota-ue" data-tipo={m.ue.tipo}>
+          <summary>
+            <span className="sello-ue">UE</span> {ETIQUETAS_UE[m.ue.tipo]}
+          </summary>
+          <p>{m.ue.texto}</p>
+          <a href={m.ue.fuente.url} target="_blank" rel="noopener nofollow" className="fuente-mini">
+            {m.ue.fuente.titulo}
+          </a>
+        </details>
+      )}
       <a href={fuentes[m.fuente].url} target="_blank" rel="noopener nofollow" className="fuente-mini">
         {fuentes[m.fuente].titulo}
       </a>
@@ -73,6 +85,10 @@ export function Comparador({
             </label>
           ))}
         </div>
+        <label className="chip-perfil chip-ue">
+          <input type="checkbox" checked={soloUE} onChange={() => setSoloUE((v) => !v)} />
+          <span>Solo lo que tiene que ver con la UE</span>
+        </label>{" "}
         {elegidos.length > 0 && (
           <button type="button" className="enlace-boton" onClick={() => setElegidos([])}>
             Quitar filtros
@@ -91,9 +107,11 @@ export function Comparador({
                 {p.escanos} diputados{p.nota ? `. ${p.nota}` : ""}
               </p>
             </header>
-            {elegidos.length === 0 ? (
+            {p.todas.length === 0 ? (
+              <p className="nota">Ninguna de sus medidas resumidas tiene relación directa con normas europeas.</p>
+            ) : elegidos.length === 0 ? (
               <ul className="lista-medidas">
-                {(verTodo ? p.todas : p.todas.slice(0, 4)).map((m, i) => (
+                {(verTodo || soloUE ? p.todas : p.todas.slice(0, 4)).map((m, i) => (
                   <Item key={i} m={m} />
                 ))}
               </ul>
