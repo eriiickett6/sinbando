@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { BarraReparto, Punto, SinDatos } from "@/components/Graficos";
+import { BarraReparto, Punto } from "@/components/Graficos";
 import { AUTONOMIAS, PARLAMENTOS } from "@/lib/data/gobiernos";
 import { diputadosAutonomicos } from "@/lib/datos";
 import { familia, familiaDe } from "@/lib/familias";
@@ -21,8 +21,11 @@ export default async function Parlamento({ params }: { params: Params }) {
   if (!p) notFound();
   const gob = AUTONOMIAS.find((a) => a.slug === slug);
   const datos = diputadosAutonomicos();
-  const lista = datos?.parlamentos[slug] ?? [];
   const total = p.reparto.reduce((s, [, n]) => s + n, 0);
+  // Wikidata está incompleto en muchos parlamentos: una lista a medias confunde más que ayuda,
+  // así que solo se enseña si están localizados al menos el 90 % de los escaños.
+  const encontrados = datos?.parlamentos[slug] ?? [];
+  const lista = encontrados.length >= total * 0.9 ? encontrados : [];
   const porPartido = new Map<string, typeof lista>();
   for (const d of lista) {
     const k = d.grupo ?? d.partido ?? "Sin dato";
@@ -49,7 +52,13 @@ export default async function Parlamento({ params }: { params: Params }) {
       <section className="bloque" aria-labelledby="t-diputados">
         <h2 id="t-diputados">Diputados</h2>
         {lista.length === 0 ? (
-          <SinDatos que={`los diputados de ${p.nombre}`} />
+          <p className="nota">
+            Todavía no tenemos la lista completa de diputados de este parlamento. Mientras tanto, la oficial está en la{" "}
+            <a href={p.web} rel="noopener">
+              web del {p.nombre}
+            </a>
+            .
+          </p>
         ) : (
           <>
             <p className="nota">

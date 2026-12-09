@@ -43,7 +43,9 @@ export default function Parlamentos() {
               )}
               <p className="nota">
                 <Link href={`/parlamentos/${p.comunidad}`}>
-                  {dips?.parlamentos[p.comunidad]?.length ? `Ver los ${dips.parlamentos[p.comunidad].length} diputados` : "Diputados"}
+                  {(dips?.parlamentos[p.comunidad]?.length ?? 0) >= p.reparto.reduce((s, [, n]) => s + n, 0) * 0.9
+                    ? `Ver los ${dips!.parlamentos[p.comunidad].length} diputados`
+                    : "Escaños y gobierno"}
                 </Link>
                 . Sesiones y votaciones en la{" "}
                 <a href={p.web} rel="noopener">
