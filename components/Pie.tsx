@@ -25,6 +25,8 @@ export function Pie() {
             <li><Link href="/partidos">Partidos</Link></li>
             <li><Link href="/comunidades">Deuda</Link></li>
             <li><Link href="/pactos">Pactos</Link></li>
+            <li><Link href="/negociacion">Negociación PP y Vox</Link></li>
+            <li><Link href="/programas">Qué te da cada partido</Link></li>
             <li><Link href="/documentos">Documentos oficiales</Link></li>
           </ul>
         </nav>

@@ -316,7 +316,7 @@ export default function Portada() {
             </p>
             <LeyendaEscanos />
             <p className="aviso">
-              <Link href="/negociacion">Qué se sabe de la negociación entre PP y Vox</Link> · <Link href="/pactos">Todos los pactos desde 2023</Link>
+              <Link href="/negociacion">Qué se sabe de la negociación entre PP y Vox</Link> · <Link href="/programas">Qué te da y qué te quita cada partido</Link> · <Link href="/pactos">Todos los pactos desde 2023</Link>
             </p>
           </div>
         </div>

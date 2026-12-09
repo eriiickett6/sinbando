@@ -5,7 +5,7 @@ import { noticiasPublicadas } from "@/lib/noticias";
 import { SITE } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const fijas = ["", "/casos", "/dinero", "/videos", "/documentales", "/personas", "/partidos", "/comunidades", "/pactos", "/documentos", "/gobiernos", "/votaciones", "/test", "/noticias", "/negociacion", "/normas", "/leyes", "/congreso", "/senado", "/parlamentos", "/municipios", "/como-funciona", "/metodologia", "/financiacion"].map((r) => ({
+  const fijas = ["", "/casos", "/dinero", "/videos", "/documentales", "/personas", "/partidos", "/comunidades", "/pactos", "/documentos", "/gobiernos", "/votaciones", "/test", "/noticias", "/negociacion", "/programas", "/normas", "/leyes", "/congreso", "/senado", "/parlamentos", "/municipios", "/como-funciona", "/metodologia", "/financiacion"].map((r) => ({
     url: `${SITE.url}${r}`,
   }));
   const casos = CASOS.map((c) => ({ url: `${SITE.url}/casos/${c.slug}`, lastModified: c.actualizado }));

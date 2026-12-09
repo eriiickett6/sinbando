@@ -11,7 +11,7 @@ const ENLACES = [
   { href: "/gobiernos", texto: "Quién gobierna" },
   { href: "/votaciones", texto: "Votaciones" },
   { href: "/partidos", texto: "Partidos" },
-  { href: "/comunidades", texto: "Deuda" },
+  { href: "/programas", texto: "Programas" },
 ];
 
 export function Navegacion() {
