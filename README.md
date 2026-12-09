@@ -146,3 +146,15 @@ cd ~/sinbando && bash deploy/activar-datos.sh
 Programa la importación a las 4:37 de cada día y lanza la primera, que tarda entre 20 y 40 minutos. El registro queda en `logs/importar.log`. No hace falta reiniciar la web: lee los ficheros nuevos sola.
 
 Los gobiernos autonómicos y el Gobierno central están en `lib/data/gobiernos.ts` y se revisan a mano.
+
+## Noticias con IA y comentarios
+
+- `scripts/noticias/generar.mjs` lee RSS de fuentes oficiales (Tribunal Supremo, Audiencia Nacional, CGPJ, BOE) y de diez periódicos de
+  distintas líneas. Claude Haiku elige lo relevante y Claude Sonnet redacta la nota solo con lo que dicen las fuentes.
+  - Oficiales: se publican solas (salvo que la IA pida revisión).
+  - Prensa: solo temas que cuentan al menos dos medios distintos; quedan pendientes en `/admin`.
+- Activar: poner `ANTHROPIC_API_KEY`, `NOTICIAS_GASTO_MAX_MES` y `ADMIN_CLAVE` en el `.env` y ejecutar `bash deploy/activar-noticias.sh`
+  (cron cada 2 horas, log en `logs/noticias.log`). El gasto del mes se ve en `/admin` y se para solo al llegar al límite.
+- Comentarios: ejecutar `supabase/comentarios.sql` en Supabase, poner `SUPABASE_SERVICE_ROLE_KEY` en el `.env` y, en Supabase >
+  Authentication > URL Configuration, poner la URL de la web como Site URL y añadir `https://TU-DOMINIO/auth/callback` a Redirect URLs.
+  Los usuarios entran con un enlace por email; cada comentario pasa un filtro de palabras y una revisión con Claude Haiku.

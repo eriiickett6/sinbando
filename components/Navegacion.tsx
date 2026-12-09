@@ -4,12 +4,12 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const ENLACES = [
+  { href: "/noticias", texto: "Noticias" },
   { href: "/casos", texto: "Casos" },
   { href: "/videos", texto: "Vídeos" },
   { href: "/dinero", texto: "El dinero" },
   { href: "/gobiernos", texto: "Quién gobierna" },
   { href: "/votaciones", texto: "Votaciones" },
-  { href: "/municipios", texto: "Ayuntamientos" },
   { href: "/partidos", texto: "Partidos" },
   { href: "/comunidades", texto: "Deuda" },
 ];

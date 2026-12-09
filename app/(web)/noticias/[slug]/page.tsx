@@ -1,0 +1,103 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { headers } from "next/headers";
+import { notFound } from "next/navigation";
+import { Comentarios } from "@/components/Comentarios";
+import { fechaLarga } from "@/lib/formato";
+import { noticia } from "@/lib/noticias";
+import { partidoPorSlug } from "@/lib/consultas";
+import { SITE } from "@/lib/site";
+
+type Props = { params: Promise<{ slug: string }> };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
+  const n = noticia(slug);
+  if (!n || n.estado !== "publicada") return { title: "Noticia no encontrada" };
+  return { title: n.titulo, description: n.entradilla, openGraph: { type: "article", title: n.titulo, description: n.entradilla } };
+}
+
+export default async function PaginaNoticia({ params }: Props) {
+  const { slug } = await params;
+  const n = noticia(slug);
+  if (!n || n.estado !== "publicada") notFound();
+  const nonce = (await headers()).get("x-nonce") ?? undefined;
+  const fecha = n.publicada ?? n.creada;
+  const partidos = n.partidos.map(partidoPorSlug).filter((p) => p !== undefined);
+
+  const datosEstructurados = {
+    "@context": "https://schema.org",
+    "@type": "NewsArticle",
+    headline: n.titulo,
+    description: n.entradilla,
+    datePublished: fecha,
+    publisher: { "@type": "Organization", name: SITE.nombre },
+    isBasedOn: n.fuentes.map((f) => f.url),
+  };
+
+  return (
+    <article className="contenedor pagina estrecha noticia">
+      <nav className="miga" aria-label="Estás en">
+        <ol>
+          <li><Link href="/">Portada</Link></li>
+          <li><Link href="/noticias">Noticias</Link></li>
+        </ol>
+      </nav>
+      <header className="pagina-cabeza">
+        <p className="noticia-meta">
+          <span className="noticia-tipo" data-tipo={n.tipo}>{n.tipo === "oficial" ? "Fuente oficial" : "Resumen de prensa"}</span>
+          <time dateTime={fecha}>{fechaLarga(fecha.slice(0, 10))}</time>
+        </p>
+        <h1>{n.titulo}</h1>
+        <p className="noticia-entradilla">{n.entradilla}</p>
+      </header>
+
+      <div className="noticia-cuerpo">
+        {n.parrafos.map((p, i) => (
+          <p key={i}>{p}</p>
+        ))}
+      </div>
+
+      {partidos.length > 0 && (
+        <p className="nota">
+          Partidos mencionados:{" "}
+          {partidos.map((p, i) => (
+            <span key={p.slug}>
+              {i > 0 && ", "}
+              <Link href={`/partidos/${p.slug}`}>{p.siglas}</Link>
+            </span>
+          ))}
+          .
+        </p>
+      )}
+
+      <section className="bloque" aria-labelledby="t-fuentes">
+        <h2 id="t-fuentes">Fuentes</h2>
+        <ul className="lista-fuentes">
+          {n.fuentes.map((f) => (
+            <li key={f.url}>
+              <a href={f.url} rel="noopener nofollow" target="_blank">
+                {f.medio}: {f.titulo}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <aside className="aviso-ia" aria-label="Cómo se ha hecho esta noticia">
+        <p>
+          <strong>Noticia redactada con inteligencia artificial</strong> (Claude, de Anthropic) a partir de las fuentes enlazadas arriba.
+          {n.tipo === "oficial"
+            ? " Se publica de forma automática porque procede de una fuente oficial."
+            : " Una persona de la redacción la revisó antes de publicarla."}{" "}
+          Puede contener errores: ante cualquier duda, manda lo que diga la fuente original.{" "}
+          <Link href="/rectificar">Avísanos si ves un error</Link>.
+        </p>
+      </aside>
+
+      <Comentarios noticia={n.slug} />
+
+      <script type="application/ld+json" nonce={nonce} dangerouslySetInnerHTML={{ __html: JSON.stringify(datosEstructurados).replace(/</g, "\\u003c") }} />
+    </article>
+  );
+}

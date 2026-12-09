@@ -16,6 +16,7 @@ export function Pie() {
         <nav aria-labelledby="pie-explora">
           <h2 id="pie-explora">Explora</h2>
           <ul>
+            <li><Link href="/noticias">Noticias</Link></li>
             <li><Link href="/casos">Casos</Link></li>
             <li><Link href="/dinero">El dinero de la corrupción</Link></li>
             <li><Link href="/videos">Vídeos</Link></li>
@@ -46,6 +47,8 @@ export function Pie() {
             <li><Link href="/metodologia">Cómo trabajamos</Link></li>
             <li><Link href="/financiacion">Quién nos paga</Link></li>
             <li><Link href="/rectificar">Pedir una rectificación</Link></li>
+            <li><Link href="/normas">Normas de los comentarios</Link></li>
+            <li><Link href="/cuenta">Tu cuenta</Link></li>
           </ul>
         </nav>
         <nav aria-labelledby="pie-legal">
@@ -56,6 +59,13 @@ export function Pie() {
             <li><a href={`mailto:${SITE.correo}`}>{SITE.correo}</a></li>
           </ul>
         </nav>
+      </div>
+      <div className="contenedor pie-ia">
+        <p>
+          Las noticias de la sección Noticias están redactadas con inteligencia artificial (Claude, de Anthropic) a partir de las fuentes
+          que se enlazan en cada una. Las de fuentes oficiales se publican de forma automática y las de prensa las revisa una persona.
+          Pueden contener errores: manda siempre lo que diga la fuente original. Los casos, los datos y los vídeos no los escribe la IA.
+        </p>
       </div>
     </footer>
   );

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { noticiasPublicadas } from "@/lib/noticias";
 import { BarraEstados } from "@/components/BarraEstados";
 import { Contador } from "@/components/Contador";
 import { GraficoDeuda } from "@/components/GraficoDeuda";
@@ -24,6 +25,7 @@ import { BarraVoto } from "@/components/Graficos";
 import { resultadoDe } from "@/lib/votaciones";
 
 export default function Portada() {
+  const ultimasNoticias = noticiasPublicadas().slice(0, 4);
   const ultimasVotaciones = (votacionesCongreso()?.votaciones ?? []).filter((v) => v.titulo).slice(0, 4);
   const casos = todosLosCasos();
   const recuento = recuentoPorEstado();
@@ -104,6 +106,35 @@ export default function Portada() {
           </dl>
         </div>
       </section>
+
+      {ultimasNoticias.length > 0 && (
+        <section className="seccion" aria-labelledby="titulo-noticias">
+          <div className="contenedor">
+            <div className="seccion-cabeza">
+              <div>
+                <h2 id="titulo-noticias">Últimas noticias</h2>
+                <p>De tribunales, Gobierno y prensa, sin opinión y con la fuente enlazada. Redactadas con IA.</p>
+              </div>
+              <Link className="enlace-flecha" href="/noticias">
+                Todas las noticias
+              </Link>
+            </div>
+            <ol className="lista-noticias portada-noticias">
+              {ultimasNoticias.map((n) => (
+                <li key={n.slug}>
+                  <p className="noticia-meta">
+                    <span className="noticia-tipo" data-tipo={n.tipo}>{n.tipo === "oficial" ? "Fuente oficial" : "Resumen de prensa"}</span>
+                  </p>
+                  <h3>
+                    <Link href={`/noticias/${n.slug}`}>{n.titulo}</Link>
+                  </h3>
+                  <p>{n.entradilla}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+      )}
 
       <section className="seccion" aria-labelledby="titulo-casos">
         <div className="contenedor">
