@@ -87,9 +87,11 @@ export default async function PaginaNoticia({ params }: Props) {
       <aside className="aviso-ia" aria-label="Cómo se ha hecho esta noticia">
         <p>
           <strong>Noticia redactada con inteligencia artificial</strong> (Claude, de Anthropic) a partir de las fuentes enlazadas arriba.
-          {n.tipo === "oficial"
-            ? " Se publica de forma automática porque procede de una fuente oficial."
-            : " Una persona de la redacción la revisó antes de publicarla."}{" "}
+          {n.revisada
+            ? " Una persona de la redacción la revisó antes de publicarla."
+            : n.tipo === "oficial"
+              ? " Se publica de forma automática porque procede de una fuente oficial."
+              : " Se basa en lo publicado por los medios enlazados."}{" "}
           Puede contener errores: ante cualquier duda, manda lo que diga la fuente original.{" "}
           <Link href="/rectificar">Avísanos si ves un error</Link>.
         </p>

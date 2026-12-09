@@ -1,0 +1,204 @@
+[
+ {
+  "slug": "2026-12-07-pp-y-vox-pactan-recurrir-melilla-y-una-comision-sobre-el-sistema-electoral",
+  "titulo": "PP y Vox pactan recurrir el resultado de Melilla y pedir una comisión sobre el sistema electoral",
+  "entradilla": "Es el primer acuerdo público entre los dos partidos desde las elecciones del 29 de noviembre, según publican varios medios.",
+  "parrafos": [
+   "El PP y Vox anunciaron el 7 de diciembre, con notas de prensa idénticas, que recurrirán ante la Junta Electoral Central el resultado de Melilla, donde el único escaño fue para el PSOE.",
+   "También promoverán en el Congreso una comisión de investigación sobre las garantías del sistema electoral. Según la información publicada, estudiaría el censo y las incidencias del voto exterior.",
+   "La Junta Electoral de Melilla había rechazado el día anterior las quejas de los dos partidos por considerar insuficientes los datos aportados, y les remitió a la vía judicial ordinaria."
+  ],
+  "partidos": [
+   "pp",
+   "vox",
+   "psoe"
+  ],
+  "tipo": "prensa",
+  "estado": "publicada",
+  "creada": "2026-12-07T12:00:00Z",
+  "publicada": "2026-12-07T12:00:00Z",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Diari de Tarragona",
+    "titulo": "El PP y Vox pactan investigar las garantías del sistema electoral en el Congreso",
+    "url": "https://www.diaridetarragona.com/espana/277616/pp-vox-pactan-investigar-garantias-sistema-electoral-congreso.html"
+   },
+   {
+    "medio": "Demócrata",
+    "titulo": "La Junta Electoral de Melilla rechaza las quejas de PP y Vox y el PSOE conserva el escaño",
+    "url": "https://www.democrata.es/elecciones-generales-espana/melilla-junta-electoral-pp-vox-29n/"
+   },
+   {
+    "medio": "Vozpópuli",
+    "titulo": "La Junta Electoral de Melilla rechaza las quejas de PP y Vox",
+    "url": "https://www.vozpopuli.com/espana/politica/la-junta-electoral-de-melilla-rechaza-las-quejas-de-pp-y-vox-por-supuestas-anomalias-en-las-votaciones-del-29n.html"
+   }
+  ],
+  "modelo": "claude-opus-5-5"
+ },
+ {
+  "slug": "2026-12-06-feijoo-quiere-cerrar-el-programa-con-vox-antes-del-23-de-diciembre",
+  "titulo": "Feijóo quiere cerrar el programa con Vox antes del 23 de diciembre",
+  "entradilla": "El líder del PP ve «prioritario» un Gobierno de coalición con Vox y cree muy difícil que la investidura llegue antes del 6 de enero.",
+  "parrafos": [
+   "En una conversación informal con periodistas en el Congreso, durante el Día de la Constitución, Alberto Núñez Feijóo dijo que espera cerrar un acuerdo de programa con Vox antes del 23 de diciembre, cuando se constituyen las nuevas Cortes.",
+   "Según publican varios medios, el pacto que se negocia se limita por ahora al programa y no incluye el reparto de cargos. Vox sostiene lo mismo: primero las medidas y después quién ocupa cada puesto.",
+   "Feijóo se comprometió a ser transparente con el acuerdo, aunque defendió la discreción durante la negociación."
+  ],
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "tipo": "prensa",
+  "estado": "publicada",
+  "creada": "2026-12-06T18:00:00Z",
+  "publicada": "2026-12-06T18:00:00Z",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Infobae",
+    "titulo": "El PP y Vox esperan cerrar un acuerdo programático antes del 23 de diciembre",
+    "url": "https://www.infobae.com/espana/2026/12/06/el-pp-y-vox-esperan-cerrar-un-acuerdo-programatico-antes-del-23-de-diciembre-como-primer-paso-para-acordar-un-gobierno-de-coalicion/"
+   },
+   {
+    "medio": "Diari Més",
+    "titulo": "Feijóo ve «prioritario» formar un gobierno de coalición con Vox",
+    "url": "https://www.diarimes.com/es/actualidad/261206/feijoo-veu-prioritari-fer-govern-coalicio-amb-vox-i-vol-tancar-acord-programatic-abans-23-desembre_245987.html"
+   },
+   {
+    "medio": "El Diario de Madrid",
+    "titulo": "Vox intentará cerrar un acuerdo programático con el PP antes del 23 de diciembre",
+    "url": "https://www.eldiariodemadrid.es/politica/vox-pp-acuerdo-programatico-antes-23-diciembre/20261208112633149027.html"
+   }
+  ],
+  "modelo": "claude-opus-5-5"
+ },
+ {
+  "slug": "2026-12-05-el-voto-exterior-da-un-escano-mas-al-psoe-en-a-coruna",
+  "titulo": "El voto exterior da un escaño más al PSOE en A Coruña",
+  "entradilla": "Tras contar el voto de los residentes en el extranjero, el PSOE pasa de 116 a 117 diputados y el BNG baja de 3 a 2.",
+  "parrafos": [
+   "El último escaño de A Coruña, que la noche electoral fue para el BNG, pasa al PSOE después del recuento del voto exterior, según el escrutinio publicado el 5 de diciembre.",
+   "El reparto queda así: PP 132, PSOE 117, Vox 52, ERC 11, Frente Amplio 10, EH Bildu 7, Junts 5, Adelante Andalucía 4, Compromís 3, PNV 3, BNG 2, Coalición Canaria 2 y UPN-PP 2.",
+   "PP, Vox y UPN siguen sumando 186 diputados, por encima de la mayoría absoluta de 176. Falta la proclamación oficial de los electos."
+  ],
+  "partidos": [
+   "psoe",
+   "bng",
+   "pp",
+   "vox"
+  ],
+  "tipo": "prensa",
+  "estado": "publicada",
+  "creada": "2026-12-05T12:00:00Z",
+  "publicada": "2026-12-05T12:00:00Z",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "Demócrata",
+    "titulo": "El nuevo resultado del 29N tras el voto CERA",
+    "url": "https://www.democrata.es/elecciones-generales-espana/nuevo-resultado-elecciones-29n-voto-cera/"
+   }
+  ],
+  "modelo": "claude-opus-5-5"
+ },
+ {
+  "slug": "2026-12-05-francina-armengol-presidira-la-gestora-del-psoe",
+  "titulo": "Francina Armengol presidirá la gestora del PSOE",
+  "entradilla": "El Comité Federal aprobó por unanimidad una dirección provisional de 22 miembros tras la dimisión de Pedro Sánchez.",
+  "parrafos": [
+   "El Comité Federal del PSOE aprobó el 5 de diciembre una comisión gestora de 22 miembros presidida por Francina Armengol, presidenta del Congreso en la legislatura que termina. Es la primera mujer al frente del partido.",
+   "La gestora dirigirá el PSOE hasta después de las elecciones municipales y autonómicas del 23 de mayo de 2027 y decidirá cuándo se celebra el congreso extraordinario que elija al nuevo secretario general, según la información publicada."
+  ],
+  "partidos": [
+   "psoe"
+  ],
+  "tipo": "prensa",
+  "estado": "publicada",
+  "creada": "2026-12-05T16:00:00Z",
+  "publicada": "2026-12-05T16:00:00Z",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "Telesur",
+    "titulo": "PSOE designa a Francina Armengol como líder provisional",
+    "url": "https://www.telesurtv.net/psoe-francina-armengol-lider-sanchez/"
+   },
+   {
+    "medio": "Qué!",
+    "titulo": "Sánchez dimite al frente del PSOE: una gestora pilotará el partido hasta mayo",
+    "url": "https://www.que.es/2026/11/30/sanchez-dimite-psoe-gestora/"
+   }
+  ],
+  "modelo": "claude-opus-5-5"
+ },
+ {
+  "slug": "2026-12-02-feijoo-y-abascal-abren-la-negociacion-para-formar-gobierno",
+  "titulo": "Feijóo y Abascal abren la negociación para formar Gobierno",
+  "entradilla": "Los líderes del PP y de Vox se reunieron en un hotel de Madrid tres días después de las elecciones. No aclararon si Vox entrará en el Gobierno.",
+  "parrafos": [
+   "Alberto Núñez Feijóo y Santiago Abascal se reunieron el 2 de diciembre en Madrid para empezar a negociar la formación del nuevo Gobierno, según confirmaron después los dos partidos en sus comunicados.",
+   "En esas notas aseguraron que negocian «sin cláusulas ocultas» y con el objetivo de dar a España un Gobierno estable lo antes posible. No dijeron si Vox pedirá entrar en un Gobierno de coalición o apoyará desde fuera.",
+   "PP, Vox y UPN suman 186 de los 350 diputados, más que la mayoría absoluta."
+  ],
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "tipo": "prensa",
+  "estado": "publicada",
+  "creada": "2026-12-03T10:00:00Z",
+  "publicada": "2026-12-03T10:00:00Z",
+  "importancia": 5,
+  "fuentes": [
+   {
+    "medio": "Emol (con EFE)",
+    "titulo": "Feijóo y Abascal inician las negociaciones para formar gobierno",
+    "url": "https://www.emol.com/noticias/Internacional/2026/12/03/1218965/feijoo-abascal-negociaciones-gobierno-espana.html"
+   },
+   {
+    "medio": "France 24",
+    "titulo": "El PP y Vox abren las negociaciones para formar Gobierno",
+    "url": "https://www.france24.com/es/europa/20261203-el-pp-y-vox-abren-las-negociaciones-para-formar-gobierno-en-espa%C3%B1a-tras-su-mayor%C3%ADa-parlamentaria"
+   }
+  ],
+  "modelo": "claude-opus-5-5"
+ },
+ {
+  "slug": "2026-11-30-pedro-sanchez-dimite-como-secretario-general-del-psoe",
+  "titulo": "Pedro Sánchez dimite como secretario general del PSOE",
+  "entradilla": "Al día siguiente de perder las elecciones, Sánchez deja la dirección del partido y anuncia que no recogerá su acta de diputado.",
+  "parrafos": [
+   "Pedro Sánchez comunicó el 30 de noviembre a la dirección del PSOE su dimisión como secretario general, tras unas elecciones en las que los socialistas quedaron segundos.",
+   "También anunció que no recogerá su acta de diputado por Madrid. Seguirá como presidente del Gobierno en funciones hasta que haya un nuevo presidente investido.",
+   "Una gestora dirige el partido hasta después de las elecciones municipales y autonómicas de mayo de 2027."
+  ],
+  "partidos": [
+   "psoe"
+  ],
+  "tipo": "prensa",
+  "estado": "publicada",
+  "creada": "2026-11-30T12:00:00Z",
+  "publicada": "2026-11-30T12:00:00Z",
+  "importancia": 5,
+  "fuentes": [
+   {
+    "medio": "El Salto",
+    "titulo": "Pedro Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29N",
+    "url": "https://www.elsaltodiario.com/psoe/sanchez-dimite-secretario-general"
+   },
+   {
+    "medio": "Qué!",
+    "titulo": "Sánchez dimite al frente del PSOE y renuncia a su escaño",
+    "url": "https://www.que.es/2026/11/30/sanchez-dimite-psoe-gestora/"
+   },
+   {
+    "medio": "Diari de Tarragona",
+    "titulo": "Pedro Sánchez dimite",
+    "url": "https://www.diaridetarragona.com/espana/277009/pedro-sanchez-dimite.html"
+   }
+  ],
+  "modelo": "claude-opus-5-5"
+ }
+]

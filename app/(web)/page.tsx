@@ -311,12 +311,12 @@ export default function Portada() {
           <div className="revelar">
             <h2 id="titulo-congreso">El Congreso que sale del 29-N</h2>
             <p>
-              Reparto provisional de los 350 escaños. Hacen falta {CONGRESO_2026.mayoria} para gobernar con mayoría
+              Reparto de los 350 escaños, con el voto exterior ya contado. Hacen falta {CONGRESO_2026.mayoria} para gobernar con mayoría
               absoluta.
             </p>
             <LeyendaEscanos />
             <p className="aviso">
-              <Link href="/pactos">Todos los pactos de gobierno desde 2023</Link>
+              <Link href="/negociacion">Qué se sabe de la negociación entre PP y Vox</Link> · <Link href="/pactos">Todos los pactos desde 2023</Link>
             </p>
           </div>
         </div>

@@ -4,14 +4,16 @@
 export const GOBIERNO_CENTRAL = {
   presidente: "Pedro Sánchez",
   familia: "psoe",
-  formula: "Gobierno de coalición PSOE y Sumar, en funciones desde las elecciones generales del 29 de noviembre de 2026.",
+  formula: "Gobierno de coalición PSOE y Sumar, en funciones desde las elecciones generales del 29 de noviembre de 2026. Sánchez dimitió como líder del PSOE el 30 de noviembre; una gestora presidida por Francina Armengol dirige el partido.",
   siguiente:
-    "Las nuevas Cortes se constituyen el 23 de diciembre de 2026. Después, el rey abre la ronda de consultas y propone un candidato a la investidura. El PP ganó las elecciones y Alberto Núñez Feijóo es el candidato con más apoyos posibles.",
+    "Las nuevas Cortes se constituyen el 23 de diciembre de 2026. Después, el rey abre la ronda de consultas y propone un candidato. PP y Vox negocian desde el 2 de diciembre un programa común para investir a Alberto Núñez Feijóo.",
   fuentes: [
     { titulo: "Cuándo dejará Sánchez La Moncloa (Moncloa.com)", url: "https://www.moncloa.com/2026/12/02/sanchez-moncloa-gobierno-3478196/" },
     { titulo: "Cuándo se forma el nuevo Gobierno (Artículo 14)", url: "https://www.articulo14.es/politica/elecciones-generales/cuando-se-forma-el-nuevo-gobierno-tras-las-elecciones-generales-20261130.html" },
+    { titulo: "Sánchez dimite al frente del PSOE (Qué!)", url: "https://www.que.es/2026/11/30/sanchez-dimite-psoe-gestora/" },
+    { titulo: "PSOE designa a Francina Armengol (Telesur)", url: "https://www.telesurtv.net/psoe-francina-armengol-lider-sanchez/" },
   ],
-  revisado: "2026-12-06",
+  revisado: "2026-12-09",
 };
 
 export const PROXIMAS_CITAS = [

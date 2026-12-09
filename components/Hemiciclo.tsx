@@ -1,6 +1,6 @@
 import { CONGRESO_2026 } from "@/lib/data/pactos";
 
-const ORDEN = ["PSOE", "Resto", "BNG", "PNV", "CC", "UPN-PP", "PP", "Vox"];
+const ORDEN = ["Frente Amplio", "EH Bildu", "BNG", "Compromís", "Adelante Andalucía", "PSOE", "ERC", "Junts", "PNV", "CC", "UPN-PP", "PP", "Vox"];
 
 // Dibuja los 350 escaños como un hemiciclo, ordenados de izquierda a derecha.
 export function Hemiciclo() {
@@ -36,7 +36,7 @@ export function Hemiciclo() {
   return (
     <figure className="hemiciclo">
       <svg viewBox="0 0 400 215" role="img" aria-labelledby="hemi-t">
-        <title id="hemi-t">{`Reparto provisional del Congreso tras el 29 de noviembre de 2026: ${grupos
+        <title id="hemi-t">{`Reparto del Congreso tras el 29 de noviembre de 2026, con el voto exterior: ${grupos
           .map((g) => `${g.siglas} ${g.escanos}`)
           .join(", ")}.`}</title>
         {bloques.map((b) => (

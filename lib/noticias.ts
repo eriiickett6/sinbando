@@ -1,5 +1,5 @@
 import "server-only";
-import { mkdirSync, renameSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, renameSync, statSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { leerDatos } from "@/lib/datos";
 
@@ -19,12 +19,32 @@ export interface Noticia {
   creada: string;
   publicada?: string;
   modelo?: string;
+  /** true si una persona la aprobó desde /admin */
+  revisada?: boolean;
 }
 
 const RELATIVO = "noticias/noticias.json";
 
+// Las generadas en el servidor (vivos) se juntan con las de arranque (semilla); si coinciden, manda la del servidor.
+function leerUna(ruta: string): Noticia[] {
+  try {
+    const mtime = statSync(ruta).mtimeMs;
+    const c = cache.get(ruta);
+    if (c && c.mtime === mtime) return c.datos;
+    const datos = JSON.parse(readFileSync(ruta, "utf8")) as Noticia[];
+    cache.set(ruta, { mtime, datos });
+    return datos;
+  } catch {
+    return [];
+  }
+}
+const cache = new Map<string, { mtime: number; datos: Noticia[] }>();
+
 export function todasLasNoticias(): Noticia[] {
-  return leerDatos<Noticia[]>(RELATIVO)?.datos ?? [];
+  const vivas = leerUna(path.join(process.cwd(), "datos", "vivos", RELATIVO));
+  const semilla = leerUna(path.join(process.cwd(), "datos", "semilla", RELATIVO));
+  const vistas = new Set(vivas.map((n) => n.slug));
+  return [...vivas, ...semilla.filter((n) => !vistas.has(n.slug))];
 }
 
 export function noticiasPublicadas(): Noticia[] {
@@ -46,6 +66,7 @@ export function cambiarEstado(slug: string, estado: EstadoNoticia, cambios?: Par
     ...lista[i],
     ...cambios,
     estado,
+    revisada: estado === "publicada" ? true : lista[i].revisada,
     publicada: estado === "publicada" ? lista[i].publicada ?? new Date().toISOString() : lista[i].publicada,
   };
   const destino = path.join(process.cwd(), "datos", "vivos", RELATIVO);

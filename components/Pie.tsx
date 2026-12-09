@@ -63,7 +63,7 @@ export function Pie() {
       <div className="contenedor pie-ia">
         <p>
           Las noticias de la sección Noticias están redactadas con inteligencia artificial (Claude, de Anthropic) a partir de las fuentes
-          que se enlazan en cada una. Las de fuentes oficiales se publican de forma automática y las de prensa las revisa una persona.
+          que se enlazan en cada una. Las automáticas de prensa no se publican hasta que las aprueba una persona.
           Pueden contener errores: manda siempre lo que diga la fuente original. Los casos, los datos y los vídeos no los escribe la IA.
         </p>
       </div>

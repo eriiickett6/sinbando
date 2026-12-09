@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Hemiciclo, LeyendaEscanos } from "@/components/Hemiciclo";
 import { CONGRESO_2026, PACTOS } from "@/lib/data/pactos";
 import { fechaLarga } from "@/lib/formato";
@@ -20,14 +21,17 @@ export default function Pactos() {
         <Hemiciclo />
         <div>
           <h2 id="t-congreso">El Congreso tras el 29 de noviembre de 2026</h2>
-          <p>Escrutinio provisional. Hacen falta {CONGRESO_2026.mayoria} escaños para la mayoría absoluta.</p>
+          <p>{CONGRESO_2026.estado} Hacen falta {CONGRESO_2026.mayoria} escaños para la mayoría absoluta.</p>
+          <p>
+            <Link href="/negociacion">Qué se sabe de la negociación entre PP y Vox</Link>
+          </p>
           <LeyendaEscanos />
           <p className="aviso">
             Fuente:{" "}
             <a href={CONGRESO_2026.fuente.url} rel="noopener noreferrer nofollow">
               {CONGRESO_2026.fuente.titulo}
             </a>
-            . Se actualizará con el escrutinio definitivo de la Junta Electoral Central.
+            . Falta la proclamación oficial de la Junta Electoral Central.
           </p>
         </div>
       </section>
