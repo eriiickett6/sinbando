@@ -1,6 +1,7 @@
 import Link from "next/link";
+import { Insignia } from "./Insignia";
 import { Sello } from "./Sello";
-import { nombresPartidos } from "@/lib/consultas";
+import { PARTIDOS } from "@/lib/data/partidos";
 import type { Caso } from "@/lib/types";
 
 export function TarjetaCaso({ caso }: { caso: Caso }) {
@@ -12,7 +13,11 @@ export function TarjetaCaso({ caso }: { caso: Caso }) {
       </h3>
       <p>{caso.entradilla}</p>
       <div className="caso-pie">
-        <strong>{nombresPartidos(caso.partidos)}</strong>
+        <span className="insignias">
+          {caso.partidos.map((s) => (
+            <Insignia key={s} clave={s} siglas={PARTIDOS.find((p) => p.slug === s)?.siglas ?? s} tam="mini" />
+          ))}
+        </span>
         <span>{caso.tribunal.split(" (")[0]}</span>
       </div>
     </li>

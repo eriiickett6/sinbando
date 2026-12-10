@@ -12,3 +12,9 @@ export function fechaLarga(iso: string): string {
 export function numero(valor: number, decimales = 0): string {
   return valor.toLocaleString("es-ES", { minimumFractionDigits: decimales, maximumFractionDigits: decimales });
 }
+
+/** 1.234.567 € → "1,2 millones €"; por debajo del millón, la cifra entera. */
+export function eurosCortos(euros: number): string {
+  if (euros >= 1_000_000) return `${numero(euros / 1_000_000, euros >= 10_000_000 ? 0 : 1)} millones €`;
+  return `${numero(euros)} €`;
+}

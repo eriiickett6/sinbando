@@ -1,10 +1,11 @@
 "use client";
 
 import Link from "next/link";
+import { Insignia } from "@/components/Insignia";
 import { useMemo, useState } from "react";
 import { ETIQUETAS_UE, type Efecto, type Medida, type Perfil } from "@/lib/data/programas";
 
-type Partido = { id: string; nombre: string; escanos: number; slug?: string; nota?: string };
+type Partido = { id: string; nombre: string; escanos: number; clave: string; slug?: string; nota?: string };
 type Fuente = { titulo: string; url: string };
 
 const ETIQUETA: Record<Efecto, string> = { da: "Te da", quita: "Te quita" };
@@ -98,9 +99,10 @@ export function Comparador({
 
       <div className="programas-partidos" aria-live="polite">
         {porPartido.map((p) => (
-          <article key={p.id} className="programa-partido">
+          <article key={p.id} className="programa-partido" data-partido={p.clave}>
             <header>
               <h2>
+                <Insignia clave={p.clave} siglas={p.id === "Frente Amplio" ? "FA" : p.id === "Adelante Andalucía" ? "AA" : p.id} />{" "}
                 {p.slug ? <Link href={`/partidos/${p.slug}`}>{p.nombre}</Link> : p.nombre}
               </h2>
               <p className="nota">

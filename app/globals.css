@@ -826,13 +826,6 @@ p {
       }
     }
 
-    .crecer {
-      transform-box: fill-box;
-      transform-origin: left center;
-      animation: crecer linear both;
-      animation-timeline: view();
-      animation-range: entry 10% cover 40%;
-    }
 
     @keyframes crecer {
       from {
@@ -2830,3 +2823,227 @@ svg.punto { background: none; }
 .lista-obligaciones h3 { font-size: 1.05rem; margin: 0 0 0.3rem; }
 .lista-obligaciones p { margin: 0 0 0.3rem; }
 .chip-ue { margin-top: 0.25rem; display: inline-block; }
+
+/* ---------- Colores de los partidos ---------- */
+[data-partido="pp"] { --partido: #1f5fbf; }
+[data-partido="psoe"] { --partido: #d2232a; }
+[data-partido="vox"] { --partido: #4c9a2a; }
+[data-partido="sumar"] { --partido: #d6336c; }
+[data-partido="frente-amplio"] { --partido: #c2185b; }
+[data-partido="podemos"] { --partido: #6b2e68; }
+[data-partido="junts"] { --partido: #1aa6a0; }
+[data-partido="cdc"] { --partido: #e07b00; }
+[data-partido="udc"] { --partido: #2d4f9e; }
+[data-partido="erc"] { --partido: #f2b200; }
+[data-partido="pnv"] { --partido: #2f7d5b; }
+[data-partido="bildu"] { --partido: #5e9e2f; }
+[data-partido="bng"] { --partido: #7fb6e3; }
+[data-partido="compromis"] { --partido: #e46c0a; }
+[data-partido="cc"] { --partido: #f2c200; }
+[data-partido="upn"] { --partido: #2a52be; }
+[data-partido="adelante"] { --partido: #2e7d32; }
+[data-partido="gil"] { --partido: #5b7f2a; }
+[data-partido="pil"] { --partido: #8a5a2b; }
+.insignia {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.4em;
+  padding: 0.28em 0.6em;
+  border-radius: 6px;
+  background: var(--partido, var(--tinta));
+  color: #fff;
+  font-family: var(--sans);
+  font-weight: 800;
+  font-size: 0.78rem;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  white-space: nowrap;
+  box-shadow: inset 0 -2px 0 rgb(0 0 0 / 0.18);
+}
+.insignia[data-claro] { color: #1b1b1b; }
+.insignia[data-tam="mini"] { font-size: 0.68rem; padding: 0.22em 0.45em; border-radius: 4px; }
+.insignia[data-tam="grande"] { font-size: clamp(1.4rem, 3vw, 2rem); padding: 0.4em 0.65em; border-radius: 12px; box-shadow: inset 0 -4px 0 rgb(0 0 0 / 0.18), 0 14px 30px -14px var(--partido); }
+.insignias { display: inline-flex; flex-wrap: wrap; gap: 0.3rem; }
+
+/* puntos de la leyenda de estados */
+.punto[data-estado="condena_firme"] { --c: var(--e-condena_firme); }
+.punto[data-estado="condena_supremo"] { --c: var(--e-condena_supremo); }
+.punto[data-estado="condena_recurrible"] { --c: var(--e-condena_recurrible); }
+.punto[data-estado="anulada_parcial"] { --c: var(--e-anulada_parcial); }
+.punto[data-estado="pendiente_sentencia"] { --c: var(--e-pendiente_sentencia); }
+.punto[data-estado="pendiente_juicio"] { --c: var(--e-pendiente_juicio); }
+.punto[data-estado="investigado"] { --c: var(--e-investigado); }
+.punto[data-estado="sancion_administrativa"] { --c: var(--e-sancion_administrativa); }
+.punto[data-estado="sobreseido"] { --c: var(--e-sobreseido); }
+.punto[data-estado="absuelto"] { --c: var(--e-absuelto); }
+.punto[data-estado="archivado"] { --c: var(--e-archivado); }
+
+.caso-pie { align-items: center; }
+.chip[data-partido]::before {
+  content: "";
+  display: inline-block;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 3px;
+  margin-right: 0.45rem;
+  background: var(--partido);
+  vertical-align: 0.05em;
+}
+.chip[data-partido][aria-pressed="true"] { background: var(--partido); border-color: var(--partido); color: #fff; }
+.chip[data-partido][aria-pressed="true"]::before { background: #fff; }
+.chip[aria-pressed="true"]:is([data-partido="erc"], [data-partido="cc"], [data-partido="bng"]) { color: #1b1b1b; }
+.chip[aria-pressed="true"]:is([data-partido="erc"], [data-partido="cc"], [data-partido="bng"])::before { background: #1b1b1b; }
+
+/* Tarjetas de partido con su color */
+.partidos { grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); }
+.partido { overflow: hidden; display: flex; flex-direction: column; gap: 0.6rem; padding-top: 1.35rem; }
+.partido::before { content: ""; position: absolute; inset: 0 0 auto; height: 5px; background: var(--partido, var(--tinta)); }
+.partido::after { content: ""; position: absolute; right: -2.5rem; top: -2.5rem; width: 7rem; height: 7rem; border-radius: 50%; background: var(--partido, var(--tinta)); opacity: 0.07; transition: transform 0.5s var(--curva); pointer-events: none; }
+.partido:hover::after { transform: scale(1.6); }
+.partido:hover { border-color: var(--partido); }
+.partido-cabeza { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.partido-escanos { font-size: 0.85rem; color: var(--tinta-suave); }
+.partido-escanos b { color: var(--tinta); font-size: 1.05rem; font-variant-numeric: tabular-nums; }
+.partido a { font-size: 1.2rem; line-height: 1.25; }
+.partido-cifras { display: flex; gap: 1.5rem; margin: 0; }
+.partido-cifras div { display: flex; flex-direction: column-reverse; }
+.partido-cifras dt { font-size: 0.8rem; color: var(--tinta-suave); }
+.partido-cifras dd { margin: 0; font-family: var(--serif); font-weight: 700; font-size: 1.6rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.partido svg { margin-top: auto; }
+
+/* Página de un partido */
+.partido-heroe {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  padding-block: clamp(2rem, 5vw, 3.5rem) 0;
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--partido) 14%, #fff) 0%, #fff 100%);
+  border-bottom: 1px solid var(--regla);
+}
+.partido-heroe::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: -8rem;
+  top: -10rem;
+  width: 34rem;
+  height: 34rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--partido) 28%, transparent) 0%, transparent 70%);
+}
+.partido-heroe::after { content: ""; position: absolute; inset: 0 0 auto; height: 6px; background: var(--partido); }
+.partido-heroe-fila { display: flex; align-items: center; gap: clamp(1rem, 3vw, 1.75rem); margin: 1.5rem 0 1.75rem; }
+.partido-heroe h1 { margin: 0; font-size: clamp(2.2rem, 5.5vw, 4rem); line-height: 1.02; }
+.partido-nota { margin: 0.5rem 0 0; color: var(--tinta-suave); }
+.partido-datos { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 0; margin: 0; border-top: 1px solid var(--regla); }
+.partido-datos div { display: flex; flex-direction: column-reverse; padding: 1rem 1.25rem 1rem 0; }
+.partido-datos div + div { padding-left: 1.25rem; border-left: 1px solid var(--regla); }
+.partido-datos dt { font-size: 0.85rem; color: var(--tinta-suave); }
+.partido-datos dd { margin: 0; font-family: var(--serif); font-weight: 700; white-space: nowrap; font-size: clamp(1.5rem, 3vw, 2.1rem); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.partido-secciones { display: flex; gap: 0.25rem; overflow-x: auto; margin-top: 0.5rem; scrollbar-width: none; }
+.partido-secciones a { padding: 0.85rem 1rem; color: var(--tinta); text-decoration: none; font-weight: 600; border-bottom: 3px solid transparent; white-space: nowrap; transition: border-color 0.2s, color 0.2s; }
+.partido-secciones a:hover { border-bottom-color: var(--partido); }
+.pagina-partido-cuerpo { padding-block: 2.5rem 4rem; }
+.pagina-partido-cuerpo .bloque { scroll-margin-top: 6rem; }
+.pagina-partido :is(h2[id]) { scroll-margin-top: 6rem; }
+@media (max-width: 640px) {
+  .partido-heroe-fila { flex-direction: column; align-items: flex-start; }
+  .partido-datos div:nth-child(odd) { padding-left: 0; border-left: 0; }
+}
+.programa-partido { position: relative; overflow: hidden; }
+.programa-partido::before { content: ""; position: absolute; inset: 0 0 auto; height: 4px; background: var(--partido); }
+.programa-partido h2 { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+
+/* ---------- Cabecera de cada página ---------- */
+.pagina {
+  position: relative;
+  isolation: isolate;
+}
+.pagina::before {
+  /* banda suave con cuadrícula de papel milimetrado, solo arriba */
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 calc(50% - 50vw) auto;
+  height: 26rem;
+  background:
+    linear-gradient(90deg, rgb(20 32 51 / 0.045) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(0deg, rgb(20 32 51 / 0.045) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(180deg, var(--papel-2), transparent);
+  -webkit-mask-image: linear-gradient(180deg, #000 30%, transparent);
+  mask-image: linear-gradient(180deg, #000 30%, transparent);
+  pointer-events: none;
+}
+.pagina .pagina-cabeza {
+  position: relative;
+  padding-bottom: 1.75rem;
+  margin-bottom: 2.25rem;
+  border-bottom: 1px solid var(--regla);
+}
+.pagina .pagina-cabeza::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 4.5rem;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--foco);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pagina-cabeza h1,
+  .partido-heroe h1 { animation: sb-entrar 0.7s var(--curva) both; }
+  .pagina-cabeza h1 ~ *,
+  .partido-heroe-fila ~ * { animation: sb-entrar 0.7s 0.12s var(--curva) both; }
+  .partido-heroe .insignia { animation: sb-sello 0.6s 0.05s var(--curva) both; }
+  .pagina .pagina-cabeza::after { animation: sb-subrayado 0.9s 0.25s var(--curva) both; }
+}
+@keyframes sb-entrar { from { opacity: 0; translate: 0 14px; } to { opacity: 1; translate: 0 0; } }
+@keyframes sb-sello { from { opacity: 0; scale: 1.35; rotate: -6deg; } to { opacity: 1; scale: 1; rotate: 0deg; } }
+@keyframes sb-subrayado { from { width: 0; } to { width: 4.5rem; } }
+
+/* ---------- Aparición al hacer scroll ----------
+   Solo con CSS (animation-timeline): donde no se soporta, todo se ve sin animación. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    :is(.caso-tarjeta, .partido, .programa-partido, .lista-noticias > li, .lista-obligaciones > li, .posiciones > article, .bloque > h2, .seccion-cabeza, .test-tarjeta, .lista-medidas > li) {
+      animation: sb-aparecer linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 55%;
+    }
+    :is(.partido svg, .barra-estados > svg, .barra-suma) {
+      animation: sb-barra linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 100%;
+    }
+  }
+}
+@keyframes sb-aparecer { from { opacity: 0; translate: 0 26px; scale: 0.985; } to { opacity: 1; translate: 0 0; scale: 1; } }
+@keyframes sb-barra { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+
+/* Microinteracciones */
+.boton, .chip, .enlace-flecha { transition: transform 0.18s var(--curva), background-color 0.2s, color 0.2s, border-color 0.2s, box-shadow 0.2s; }
+.boton:active, .chip:active { transform: scale(0.97); }
+.lista-noticias h2 a, .lista-noticias h3 a { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size 0.35s var(--curva); }
+.lista-noticias h2 a:hover, .lista-noticias h3 a:hover { text-decoration: none; background-size: 100% 1px; }
+body { overflow-x: clip; }
+
+/* Datos rápidos de cada caso */
+.ficha-datos { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 0.9rem 1.5rem; margin: 1.5rem 0 0; padding-top: 1.25rem; border-top: 1px solid var(--regla); max-width: 44rem; }
+.ficha-datos div { display: flex; flex-direction: column; gap: 0.3rem; }
+.ficha-datos dt { font-size: 0.8rem; color: var(--tinta-suave); }
+.ficha-datos dd { margin: 0; font-weight: 600; font-size: 0.98rem; }
+.insignia-enlace { text-decoration: none; transition: transform 0.18s var(--curva); display: inline-block; }
+.insignia-enlace:hover { transform: translateY(-2px); }
+@media (prefers-reduced-motion: no-preference) {
+  .ficha-cabeza > * { animation: sb-entrar 0.6s var(--curva) both; }
+  .ficha-cabeza > :nth-child(2) { animation-delay: 0.08s; }
+  .ficha-cabeza > :nth-child(3) { animation-delay: 0.14s; }
+  .ficha-cabeza > :nth-child(4) { animation-delay: 0.2s; }
+  .ficha-cabeza > :nth-child(5) { animation-delay: 0.26s; }
+}
+.tira-partidos { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.6rem; padding-block: 1.5rem 0; font-size: 0.9rem; color: var(--tinta-suave); }
+.tira-partidos .insignia { font-size: 0.85rem; padding: 0.4em 0.7em; }

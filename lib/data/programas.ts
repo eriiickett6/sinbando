@@ -156,20 +156,20 @@ export const FUENTES = {
   elboletin: { titulo: "Los programas del 29N enfrentan las propuestas sobre vivienda, impuestos y salarios (El Boletín)", url: "https://www.elboletin.com/los-programas-electorales-del-29n-enfrentan-las-propuestas-de-los-partidos-sobre-vivienda-impuestos-y-salarios/" },
 } as const;
 
-export const PARTIDOS_PROGRAMA: { id: string; nombre: string; escanos: number; slug?: string; nota?: string }[] = [
-  { id: "PP", nombre: "Partido Popular", escanos: 132, slug: "pp", nota: "Programa «La Reconstrucción Nacional», 249 medidas." },
-  { id: "PSOE", nombre: "PSOE", escanos: 117, slug: "psoe", nota: "Programa «La fuerza de seguir avanzando», más de 370 compromisos." },
-  { id: "Vox", nombre: "Vox", escanos: 52, slug: "vox", nota: "Programa «Es sentido común», 115 medidas." },
-  { id: "ERC", nombre: "Esquerra Republicana", escanos: 11, slug: "erc" },
-  { id: "Frente Amplio", nombre: "Frente Amplio", escanos: 10, nota: "Programa de 18 capítulos." },
-  { id: "EH Bildu", nombre: "EH Bildu", escanos: 7 },
-  { id: "Junts", nombre: "Junts per Catalunya", escanos: 5, slug: "junts" },
-  { id: "Compromís", nombre: "Compromís", escanos: 3 },
-  { id: "PNV", nombre: "PNV", escanos: 3, slug: "pnv" },
-  { id: "BNG", nombre: "BNG", escanos: 2 },
-  { id: "CC", nombre: "Coalición Canaria", escanos: 2, slug: "cc" },
-  { id: "UPN", nombre: "UPN", escanos: 2, slug: "upn", nota: "Se presentó en coalición con el PP y no publicó propuestas propias sobre empleo." },
-  { id: "Adelante Andalucía", nombre: "Adelante Andalucía", escanos: 4 },
+export const PARTIDOS_PROGRAMA: { id: string; nombre: string; escanos: number; clave: string; slug?: string; nota?: string }[] = [
+  { id: "PP", clave: "pp", nombre: "Partido Popular", escanos: 132, slug: "pp", nota: "Programa «La Reconstrucción Nacional», 249 medidas." },
+  { id: "PSOE", clave: "psoe", nombre: "PSOE", escanos: 117, slug: "psoe", nota: "Programa «La fuerza de seguir avanzando», más de 370 compromisos." },
+  { id: "Vox", clave: "vox", nombre: "Vox", escanos: 52, slug: "vox", nota: "Programa «Es sentido común», 115 medidas." },
+  { id: "ERC", clave: "erc", nombre: "Esquerra Republicana", escanos: 11, slug: "erc" },
+  { id: "Frente Amplio", clave: "frente-amplio", nombre: "Frente Amplio", escanos: 10, nota: "Programa de 18 capítulos." },
+  { id: "EH Bildu", clave: "bildu", nombre: "EH Bildu", escanos: 7 },
+  { id: "Junts", clave: "junts", nombre: "Junts per Catalunya", escanos: 5, slug: "junts" },
+  { id: "Compromís", clave: "compromis", nombre: "Compromís", escanos: 3 },
+  { id: "PNV", clave: "pnv", nombre: "PNV", escanos: 3, slug: "pnv" },
+  { id: "BNG", clave: "bng", nombre: "BNG", escanos: 2 },
+  { id: "CC", clave: "cc", nombre: "Coalición Canaria", escanos: 2, slug: "cc" },
+  { id: "UPN", clave: "upn", nombre: "UPN", escanos: 2, slug: "upn", nota: "Se presentó en coalición con el PP y no publicó propuestas propias sobre empleo." },
+  { id: "Adelante Andalucía", clave: "adelante", nombre: "Adelante Andalucía", escanos: 4 },
 ];
 
 export const MEDIDAS: Medida[] = [

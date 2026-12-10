@@ -4,13 +4,15 @@ import { notFound } from "next/navigation";
 import { escenasDeCaso } from "@/components/Escenas";
 import { Explicador } from "@/components/Explicador";
 import { Sello } from "@/components/Sello";
+import { Insignia } from "@/components/Insignia";
+import { IMPORTES } from "@/lib/data/importes";
 import { VideoVertical } from "@/components/VideoVertical";
 import { documentalDeCaso, videoDeCaso } from "@/lib/videos";
 import { copiaLocal } from "@/lib/documentos";
 import { TarjetaCaso } from "@/components/TarjetaCaso";
 import { casoPorSlug, partidoPorSlug, todosLosCasos } from "@/lib/consultas";
 import { ESTADOS } from "@/lib/estado";
-import { fechaLarga } from "@/lib/formato";
+import { eurosCortos, fechaLarga } from "@/lib/formato";
 
 type Params = Promise<{ slug: string }>;
 
@@ -33,6 +35,7 @@ export default async function FichaCaso({ params }: { params: Params }) {
     .slice(0, 3);
   const video = videoDeCaso(caso.slug);
   const documental = documentalDeCaso(caso.slug);
+  const importe = IMPORTES.find((i) => i.slug === caso.slug);
 
   return (
     <article>
@@ -51,6 +54,39 @@ export default async function FichaCaso({ params }: { params: Params }) {
               <Sello estado={caso.estado} grande />
               <p className="estado-explicado">{ESTADOS[caso.estado].explicacion}</p>
               <p className="entradilla">{caso.entradilla}</p>
+              <dl className="ficha-datos">
+                <div>
+                  <dt>Partidos</dt>
+                  <dd className="insignias">
+                    {caso.partidos.map((s) => (
+                      <Link key={s} href={`/partidos/${s}`} className="insignia-enlace">
+                        <Insignia clave={s} siglas={partidoPorSlug(s)?.siglas ?? s} />
+                      </Link>
+                    ))}
+                  </dd>
+                </div>
+                <div>
+                  <dt>Tribunal</dt>
+                  <dd>{caso.tribunal.split(" (")[0]}</dd>
+                </div>
+                <div>
+                  <dt>Periodo</dt>
+                  <dd>{caso.periodo}</dd>
+                </div>
+                <div>
+                  <dt>Personas</dt>
+                  <dd>{caso.personas.length}</dd>
+                </div>
+                {importe && (
+                  <div>
+                    <dt>{importe.firmeza === "firme" ? "Dinero (sentencia firme)" : "Dinero (sin sentencia firme)"}</dt>
+                    <dd>
+                      {importe.aproximado ? "Unos " : ""}
+                      {eurosCortos(importe.euros)}
+                    </dd>
+                  </div>
+                )}
+              </dl>
             </header>
             {video && <VideoVertical mp4={video.mp4} poster={video.poster} titulo={caso.titulo} cargar="metadata" />}
           </div>

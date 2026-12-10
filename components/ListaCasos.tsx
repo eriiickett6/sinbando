@@ -88,6 +88,7 @@ export function ListaCasos({
               key={p.slug}
               type="button"
               className="chip"
+              data-partido={p.slug}
               aria-pressed={partido === p.slug}
               onClick={() => aplicar(estado, partido === p.slug ? "" : p.slug)}
             >

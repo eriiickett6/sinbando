@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { Insignia } from "@/components/Insignia";
+import { PARTIDOS_PROGRAMA } from "@/lib/data/programas";
 import { noticiasPublicadas } from "@/lib/noticias";
 import { BarraEstados } from "@/components/BarraEstados";
 import { Contador } from "@/components/Contador";
@@ -106,6 +108,16 @@ export default function Portada() {
           </dl>
         </div>
       </section>
+
+      <nav className="contenedor tira-partidos" aria-label="Partidos">
+        <span>Ver por partido:</span>
+        {PARTIDOS_PROGRAMA.filter((p) => p.slug).map((p) => (
+          <Link key={p.id} href={`/partidos/${p.slug}`} className="insignia-enlace" title={p.nombre}>
+            <Insignia clave={p.clave} siglas={p.id} />
+          </Link>
+        ))}
+        <Link href="/partidos">Todos</Link>
+      </nav>
 
       {ultimasNoticias.length > 0 && (
         <section className="seccion" aria-labelledby="titulo-noticias">
