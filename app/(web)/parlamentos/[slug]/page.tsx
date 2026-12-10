@@ -5,7 +5,10 @@ import { BarraReparto, Punto } from "@/components/Graficos";
 import { AUTONOMIAS, PARLAMENTOS } from "@/lib/data/gobiernos";
 import { diputadosAutonomicos } from "@/lib/datos";
 import { familia, familiaDe } from "@/lib/familias";
-import { fechaLarga } from "@/lib/formato";
+import { fechaLarga, numero } from "@/lib/formato";
+import { DEUDA_CCAA, DEUDA_FUENTE, DEUDA_TOTAL } from "@/lib/data/deuda";
+
+const norma = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 
 type Params = Promise<{ slug: string }>;
 
@@ -26,6 +29,11 @@ export default async function Parlamento({ params }: { params: Params }) {
   // así que solo se enseña si están localizados al menos el 90 % de los escaños.
   const encontrados = datos?.parlamentos[slug] ?? [];
   const lista = encontrados.length >= total * 0.9 ? encontrados : [];
+  const mayoria = Math.floor(total / 2) + 1;
+  const deuda = gob ? DEUDA_CCAA.find((d) => norma(d.ccaa).includes(norma(gob.nombre)) || norma(gob.nombre).includes(norma(d.ccaa))) : undefined;
+  const ordenado = [...p.reparto].sort((a, b) => b[1] - a[1]);
+  const primero = ordenado[0];
+  const otros = PARLAMENTOS.filter((x) => x.comunidad !== slug);
   const porPartido = new Map<string, typeof lista>();
   for (const d of lista) {
     const k = d.grupo ?? d.partido ?? "Sin dato";
@@ -47,7 +55,46 @@ export default async function Parlamento({ params }: { params: Params }) {
           {gob && ` Preside ${gob.presidente} (${gob.siglas}). ${gob.formula}.`}
         </p>
       </header>
+      <div className="dos-columnas">
+      <div>
       <BarraReparto etiqueta={`Escaños en ${p.nombre}`} partes={p.reparto.map(([s, n, f]) => ({ nombre: s, valor: n, color: familia(f).color }))} />
+
+      <section className="bloque" aria-labelledby="t-escanos">
+        <h2 id="t-escanos">Escaños por partido</h2>
+        <p>
+          La mayoría absoluta está en {mayoria} escaños. {primero[0]} es la primera fuerza con {primero[1]}
+          {primero[1] >= mayoria ? ", así que gobierna sin necesitar a nadie." : `: le faltan ${mayoria - primero[1]} para la mayoría absoluta.`}
+        </p>
+        <div className="tabla-scroll">
+          <table className="tabla tabla-escanos">
+            <thead>
+              <tr>
+                <th scope="col">Partido</th>
+                <th scope="col">Escaños</th>
+                <th scope="col">% de la cámara</th>
+                <th scope="col"><span className="visualmente-oculto">Proporción</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              {ordenado.map(([siglas, n, f]) => (
+                <tr key={siglas}>
+                  <th scope="row">
+                    <Punto color={familia(f).color} /> {siglas}
+                  </th>
+                  <td>{n}</td>
+                  <td>{numero((n / total) * 100, 1)} %</td>
+                  <td>
+                    <svg className="barra-fila" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true">
+                      <rect x="0" y="0" width="100" height="8" fill="#e3e7ec" />
+                      <rect x="0" y="0" width={(n / primero[1]) * 100} height="8" fill={familia(f).color} />
+                    </svg>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
 
       <section className="bloque" aria-labelledby="t-diputados">
         <h2 id="t-diputados">Diputados</h2>
@@ -104,6 +151,52 @@ export default async function Parlamento({ params }: { params: Params }) {
           cargan automáticamente.
         </p>
       </section>
+      </div>
+      <aside>
+        {gob && (
+          <div className="panel" data-partido={gob.familia}>
+            <h2>Quién gobierna</h2>
+            <p>
+              <Punto color={familia(gob.familia).color} /> <strong>{gob.presidente}</strong> ({gob.siglas}), presidente desde {gob.desde}.
+            </p>
+            <p>{gob.formula}.</p>
+            <p>
+              <strong>Próximas elecciones:</strong> {gob.elecciones === "Sin fecha" ? "sin fecha fijada" : gob.elecciones}.
+            </p>
+          </div>
+        )}
+        {deuda && (
+          <div className="panel">
+            <h2>Deuda de la comunidad</h2>
+            <span className="panel-cifra">{numero(deuda.pctPib, 1)} %</span>
+            <p>
+              del PIB regional, {DEUDA_FUENTE.periodo}. El límite legal es el {DEUDA_TOTAL.limiteLegalPct} %.{" "}
+              <Link href="/comunidades">Comparar con las demás</Link>.
+            </p>
+          </div>
+        )}
+        <div className="panel">
+          <h2>Enlaces</h2>
+          <ul>
+            <li>
+              <a href={p.web} rel="noopener" target="_blank">Web oficial del parlamento</a>
+            </li>
+            <li><Link href="/gobiernos">Quién gobierna en cada comunidad</Link></li>
+            <li><Link href="/pactos">Pactos de gobierno</Link></li>
+          </ul>
+        </div>
+        <div className="panel">
+          <h2>Otros parlamentos</h2>
+          <ul className="lista-compacta">
+            {otros.map((o) => (
+              <li key={o.comunidad}>
+                <Link href={`/parlamentos/${o.comunidad}`}>{o.nombre}</Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </aside>
+      </div>
     </div>
   );
 }

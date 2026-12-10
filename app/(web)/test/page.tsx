@@ -30,7 +30,7 @@ export default function PaginaTest() {
   const grupos = ORDEN.map((codigo) => ({ codigo, nombre: nombreGrupo(codigo), color: familiaDeGrupo(codigo).color }));
 
   return (
-    <div className="contenedor pagina estrecha">
+    <div className="contenedor pagina">
       <header className="pagina-cabeza">
         <h1>¿Con qué grupo del Congreso coincides?</h1>
         <p>
@@ -39,7 +39,38 @@ export default function PaginaTest() {
           abstención frente a voto suma medio. Todo está en las <Link href="/votaciones">votaciones</Link>.
         </p>
       </header>
-      {preguntas.length ? <Test preguntas={preguntas} grupos={grupos} /> : <SinDatos que="votaciones" />}
+      <div className="dos-columnas">
+        <div>{preguntas.length ? <Test preguntas={preguntas} grupos={grupos} /> : <SinDatos que="votaciones" />}</div>
+        <aside>
+          <div className="panel">
+            <h2>Cómo funciona</h2>
+            <ul>
+              <li>Cada pregunta es una votación real del Pleno, con su título oficial resumido.</li>
+              <li>La posición de cada grupo es lo que votó la mayoría de sus diputados.</li>
+              <li>Puedes saltarte las que no tengas claras: no cuentan.</li>
+              <li>No guardamos tus respuestas. Todo se calcula en tu navegador.</li>
+            </ul>
+          </div>
+          <div className="panel">
+            <h2>Las {preguntas.length} votaciones</h2>
+            <ol className="lista-test">
+              {preguntas.map((p) => (
+                <li key={p.id}>
+                  <Link href={`/votaciones/${p.id}`}>{p.pregunta}</Link>
+                  <span>{p.aprobada ? "Aprobada" : "Rechazada"}</span>
+                </li>
+              ))}
+            </ol>
+          </div>
+          <div className="panel">
+            <h2>Compara también</h2>
+            <ul>
+              <li><Link href="/programas">Qué te da o te quita cada programa</Link></li>
+              <li><Link href="/partidos">Ficha de cada partido</Link></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
     </div>
   );
 }

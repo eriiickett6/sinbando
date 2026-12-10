@@ -1,9 +1,13 @@
 import type { Metadata } from "next";
-import { BarraReparto, BarraVoto, Punto, SinDatos } from "@/components/Graficos";
+import { BarraReparto, BarraVoto, Punto } from "@/components/Graficos";
 import { senadores, votacionesSenado } from "@/lib/datos";
 import { familiaDe } from "@/lib/familias";
 import { fechaLarga } from "@/lib/formato";
 import { posicion } from "@/lib/votaciones";
+import Link from "next/link";
+import { CifrasPartidos, Fuentes, Tarjetas } from "@/components/Contexto";
+import { SENADO } from "@/lib/data/instituciones";
+import { PROXIMAS_CITAS } from "@/lib/data/gobiernos";
 
 export const metadata: Metadata = {
   title: "Senado: senadores y votaciones",
@@ -16,8 +20,62 @@ export default function Senado() {
   if (!datos) {
     return (
       <div className="contenedor pagina">
-        <h1>Senado</h1>
-        <SinDatos que="senadores" />
+        <header className="pagina-cabeza">
+          <h1>Senado</h1>
+          <p>
+            La cámara de los territorios: {SENADO.elegidos} senadores elegidos en las provincias e islas y el resto designados por los
+            parlamentos autonómicos. Mayoría absoluta de los elegidos: {SENADO.mayoria}.
+          </p>
+        </header>
+        <div className="dos-columnas">
+          <div>
+            <section className="bloque" aria-labelledby="t-29n">
+              <h2 id="t-29n">Lo que salió el 29 de noviembre</h2>
+              <CifrasPartidos
+                unidad="senadores elegidos"
+                filas={[
+                  ...SENADO.resultado2026.map((r) => ({ clave: r.clave, siglas: r.siglas, valor: r.senadores })),
+                  { clave: "vox", siglas: "Vox", valor: 5, detalle: "Ninguno por elección: los 5 son de designación autonómica." },
+                ]}
+              />
+              <p>{SENADO.resumen}</p>
+              <p>{SENADO.tresQuintos}</p>
+              <Fuentes fuentes={[SENADO.fuente]} />
+            </section>
+            <Tarjetas titulo="Para qué sirve el Senado" items={SENADO.funciones} />
+          </div>
+          <aside>
+            <div className="panel">
+              <h2>Próximas fechas</h2>
+              <ul>
+                {PROXIMAS_CITAS.slice(0, 3).map((c) => (
+                  <li key={c.fecha}>
+                    <strong>{c.fecha.length > 7 ? fechaLarga(c.fecha) : "Enero de 2027"}:</strong> {c.texto}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="panel">
+              <h2>Lista de senadores</h2>
+              <p>
+                La lista completa de senadores, con su provincia y grupo, y las votaciones del Pleno se cargan desde los datos abiertos del
+                Senado. Mientras tanto puedes consultarla en la{" "}
+                <a href="https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/index.html" rel="noopener" target="_blank">
+                  web oficial del Senado
+                </a>
+                .
+              </p>
+            </div>
+            <div className="panel">
+              <h2>Sigue leyendo</h2>
+              <ul>
+                <li><Link href="/negociacion">Negociación PP y Vox</Link></li>
+                <li><Link href="/pactos">Pactos de gobierno</Link></li>
+                <li><Link href="/congreso">Congreso de los Diputados</Link></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
       </div>
     );
   }

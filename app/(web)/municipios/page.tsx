@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BarraReparto, Punto, SinDatos } from "@/components/Graficos";
+import { BarraReparto, Punto } from "@/components/Graficos";
 import { idMunicipio, municipios } from "@/lib/datos";
 import { familia, familiaDe } from "@/lib/familias";
 import { fechaLarga } from "@/lib/formato";
+import { CifrasPartidos, Fuentes, Tarjetas } from "@/components/Contexto";
+import { MUNICIPALES_2023 } from "@/lib/data/instituciones";
 
 export const metadata: Metadata = {
   title: "Ayuntamientos: alcalde y concejales de cada municipio",
@@ -29,7 +31,35 @@ export default async function Municipios({ searchParams }: { searchParams: Busqu
           <h1>Ayuntamientos</h1>
           <p>Alcalde, concejales y partido de cada uno de los 8.131 municipios de España.</p>
         </header>
-        <SinDatos que="ayuntamientos" />
+        <section className="bloque" aria-labelledby="t-28m">
+          <h2 id="t-28m">Las últimas municipales, en toda España</h2>
+          <p>
+            Se votaron el {fechaLarga(MUNICIPALES_2023.fecha)}. {MUNICIPALES_2023.capitales} Las próximas son el{" "}
+            {fechaLarga(MUNICIPALES_2023.proximas)}.
+          </p>
+          <CifrasPartidos
+            unidad="concejales"
+            filas={MUNICIPALES_2023.partidos.map((p) => ({
+              clave: p.clave,
+              siglas: p.siglas,
+              valor: p.concejales,
+              detalle: `${p.porcentaje.toLocaleString("es-ES")} % de los votos`,
+            }))}
+          />
+          <Fuentes fuentes={MUNICIPALES_2023.fuentes} />
+        </section>
+        <Tarjetas titulo="Cómo se gobierna un ayuntamiento" items={MUNICIPALES_2023.comoFunciona} />
+        <div className="panel">
+          <h2>Busca tu municipio</h2>
+          <p>
+            El buscador de alcaldes y concejales se activa cuando el Ministerio de Política Territorial vuelve a publicar su registro (ahora
+            está en mantenimiento). Mientras tanto, consulta el{" "}
+            <a href="https://concejales.redsara.es/" rel="noopener" target="_blank">
+              registro oficial de cargos locales
+            </a>
+            .
+          </p>
+        </div>
       </div>
     );
   }

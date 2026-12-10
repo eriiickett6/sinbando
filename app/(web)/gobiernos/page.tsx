@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { BarraReparto, Punto } from "@/components/Graficos";
-import { AUTONOMIAS, AUTONOMIAS_FUENTE, CAPITALES, GOBIERNO_CENTRAL } from "@/lib/data/gobiernos";
+import { Hemiciclo } from "@/components/Hemiciclo";
+import { CifrasPartidos, Fuentes } from "@/components/Contexto";
+import { MUNICIPALES_2023 } from "@/lib/data/instituciones";
+import { AUTONOMIAS, AUTONOMIAS_FUENTE, CAPITALES, GOBIERNO_CENTRAL, PROXIMAS_CITAS } from "@/lib/data/gobiernos";
 import { idMunicipio, municipios, type Municipio } from "@/lib/datos";
 import { familia, familiaDe } from "@/lib/familias";
 import { fechaLarga } from "@/lib/formato";
@@ -46,6 +49,7 @@ export default function Gobiernos() {
         <p>El Gobierno de España, las 17 comunidades, Ceuta y Melilla, las capitales de provincia y cada uno de los ayuntamientos.</p>
       </header>
 
+      <div className="dos-columnas">
       <section className="bloque gobierno-central" aria-labelledby="t-central">
         <h2 id="t-central">Gobierno de España</h2>
         <p className="gobierno-presidente">
@@ -66,6 +70,26 @@ export default function Gobiernos() {
           . Mira también los <Link href="/pactos">pactos</Link> y las <Link href="/leyes">próximas votaciones</Link>.
         </p>
       </section>
+      <aside>
+        <div className="panel">
+          <h2>El nuevo Congreso</h2>
+          <Hemiciclo />
+          <p>
+            Mayoría absoluta: 176. PP, Vox y UPN suman 186. <Link href="/negociacion">Cómo va la negociación</Link>.
+          </p>
+        </div>
+        <div className="panel">
+          <h2>Próximas fechas</h2>
+          <ul>
+            {PROXIMAS_CITAS.map((c) => (
+              <li key={c.fecha}>
+                <strong>{c.fecha.length > 7 ? fechaLarga(c.fecha) : "Enero de 2027"}:</strong> {c.texto}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </aside>
+      </div>
 
       <section className="bloque" aria-labelledby="t-ccaa">
         <h2 id="t-ccaa">Comunidades y ciudades autónomas</h2>
@@ -138,10 +162,26 @@ export default function Gobiernos() {
             </ul>
           </>
         ) : (
-          <p>
-            Los datos de los ayuntamientos se descargan cada noche del Ministerio de Política Territorial y aparecerán aquí tras la primera
-            importación.
-          </p>
+          <>
+            <p>
+              Resultado de las municipales del {fechaLarga(MUNICIPALES_2023.fecha)} en toda España. Las próximas son el{" "}
+              {fechaLarga(MUNICIPALES_2023.proximas)}. {MUNICIPALES_2023.capitales}
+            </p>
+            <CifrasPartidos
+              unidad="concejales"
+              filas={MUNICIPALES_2023.partidos.map((p) => ({
+                clave: p.clave,
+                siglas: p.siglas,
+                valor: p.concejales,
+                detalle: `${p.porcentaje.toLocaleString("es-ES")} % de los votos`,
+              }))}
+            />
+            <Fuentes fuentes={MUNICIPALES_2023.fuentes} />
+            <p>
+              El alcalde de cada uno de los {MUNICIPALES_2023.municipios.toLocaleString("es-ES")} municipios aparecerá aquí cuando el
+              Ministerio de Política Territorial vuelva a publicar sus datos. Más en <Link href="/municipios">Ayuntamientos</Link>.
+            </p>
+          </>
         )}
       </section>
     </div>

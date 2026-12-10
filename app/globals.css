@@ -2680,7 +2680,9 @@ a.chip { text-decoration: none; display: inline-block; }
 .tarjeta-alcalde strong { font: 750 1.8rem/1.15 var(--serif); }
 .tarjeta-alcalde a { color: var(--azul-claro); }
 
-.gobierno-central { background: var(--papel-2); border-radius: 1rem; padding: 1.4rem 1.6rem; max-width: 52rem; }
+.gobierno-central { background: var(--papel-2); border-radius: 1rem; padding: 1.4rem 1.6rem; }
+.dos-columnas .gobierno-central { margin-top: 0; }
+.panel .hemiciclo { max-width: 100%; }
 .gobierno-presidente { font-size: 1.25rem; display: flex; align-items: center; gap: 0.5rem; }
 
 .lista-capitales { list-style: none; margin: 0; padding: 0; columns: 22rem; column-gap: 2rem; }
@@ -3047,3 +3049,40 @@ body { overflow-x: clip; }
 }
 .tira-partidos { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.6rem; padding-block: 1.5rem 0; font-size: 0.9rem; color: var(--tinta-suave); }
 .tira-partidos .insignia { font-size: 0.85rem; padding: 0.4em 0.7em; }
+
+/* Tarjetas explicativas y cifras por partido */
+.tarjetas-info { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
+.tarjetas-info li { background: var(--papel); border: 1px solid var(--regla); border-radius: 10px; padding: 1.1rem 1.25rem; position: relative; }
+.tarjetas-info li::before { content: ""; position: absolute; left: 1.25rem; top: -1px; width: 2.5rem; height: 3px; background: var(--foco); border-radius: 0 0 3px 3px; }
+.tarjetas-info h3 { font-size: 1.1rem; margin: 0.2rem 0 0.4rem; }
+.tarjetas-info p { margin: 0; color: var(--tinta-suave); font-size: 0.95rem; }
+.cifras-partidos { list-style: none; padding: 0; margin: 1.25rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; }
+.cifras-partidos li { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 0.35rem 0.75rem; padding: 1.1rem 1.25rem; border: 1px solid var(--regla); border-radius: 10px; background: var(--papel); border-top: 4px solid var(--partido); }
+.cifras-partidos .insignia { grid-row: span 2; }
+.cifra-grande { font-family: var(--serif); font-weight: 700; font-size: 2rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.cifra-unidad { font-size: 0.85rem; color: var(--tinta-suave); }
+.cifra-barra { grid-column: 1 / -1; width: 100%; height: 6px; border-radius: 3px; overflow: hidden; }
+.cifra-relleno { fill: var(--partido); }
+.cifra-detalle { grid-column: 1 / -1; font-size: 0.85rem; color: var(--tinta-suave); }
+.dos-columnas { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(16rem, 1fr); gap: clamp(1.5rem, 4vw, 3rem); align-items: start; }
+.dos-columnas > aside { position: sticky; top: 5.5rem; display: grid; gap: 1rem; }
+.panel { background: var(--papel-2); border-radius: 12px; padding: 1.25rem 1.4rem; }
+.panel h2, .panel h3 { font-size: 1.15rem; margin: 0 0 0.6rem; }
+.panel p { margin: 0.3rem 0; font-size: 0.95rem; }
+.panel ul { margin: 0; padding-left: 1.1rem; font-size: 0.95rem; }
+.panel-cifra { font-family: var(--serif); font-weight: 700; font-size: 2.4rem; line-height: 1.05; display: block; }
+@media (max-width: 900px) { .dos-columnas { grid-template-columns: 1fr; } .dos-columnas > aside { position: static; } }
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    :is(.tarjetas-info > li, .cifras-partidos > li, .panel) { animation: sb-aparecer linear both; animation-timeline: view(); animation-range: entry 0% entry 55%; }
+    .cifra-barra { animation: sb-barra linear both; animation-timeline: view(); animation-range: entry 0% entry 100%; }
+  }
+}
+.visualmente-oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.lista-compacta { list-style: none; padding: 0 !important; columns: 2; column-gap: 1rem; font-size: 0.88rem; }
+.lista-compacta li { break-inside: avoid; margin-bottom: 0.3rem; }
+.barra-fila { width: 100%; min-width: 6rem; height: 8px; border-radius: 4px; display: block; }
+.tabla-escanos td:nth-child(2), .tabla-escanos td:nth-child(3) { font-variant-numeric: tabular-nums; }
+.tabla-escanos td:last-child { width: 40%; }
+.lista-test { margin: 0; padding-left: 1.3rem; font-size: 0.9rem; display: grid; gap: 0.45rem; }
+.lista-test li span { display: block; font-size: 0.78rem; color: var(--tinta-suave); }
