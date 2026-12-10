@@ -8,6 +8,7 @@ import { fechaLarga } from "@/lib/formato";
 import { Tarjetas } from "@/components/Contexto";
 import { AUTONOMIAS, PARLAMENTOS } from "@/lib/data/gobiernos";
 import { MUNICIPALES_2023 } from "@/lib/data/instituciones";
+import { ciudadConDistritos } from "@/lib/data/distritos";
 
 const norma = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 
@@ -34,6 +35,7 @@ export default async function Municipio({ params }: { params: Params }) {
   const fam = familiaDe(m.alcalde?.partido);
   const comunidad = AUTONOMIAS.find((a) => norma(a.nombre) === norma(m.ccaa) || norma(m.ccaa).includes(norma(a.nombre)));
   const parlamento = comunidad && PARLAMENTOS.find((x) => x.comunidad === comunidad.slug);
+  const conDistritos = ciudadConDistritos(m.ine);
   const vecinos = (municipios()?.municipios ?? []).filter((x) => x.provincia === m.provincia && x.nombre !== m.nombre);
 
   return (
@@ -118,6 +120,21 @@ export default async function Municipio({ params }: { params: Params }) {
       </section>
 
       </>)}
+
+      {conDistritos && (
+        <section className="bloque" aria-labelledby="t-distritos">
+          <h2 id="t-distritos">Los {conDistritos.distritos.length} distritos de {m.nombre}</h2>
+          <p>{conDistritos.explicacion}</p>
+          <ul className="rejilla-provincias">
+            {conDistritos.distritos.map((d) => (
+              <li key={d.slug}>
+                <Link href={`/municipios/${m.ine}/distritos/${d.slug}`}>{d.nombre}</Link>
+                <span>{d.detalle ? `Regidor: ${d.detalle.regidor.nombre} (${d.detalle.regidor.partido})` : `Distrito ${d.numero}`}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <Tarjetas titulo={`Qué aprueba el ayuntamiento de ${m.nombre} y dónde verlo`} items={MUNICIPALES_2023.dondeSePublica} />
       <p className="nota">
