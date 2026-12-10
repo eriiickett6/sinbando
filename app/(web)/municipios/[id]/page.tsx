@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BarraReparto, Punto } from "@/components/Graficos";
-import { idMunicipio, municipioPorId, municipios } from "@/lib/datos";
+import { contratosMunicipales, idMunicipio, municipioPorId, municipios } from "@/lib/datos";
+import { ContratosMunicipio } from "@/components/ContratosMunicipio";
 import { familia, familiaDe } from "@/lib/familias";
 import { fechaLarga } from "@/lib/formato";
 import { Tarjetas } from "@/components/Contexto";
@@ -121,6 +122,8 @@ export default async function Municipio({ params }: { params: Params }) {
 
       </>)}
 
+      <ContratosMunicipio contratos={m.ine ? contratosMunicipales()?.municipios[m.ine] : undefined} nombre={`el Ayuntamiento de ${m.nombre}`} actualizado={contratosMunicipales()?.actualizado} />
+
       {conDistritos && (
         <section className="bloque" aria-labelledby="t-distritos">
           <h2 id="t-distritos">Los {conDistritos.distritos.length} distritos de {m.nombre}</h2>
@@ -163,7 +166,7 @@ export default async function Municipio({ params }: { params: Params }) {
               <Punto color={familia(comunidad.familia).color} /> <strong>{comunidad.presidente}</strong> ({comunidad.siglas})
             </p>
             <p>{comunidad.formula}.</p>
-            {parlamento && <p><Link href={`/parlamentos/${parlamento.comunidad}`}>Ver el {parlamento.nombre}</Link></p>}
+            {parlamento && <p><Link href={`/parlamentos/${parlamento.comunidad}`}>Escaños en el parlamento autonómico</Link></p>}
           </div>
         )}
         <div className="panel">

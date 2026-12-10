@@ -5,10 +5,11 @@ import * as congreso from "./congreso.mjs";
 import * as senado from "./senado.mjs";
 import * as municipios from "./municipios.mjs";
 import * as autonomicos from "./autonomicos.mjs";
+import * as contratos from "./contratos.mjs";
 
 const inicio = Date.now();
 const estado = {};
-for (const [nombre, modulo] of [["congreso", congreso], ["senado", senado], ["municipios", municipios], ["autonomicos", autonomicos]]) {
+for (const [nombre, modulo] of [["congreso", congreso], ["senado", senado], ["municipios", municipios], ["autonomicos", autonomicos], ["contratos", contratos]]) {
   const antes = process.exitCode;
   process.exitCode = 0;
   log(`== ${nombre} ==`);

@@ -102,4 +102,61 @@ export const CIUDADES_DISTRITOS: CiudadConDistritos[] = [
   },
 ];
 
+const slug = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const lista = (nombres: string[]): Distrito[] => nombres.map((nombre, i) => ({ slug: slug(nombre), nombre, numero: i + 1 }));
+const GENERICA = (ciudad: string, organo: string) =>
+  `${ciudad} se divide en distritos para acercar la gestión a los barrios. Cada uno tiene su ${organo}, con un concejal que la preside y representantes de los grupos municipales y de las entidades vecinales. Gestionan equipamientos y actividades del distrito y pueden proponer cosas al Ayuntamiento, pero el presupuesto y las ordenanzas los aprueba el pleno de la ciudad.`;
+
+CIUDADES_DISTRITOS.push(
+  {
+    ine: "46250",
+    ciudad: "València",
+    organo: "junta municipal de distrito",
+    explicacion: GENERICA("València", "junta municipal de distrito"),
+    fuente: { titulo: "Ajuntament de València", url: "https://www.valencia.es" },
+    distritos: lista(["Ciutat Vella", "L'Eixample", "Extramurs", "Campanar", "La Saïdia", "El Pla del Real", "L'Olivereta", "Patraix", "Jesús", "Quatre Carreres", "Poblats Marítims", "Camins al Grau", "Algirós", "Benimaclet", "Rascanya", "Benicalap", "Pobles del Nord", "Pobles de l'Oest", "Pobles del Sud"]),
+  },
+  {
+    ine: "41091",
+    ciudad: "Sevilla",
+    organo: "junta municipal de distrito",
+    explicacion: GENERICA("Sevilla", "junta municipal de distrito"),
+    fuente: { titulo: "Ayuntamiento de Sevilla", url: "https://www.sevilla.org" },
+    distritos: lista(["Casco Antiguo", "Macarena", "Nervión", "Cerro-Amate", "Sur", "Triana", "Norte", "San Pablo-Santa Justa", "Este-Alcosa-Torreblanca", "Bellavista-La Palmera", "Los Remedios"]),
+  },
+  {
+    ine: "50297",
+    ciudad: "Zaragoza",
+    organo: "junta municipal",
+    explicacion:
+      "Zaragoza tiene 15 juntas municipales en los distritos urbanos y juntas vecinales en los barrios rurales. Cada junta municipal la preside un concejal nombrado por la alcaldía y su pleno lo forman el presidente y diez vocales propuestos por los grupos según los votos en ese distrito. Gestionan subvenciones y actividades del distrito; el presupuesto y las ordenanzas los aprueba el pleno de la ciudad.",
+    fuente: { titulo: "Distritos de Zaragoza, Ayuntamiento de Zaragoza", url: "https://zaragoza.es/sede/servicio/distrito/" },
+    distritos: lista(["Actur-Rey Fernando", "Casablanca", "Casco Histórico", "Centro", "Delicias", "El Rabal", "La Almozara", "Las Fuentes", "Miralbueno", "Oliver-Valdefierro", "San José", "Santa Isabel", "Sur", "Torrero", "Universidad"]),
+  },
+  {
+    ine: "29067",
+    ciudad: "Málaga",
+    organo: "junta municipal de distrito",
+    explicacion: GENERICA("Málaga", "junta municipal de distrito"),
+    fuente: { titulo: "Ayuntamiento de Málaga", url: "https://www.malaga.eu" },
+    distritos: lista(["Centro", "Este", "Ciudad Jardín", "Bailén-Miraflores", "Palma-Palmilla", "Cruz de Humilladero", "Carretera de Cádiz", "Churriana", "Campanillas", "Puerto de la Torre", "Teatinos-Universidad"]),
+  },
+  {
+    ine: "48020",
+    ciudad: "Bilbao",
+    organo: "junta de distrito",
+    explicacion: GENERICA("Bilbao", "junta de distrito"),
+    fuente: { titulo: "Ayuntamiento de Bilbao", url: "https://www.bilbao.eus" },
+    distritos: lista(["Deusto", "Uribarri", "Otxarkoaga-Txurdinaga", "Begoña", "Ibaiondo", "Abando", "Errekalde", "Basurto-Zorroza"]),
+  },
+  {
+    ine: "35016",
+    ciudad: "Las Palmas de Gran Canaria",
+    organo: "junta municipal de distrito",
+    explicacion: GENERICA("Las Palmas de Gran Canaria", "junta municipal de distrito"),
+    fuente: { titulo: "Ayuntamiento de Las Palmas de Gran Canaria", url: "https://www.laspalmasgc.es" },
+    distritos: lista(["Vegueta, Cono Sur y Tafira", "Centro", "Isleta-Puerto-Guanarteme", "Ciudad Alta", "Tamaraceite-San Lorenzo-Tenoya"]),
+  },
+);
+
 export const ciudadConDistritos = (ine: string | null) => CIUDADES_DISTRITOS.find((c) => c.ine === ine);

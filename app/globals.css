@@ -3090,3 +3090,4 @@ body { overflow-x: clip; }
 .rejilla-provincias li { border: 1px solid var(--regla); border-radius: 8px; padding: 0.55rem 0.8rem; background: var(--papel); display: grid; }
 .rejilla-provincias span { font-size: 0.8rem; color: var(--tinta-suave); }
 .cifras-partidos li > strong { font-family: var(--serif); font-size: 1.25rem; }
+.contrato-organo { display: block; font-weight: 400; font-size: 0.8rem; color: var(--tinta-suave); }

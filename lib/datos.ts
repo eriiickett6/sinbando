@@ -197,3 +197,21 @@ export interface DiputadoAutonomico {
 export function diputadosAutonomicos() {
   return leerDatos<{ actualizado: string; fuente: string; parlamentos: Record<string, DiputadoAutonomico[]> }>("autonomicos/diputados.json")?.datos;
 }
+
+// ---------- Contratos municipales ----------
+export interface ContratoMunicipal {
+  id: string;
+  ine: string;
+  organo: string;
+  titulo: string;
+  tipo: string | null;
+  estado: string;
+  importe: number | null;
+  adjudicatario: string | null;
+  importeAdjudicado: number | null;
+  actualizado: string;
+  enlace: string | null;
+}
+export function contratosMunicipales() {
+  return leerDatos<{ actualizado: string; fuente: string; municipios: Record<string, ContratoMunicipal[]> }>("contratos/municipios.json")?.datos;
+}

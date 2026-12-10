@@ -4,6 +4,10 @@ import { notFound } from "next/navigation";
 import { Insignia } from "@/components/Insignia";
 import { ciudadConDistritos } from "@/lib/data/distritos";
 import { fechaLarga, numero } from "@/lib/formato";
+import { contratosMunicipales } from "@/lib/datos";
+import { ContratosMunicipio } from "@/components/ContratosMunicipio";
+
+const norma = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 
 type Params = Promise<{ id: string; slug: string }>;
 
@@ -28,6 +32,9 @@ export default async function PaginaDistrito({ params }: { params: Params }) {
   if (!r) notFound();
   const { ciudad, distrito: d } = r;
   const det = d.detalle;
+  const datosContratos = contratosMunicipales();
+  const patron = new RegExp(`distri[a-z]* (de |d')?(l'|la |les |el )?${norma(d.nombre).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`);
+  const contratos = datosContratos?.municipios[ciudad.ine]?.filter((c) => patron.test(norma(c.organo)));
   const otros = ciudad.distritos.filter((x) => x.slug !== d.slug);
 
   return (
@@ -110,6 +117,7 @@ export default async function PaginaDistrito({ params }: { params: Params }) {
               </p>
             </div>
           )}
+          <ContratosMunicipio contratos={contratos} nombre={`el distrito de ${d.nombre}`} actualizado={datosContratos?.actualizado} />
           <section className="bloque" aria-labelledby="t-como">
             <h2 id="t-como">Cómo funciona un distrito en {ciudad.ciudad}</h2>
             <p>{ciudad.explicacion}</p>
