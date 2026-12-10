@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { Comentarios } from "@/components/Comentarios";
+import { Opinion } from "@/components/Opinion";
+
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BarraReparto, Punto } from "@/components/Graficos";
@@ -137,6 +140,13 @@ export default async function Municipio({ params }: { params: Params }) {
             ))}
           </ul>
         </section>
+      )}
+
+      {m.ine && (
+        <>
+          <Opinion hilo={`mun-${m.ine}`} ruta={`/municipios/${m.ine}`} pregunta={`¿Cómo valoras la gestión del Ayuntamiento de ${m.nombre}?`} etiquetas={{ a_favor: "Bien", neutral: "Regular", en_contra: "Mal" }} />
+          <Comentarios hilo={`mun-${m.ine}`} ruta={`/municipios/${m.ine}`} titulo={`Vecinos de ${m.nombre}`} invitacion="Cuenta qué funciona y qué no en tu municipio: obras, limpieza, transporte, ayudas…" />
+        </>
       )}
 
       <Tarjetas titulo={`Qué aprueba el ayuntamiento de ${m.nombre} y dónde verlo`} items={MUNICIPALES_2023.dondeSePublica} />

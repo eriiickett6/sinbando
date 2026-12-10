@@ -3,6 +3,8 @@ import Link from "next/link";
 import { headers } from "next/headers";
 import { notFound } from "next/navigation";
 import { Comentarios } from "@/components/Comentarios";
+import { Opinion } from "@/components/Opinion";
+import { Anuncio } from "@/components/Anuncio";
 import { fechaLarga } from "@/lib/formato";
 import { noticia } from "@/lib/noticias";
 import { partidoPorSlug } from "@/lib/consultas";
@@ -97,7 +99,9 @@ export default async function PaginaNoticia({ params }: Props) {
         </p>
       </aside>
 
-      <Comentarios noticia={n.slug} />
+      <Anuncio hueco="articulo" />
+      <Opinion hilo={n.slug} ruta={`/noticias/${n.slug}`} pregunta="¿Qué te parece esta noticia?" />
+      <Comentarios hilo={n.slug} ruta={`/noticias/${n.slug}`} />
 
       <script type="application/ld+json" nonce={nonce} dangerouslySetInnerHTML={{ __html: JSON.stringify(datosEstructurados).replace(/</g, "\\u003c") }} />
     </article>

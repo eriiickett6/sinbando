@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { Comentarios } from "@/components/Comentarios";
+import { Opinion } from "@/components/Opinion";
+
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BarraVoto, Punto } from "@/components/Graficos";
@@ -117,6 +120,9 @@ export default async function Votacion({ params }: { params: Params }) {
       ) : (
         <p className="nota">Esta votación no tiene voto nominal publicado (por ejemplo, votaciones secretas o por asentimiento).</p>
       )}
+
+      <Opinion hilo={`vot-${r.id.toLowerCase()}`} ruta={`/votaciones/${r.id}`} pregunta="¿Y tú qué habrías votado?" etiquetas={{ a_favor: "A favor", neutral: "Abstención", en_contra: "En contra" }} />
+      <Comentarios hilo={`vot-${r.id.toLowerCase()}`} ruta={`/votaciones/${r.id}`} titulo="Debate" />
 
       <section className="bloque fuentes-votacion">
         <h2>Fuente</h2>

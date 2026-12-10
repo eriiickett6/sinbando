@@ -4,7 +4,7 @@ import { claveConfigurada, esAdmin } from "@/lib/admin";
 import { fechaLarga } from "@/lib/formato";
 import { gastoNoticias, todasLasNoticias } from "@/lib/noticias";
 import { clienteServicio } from "@/lib/sesion";
-import { decidirComentario, decidirNoticia, salirAdmin } from "./acciones";
+import { decidirComentario, decidirHilo, decidirNoticia, salirAdmin } from "./acciones";
 import { Entrar } from "./Entrar";
 
 export const metadata: Metadata = { title: "Administración", robots: { index: false, follow: false } };
@@ -37,6 +37,11 @@ export default async function PaginaAdmin() {
   const retenidos = sb
     ? (((await sb.from("comentarios").select("id, noticia, alias, texto, motivo, denuncias, creado").eq("estado", "retenido").order("creado", { ascending: false }).limit(100)).data ?? []) as Retenido[])
     : [];
+
+  const hilosRetenidos = sb
+    ? (((await sb.from("foro_hilos").select("id, titulo, texto, alias, motivo, creado").eq("estado", "retenido").order("creado", { ascending: false }).limit(50)).data ?? []) as { id: string; titulo: string; texto: string; alias: string; motivo: string | null; creado: string }[])
+    : [];
+  const suscriptores = sb ? ((await sb.from("boletin").select("email", { count: "exact", head: true })).count ?? 0) : 0;
 
   return (
     <div className="contenedor pagina estrecha admin">
@@ -94,7 +99,7 @@ export default async function PaginaAdmin() {
         {retenidos.map((c) => (
           <article key={c.id} className="admin-tarjeta">
             <p className="noticia-meta">
-              <strong>{c.alias}</strong> en <Link href={`/noticias/${c.noticia}`}>{c.noticia}</Link> · {c.motivo ?? ""}
+              <strong>{c.alias}</strong> en <code>{c.noticia}</code> · {c.motivo ?? ""}
               {c.denuncias ? ` · ${c.denuncias} denuncias` : ""}
             </p>
             <p>{c.texto}</p>
@@ -106,6 +111,26 @@ export default async function PaginaAdmin() {
             </form>
           </article>
         ))}
+      </section>
+
+      <section className="bloque" aria-labelledby="t-foro">
+        <h2 id="t-foro">Temas del foro retenidos ({hilosRetenidos.length})</h2>
+        {sb && hilosRetenidos.length === 0 && <p className="nota">No hay temas retenidos.</p>}
+        {hilosRetenidos.map((h) => (
+          <article key={h.id} className="admin-tarjeta">
+            <p className="noticia-meta">
+              <strong>{h.alias}</strong> · {h.motivo ?? ""}
+            </p>
+            <h3>{h.titulo}</h3>
+            <p>{h.texto}</p>
+            <form action={decidirHilo} className="admin-botones">
+              <input type="hidden" name="id" value={h.id} />
+              <button className="boton" type="submit" name="decision" value="mostrar">Publicar</button>
+              <button className="boton boton-fantasma" type="submit" name="decision" value="borrar">Borrar</button>
+            </form>
+          </article>
+        ))}
+        <p className="nota">Suscriptores del boletín: {suscriptores}.</p>
       </section>
 
       <section className="bloque" aria-labelledby="t-pub">

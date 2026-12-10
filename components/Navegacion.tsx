@@ -7,11 +7,11 @@ const ENLACES = [
   { href: "/noticias", texto: "Noticias" },
   { href: "/casos", texto: "Casos" },
   { href: "/videos", texto: "Vídeos" },
-  { href: "/dinero", texto: "El dinero" },
   { href: "/gobiernos", texto: "Quién gobierna" },
   { href: "/votaciones", texto: "Votaciones" },
   { href: "/partidos", texto: "Partidos" },
   { href: "/programas", texto: "Programas" },
+  { href: "/foro", texto: "Foro" },
 ];
 
 export function Navegacion() {

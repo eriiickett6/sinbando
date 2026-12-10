@@ -15,7 +15,7 @@ export default async function PaginaCuenta({ searchParams }: { searchParams: Pro
     <div className="contenedor pagina estrecha">
       <header className="pagina-cabeza">
         <h1>Tu cuenta</h1>
-        <p>Con una cuenta puedes comentar las noticias. Solo necesitas un email: te mandamos un enlace y entras sin contraseña.</p>
+        <p>Con una cuenta gratis puedes comentar, dar tu opinión en cada caso, votación, partido o ayuntamiento y escribir en el foro. Solo necesitas un email: te mandamos un enlace y entras sin contraseña.</p>
       </header>
       {error && (
         <p className="mensaje mensaje-error" role="alert">

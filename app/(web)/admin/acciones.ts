@@ -54,3 +54,15 @@ export async function decidirComentario(datos: FormData) {
   }
   revalidatePath("/admin");
 }
+
+export async function decidirHilo(datos: FormData) {
+  if (!(await esAdmin())) return;
+  const sb = clienteServicio();
+  const id = z.uuid().safeParse(datos.get("id"));
+  const decision = String(datos.get("decision"));
+  if (!sb || !id.success) return;
+  if (decision === "mostrar") await sb.from("foro_hilos").update({ estado: "visible", motivo: null }).eq("id", id.data);
+  if (decision === "borrar") await sb.from("foro_hilos").update({ estado: "borrado" }).eq("id", id.data);
+  revalidatePath("/admin");
+  revalidatePath("/foro");
+}

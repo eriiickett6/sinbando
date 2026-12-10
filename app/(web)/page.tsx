@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Anuncio } from "@/components/Anuncio";
 import { Insignia } from "@/components/Insignia";
 import { PARTIDOS_PROGRAMA } from "@/lib/data/programas";
 import { noticiasPublicadas } from "@/lib/noticias";
@@ -148,6 +149,10 @@ export default function Portada() {
         </section>
       )}
 
+      <div className="contenedor">
+        <Anuncio hueco="horizontal" />
+      </div>
+
       <section className="seccion" aria-labelledby="titulo-casos">
         <div className="contenedor">
           <div className="seccion-cabeza revelar">
@@ -266,6 +271,26 @@ export default function Portada() {
               </p>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="seccion seccion-participa" aria-labelledby="titulo-participa">
+        <div className="contenedor">
+          <h2 id="titulo-participa">Opina, debate y vigila a tu ayuntamiento</h2>
+          <ul className="tarjetas-info">
+            <li>
+              <h3>Tu opinión en cada ficha</h3>
+              <p>Cada caso, votación, partido y ayuntamiento tiene su votación y su debate. Di qué habrías votado tú.</p>
+            </li>
+            <li>
+              <h3>Foro con normas</h3>
+              <p>Debate con argumentos: se critica todo, pero sin insultos. <Link href="/foro">Entrar al foro</Link>.</p>
+            </li>
+            <li>
+              <h3>Tu municipio</h3>
+              <p>Los 8.132 ayuntamientos, sus contratos y sus distritos. <Link href="/municipios">Busca el tuyo</Link>.</p>
+            </li>
+          </ul>
         </div>
       </section>
 

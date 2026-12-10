@@ -3,6 +3,7 @@ import { headers } from "next/headers";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
 import { SITE } from "@/lib/site";
+import { ADSENSE_CLIENT } from "@/lib/monetizacion";
 import "../globals.css";
 
 export const metadata: Metadata = {
@@ -41,6 +42,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <Cabecera />
         <main id="contenido">{children}</main>
         <Pie />
+        {ADSENSE_CLIENT && (
+          <script async nonce={nonce} crossOrigin="anonymous" src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} />
+        )}
         <script
           type="application/ld+json"
           nonce={nonce}

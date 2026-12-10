@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { Comentarios } from "@/components/Comentarios";
+import { Opinion } from "@/components/Opinion";
+
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { escenasDeCaso } from "@/components/Escenas";
@@ -244,6 +247,11 @@ export default async function FichaCaso({ params }: { params: Params }) {
             <dd>{caso.personas.length}</dd>
           </dl>
         </aside>
+      </div>
+
+      <div className="contenedor participar">
+        <Opinion hilo={`caso-${caso.slug}`} ruta={`/casos/${caso.slug}`} pregunta="¿Cómo crees que ha actuado la justicia en este caso?" etiquetas={{ a_favor: "Bien", neutral: "No lo sé", en_contra: "Mal" }} />
+        <Comentarios hilo={`caso-${caso.slug}`} ruta={`/casos/${caso.slug}`} titulo="Debate" />
       </div>
 
       {relacionados.length > 0 && (

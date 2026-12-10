@@ -8,15 +8,19 @@ export function middleware(request: NextRequest) {
   const https =
     request.nextUrl.protocol === "https:" || request.headers.get("x-forwarded-proto") === "https";
 
+  // Con anuncios (ADSENSE_CLIENT en el .env) hay que abrir la CSP a Google: sus anuncios usan estilos en línea,
+  // imágenes y marcos de sus dominios. Sin anuncios, la CSP sigue siendo la estricta.
+  const anuncios = /^ca-pub-\d{10,20}$/.test(process.env.ADSENSE_CLIENT ?? "");
+  const google = "https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.gstatic.com https://*.adtrafficquality.google";
   const csp = [
     "default-src 'self'",
     `script-src 'self' 'nonce-${nonce}' 'strict-dynamic'${isDev ? " 'unsafe-eval'" : ""}`,
-    `style-src 'self'${isDev ? " 'unsafe-inline'" : ` 'nonce-${nonce}'`}`,
-    "img-src 'self' data:",
+    `style-src 'self'${isDev || anuncios ? " 'unsafe-inline'" : ` 'nonce-${nonce}'`}`,
+    `img-src 'self' data:${anuncios ? ` ${google}` : ""}`,
     "font-src 'self'",
-    "connect-src 'self'",
+    `connect-src 'self'${anuncios ? ` ${google}` : ""}`,
     "media-src 'self'",
-    "frame-src https://www.youtube-nocookie.com",
+    `frame-src https://www.youtube-nocookie.com${anuncios ? ` ${google}` : ""}`,
     "object-src 'none'",
     "base-uri 'self'",
     "form-action 'self'",

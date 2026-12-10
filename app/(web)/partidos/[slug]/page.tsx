@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { Comentarios } from "@/components/Comentarios";
+import { Opinion } from "@/components/Opinion";
+
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BarraEstados } from "@/components/BarraEstados";
@@ -93,6 +96,8 @@ export default async function FichaPartido({ params }: { params: Params }) {
         </section>
         <PoderPartido slug={partido.slug} />
         <ProgramaPartido slug={partido.slug} />
+        <Opinion hilo={`partido-${partido.slug}`} ruta={`/partidos/${partido.slug}`} pregunta={`¿Cómo valoras lo que está haciendo ${partido.nombre}?`} etiquetas={{ a_favor: "Bien", neutral: "Regular", en_contra: "Mal" }} />
+        <Comentarios hilo={`partido-${partido.slug}`} ruta={`/partidos/${partido.slug}`} titulo="Debate" />
       </div>
     </div>
   );

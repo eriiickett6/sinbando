@@ -1,11 +1,11 @@
 "use client";
 
 import { useActionState } from "react";
-import { comentar, type EstadoComentario } from "@/app/(web)/noticias/[slug]/acciones";
+import { comentar, type EstadoForm } from "@/app/(web)/participar/acciones";
 
-const inicial: EstadoComentario = { ok: false, mensaje: "" };
+const inicial: EstadoForm = { ok: false, mensaje: "" };
 
-export function FormularioComentario({ noticia, respuestaA }: { noticia: string; respuestaA?: string }) {
+export function FormularioComentario({ hilo, respuestaA }: { hilo: string; respuestaA?: string }) {
   const [estado, accion, enviando] = useActionState(comentar, inicial);
   return (
     <form key={estado.ok ? estado.intento : 0} action={accion} className="formulario formulario-comentario">
@@ -14,7 +14,7 @@ export function FormularioComentario({ noticia, respuestaA }: { noticia: string;
           {estado.mensaje}
         </p>
       )}
-      <input type="hidden" name="noticia" value={noticia} />
+      <input type="hidden" name="hilo" value={hilo} />
       <input type="hidden" name="respuesta_a" value={respuestaA ?? ""} />
       <label>
         {respuestaA ? "Tu respuesta" : "Tu comentario"}

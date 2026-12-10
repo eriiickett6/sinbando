@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { Comentarios } from "@/components/Comentarios";
+import { Opinion } from "@/components/Opinion";
+
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Insignia } from "@/components/Insignia";
@@ -118,6 +121,8 @@ export default async function PaginaDistrito({ params }: { params: Params }) {
             </div>
           )}
           <ContratosMunicipio contratos={contratos} nombre={`el distrito de ${d.nombre}`} actualizado={datosContratos?.actualizado} />
+          <Opinion hilo={`dist-${ciudad.ine}-${d.slug}`} ruta={`/municipios/${ciudad.ine}/distritos/${d.slug}`} pregunta={`¿Cómo valoras la gestión del distrito de ${d.nombre}?`} etiquetas={{ a_favor: "Bien", neutral: "Regular", en_contra: "Mal" }} />
+          <Comentarios hilo={`dist-${ciudad.ine}-${d.slug}`} ruta={`/municipios/${ciudad.ine}/distritos/${d.slug}`} titulo={`Vecinos de ${d.nombre}`} invitacion="Cuenta qué funciona y qué no en tu barrio." />
           <section className="bloque" aria-labelledby="t-como">
             <h2 id="t-como">Cómo funciona un distrito en {ciudad.ciudad}</h2>
             <p>{ciudad.explicacion}</p>

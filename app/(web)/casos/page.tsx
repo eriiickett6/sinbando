@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Anuncio } from "@/components/Anuncio";
 import { ListaCasos } from "@/components/ListaCasos";
 import { todosLosCasos } from "@/lib/consultas";
 import { PARTIDOS } from "@/lib/data/partidos";
@@ -23,6 +24,7 @@ export default async function Casos({ searchParams }: { searchParams: Params }) 
           primero las condenas firmes, al final los archivos.
         </p>
       </header>
+      <Anuncio hueco="horizontal" />
       <ListaCasos casos={casos} partidos={PARTIDOS} inicialEstado={unico(sp.estado)} inicialPartido={unico(sp.partido)} />
     </div>
   );
