@@ -167,7 +167,7 @@ export function votacionesSenado() {
 
 // ---------- Municipios ----------
 export function municipios() {
-  return leerDatos<{ actualizado: string; fuente: string; municipios: Municipio[] }>("municipios/municipios.json")?.datos;
+  return leerDatos<{ actualizado: string; fuente: string; soloLista?: boolean; municipios: Municipio[] }>("municipios/municipios.json")?.datos;
 }
 
 export const idMunicipio = (m: Municipio) =>

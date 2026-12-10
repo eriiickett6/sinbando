@@ -12,7 +12,7 @@ export function PoderPartido({ slug }: { slug: string }) {
   if (!fam) return null;
   const ccaa = AUTONOMIAS.filter((a) => a.familia === fam.id);
   const mun = municipios();
-  const alcaldias = mun ? mun.municipios.filter((m) => familiaDe(m.alcalde?.partido).id === fam.id).length : null;
+  const alcaldias = mun && !mun.soloLista ? mun.municipios.filter((m) => familiaDe(m.alcalde?.partido).id === fam.id).length : null;
   const grupo = Object.keys(GRUPOS_CONGRESO).find((g) => familiaDeGrupo(g).id === fam.id);
   const votos = grupo ? (votacionesCongreso()?.votaciones ?? []).filter((v) => v.grupos?.[grupo]).slice(0, 8) : [];
 

@@ -4,7 +4,7 @@ import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
+export const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 export const DATOS = process.env.DATOS_DIR ? path.resolve(process.env.DATOS_DIR) : path.join(RAIZ, "datos", "vivos");
 
 // Algunas webs oficiales devuelven 403 a clientes sin un User-Agent de navegador.

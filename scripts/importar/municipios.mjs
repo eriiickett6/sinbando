@@ -2,7 +2,8 @@
 // Fuente: Ministerio de Política Territorial, consulta de concejales (https://concejales.redsara.es/consulta/),
 // que enlaza un Excel con todos los cargos electos del mandato en curso.
 import readXlsxFile from "read-excel-file/node";
-import { descargar, guardar, limpiar, log } from "./comun.mjs";
+import { readFile } from "node:fs/promises";
+import { descargar, guardar, limpiar, log, RAIZ } from "./comun.mjs";
 
 const CONSULTA = "https://concejales.redsara.es/consulta/";
 
@@ -75,6 +76,14 @@ export async function todo() {
     // Según la versión, la librería devuelve las filas o una lista de hojas.
     const filas = Array.isArray(resultado[0]?.data) ? resultado[0].data : resultado;
     const municipios = leerFilas(filas);
+    // Completa con la lista del INE los municipios que no traiga el Excel, para que salgan todos.
+    try {
+      const lista = JSON.parse(await readFile(`${RAIZ}/datos/semilla/municipios/municipios.json`, "utf8")).municipios;
+      const tengo = new Set(municipios.map((m) => m.ine).filter(Boolean));
+      for (const m of lista) if (!tengo.has(m.ine)) municipios.push(m);
+    } catch (err) {
+      log(`Municipios: no pude leer la lista del INE (${err.message})`);
+    }
     const concejales = municipios.reduce((t, m) => t + m.cargos.length, 0);
     if (municipios.length < 7000) log(`Aviso: solo ${municipios.length} municipios en el Excel`);
     await guardar("municipios/municipios.json", { actualizado: new Date().toISOString(), fuente: url, municipios });

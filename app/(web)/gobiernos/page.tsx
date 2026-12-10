@@ -32,7 +32,8 @@ function capitales(lista: Municipio[]) {
 
 export default function Gobiernos() {
   const central = familia(GOBIERNO_CENTRAL.familia);
-  const datosMun = municipios();
+  const todosMun = municipios();
+  const datosMun = todosMun && !todosMun.soloLista ? todosMun : undefined;
   const porFamiliaCcaa = new Map<string, number>();
   for (const a of AUTONOMIAS) porFamiliaCcaa.set(a.familia, (porFamiliaCcaa.get(a.familia) ?? 0) + 1);
   const alcaldias = new Map<string, number>();

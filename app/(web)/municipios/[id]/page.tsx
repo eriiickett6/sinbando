@@ -2,9 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BarraReparto, Punto } from "@/components/Graficos";
-import { municipioPorId, municipios } from "@/lib/datos";
-import { familiaDe } from "@/lib/familias";
+import { idMunicipio, municipioPorId, municipios } from "@/lib/datos";
+import { familia, familiaDe } from "@/lib/familias";
 import { fechaLarga } from "@/lib/formato";
+import { Tarjetas } from "@/components/Contexto";
+import { AUTONOMIAS, PARLAMENTOS } from "@/lib/data/gobiernos";
+import { MUNICIPALES_2023 } from "@/lib/data/instituciones";
+
+const norma = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 
 type Params = Promise<{ id: string }>;
 
@@ -27,6 +32,9 @@ export default async function Municipio({ params }: { params: Params }) {
   const orden = (c: string) => (/^alcald|^presidente/i.test(c) ? 0 : /teniente/i.test(c) ? 1 : 2);
   const cargos = [...m.cargos].sort((a, b) => orden(a.cargo) - orden(b.cargo) || a.partido.localeCompare(b.partido, "es"));
   const fam = familiaDe(m.alcalde?.partido);
+  const comunidad = AUTONOMIAS.find((a) => norma(a.nombre) === norma(m.ccaa) || norma(m.ccaa).includes(norma(a.nombre)));
+  const parlamento = comunidad && PARLAMENTOS.find((x) => x.comunidad === comunidad.slug);
+  const vecinos = (municipios()?.municipios ?? []).filter((x) => x.provincia === m.provincia && x.nombre !== m.nombre);
 
   return (
     <div className="contenedor pagina">
@@ -41,9 +49,25 @@ export default async function Municipio({ params }: { params: Params }) {
         <h1>{m.nombre}</h1>
         <p>
           {m.provincia}
-          {m.ccaa ? `, ${m.ccaa}` : ""}. {m.cargos.length} cargos electos.
+          {m.ccaa ? `, ${m.ccaa}` : ""}.{m.ine ? ` Código INE ${m.ine}.` : ""}
+          {m.cargos.length > 0 && ` ${m.cargos.length} cargos electos.`}
         </p>
       </header>
+      <div className="dos-columnas">
+      <div>
+      {m.cargos.length === 0 && (
+        <div className="panel">
+          <h2>Alcalde y concejales</h2>
+          <p>
+            Todavía no tenemos los cargos de {m.nombre}. Se cargan del registro del Ministerio de Política Territorial, que ahora está en
+            mantenimiento; aparecerán aquí en cuanto vuelva. Mientras, puedes consultarlo en el{" "}
+            <a href="https://concejales.redsara.es/consulta/" rel="noopener" target="_blank">registro oficial de cargos locales</a>.
+          </p>
+          <p>
+            Las próximas elecciones municipales son el {fechaLarga(MUNICIPALES_2023.proximas)}.
+          </p>
+        </div>
+      )}
 
       {m.alcalde && (
         <section className="tarjeta-alcalde" aria-label="Alcaldía">
@@ -61,6 +85,7 @@ export default async function Municipio({ params }: { params: Params }) {
         </section>
       )}
 
+      {m.cargos.length > 0 && (<>
       <section className="bloque" aria-labelledby="t-pleno">
         <h2 id="t-pleno">Así está repartido el pleno</h2>
         <BarraReparto partes={partes} etiqueta="Concejales por lista" />
@@ -92,11 +117,52 @@ export default async function Municipio({ params }: { params: Params }) {
         </div>
       </section>
 
+      </>)}
+
+      <Tarjetas titulo={`Qué aprueba el ayuntamiento de ${m.nombre} y dónde verlo`} items={MUNICIPALES_2023.dondeSePublica} />
       <p className="nota">
-        Fuente: Ministerio de Política Territorial, consulta de alcaldes y concejales del mandato 2023-2027
-        {actualizado ? `, descargada el ${fechaLarga(actualizado.slice(0, 10))}` : ""}. Las votaciones de los plenos municipales no se
-        publican en un registro común; cada ayuntamiento cuelga sus actas en su web o sede electrónica.
+        No hay un registro común con los acuerdos de los {MUNICIPALES_2023.municipios.toLocaleString("es-ES")} plenos municipales: cada
+        ayuntamiento los publica por su cuenta. Enlaces útiles:{" "}
+        {MUNICIPALES_2023.enlaces.map((e, i) => (
+          <span key={e.url}>
+            {i > 0 && " · "}
+            <a href={e.url} rel="noopener" target="_blank">{e.titulo}</a>
+          </span>
+        ))}
+        .
       </p>
+      {m.cargos.length > 0 && (
+        <p className="nota">
+          Fuente de los cargos: Ministerio de Política Territorial, mandato 2023-2027
+          {actualizado ? `, descargada el ${fechaLarga(actualizado.slice(0, 10))}` : ""}.
+        </p>
+      )}
+      </div>
+      <aside>
+        {comunidad && (
+          <div className="panel">
+            <h2>Gobierno de {comunidad.nombre}</h2>
+            <p>
+              <Punto color={familia(comunidad.familia).color} /> <strong>{comunidad.presidente}</strong> ({comunidad.siglas})
+            </p>
+            <p>{comunidad.formula}.</p>
+            {parlamento && <p><Link href={`/parlamentos/${parlamento.comunidad}`}>Ver el {parlamento.nombre}</Link></p>}
+          </div>
+        )}
+        <div className="panel">
+          <h2>Otros municipios de {m.provincia}</h2>
+          <p>{(vecinos.length + 1).toLocaleString("es-ES")} municipios en la provincia.</p>
+          <ul className="lista-compacta">
+            {vecinos.slice(0, 24).map((v) => (
+              <li key={idMunicipio(v)}>
+                <Link href={`/municipios/${idMunicipio(v)}`}>{v.nombre}</Link>
+              </li>
+            ))}
+          </ul>
+          <p><Link href={`/municipios?provincia=${encodeURIComponent(m.provincia)}`}>Ver todos</Link></p>
+        </div>
+      </aside>
+      </div>
     </div>
   );
 }

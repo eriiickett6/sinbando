@@ -3086,3 +3086,6 @@ body { overflow-x: clip; }
 .tabla-escanos td:last-child { width: 40%; }
 .lista-test { margin: 0; padding-left: 1.3rem; font-size: 0.9rem; display: grid; gap: 0.45rem; }
 .lista-test li span { display: block; font-size: 0.78rem; color: var(--tinta-suave); }
+.rejilla-provincias { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: 0.5rem; }
+.rejilla-provincias li { border: 1px solid var(--regla); border-radius: 8px; padding: 0.55rem 0.8rem; background: var(--papel); display: grid; }
+.rejilla-provincias span { font-size: 0.8rem; color: var(--tinta-suave); }
