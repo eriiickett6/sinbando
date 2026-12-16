@@ -1,5 +1,67 @@
 [
  {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "slug": "2026-12-15-condena-kitchen-fernandez-diaz",
+  "titulo": "La Audiencia Nacional condena a 12 años y 3 meses al exministro Fernández Díaz por la Operación Kitchen",
+  "entradilla": "El tribunal da por probado que la cúpula de Interior del Gobierno de Rajoy espió a Luis Bárcenas con fondos reservados. La sentencia se puede recurrir.",
+  "parrafos": [
+   "La Sección Cuarta de la Sala de lo Penal condenó el 15 de diciembre al exministro del Interior Jorge Fernández Díaz y a su número dos, el ex secretario de Estado de Seguridad Francisco Martínez, a 12 años y 3 meses de cárcel cada uno.",
+   "Los comisarios Eugenio Pino, José Manuel Villarejo y Andrés Gómez Gordo reciben 11 años y 11 meses, y el exchófer de Bárcenas, Sergio Ríos, algo más de 9 años. Los delitos son revelación de secretos, encubrimiento y malversación de 57.943 euros de fondos reservados.",
+   "El tribunal descarta la organización criminal y el resto de delitos que pedían las acusaciones, absuelve a cuatro mandos policiales y rechaza que el PP responda como partícipe a título lucrativo. Los condenados pueden recurrir."
+  ],
+  "partidos": [
+   "pp"
+  ],
+  "creada": "2026-12-15T13:00:00Z",
+  "publicada": "2026-12-15T13:00:00Z",
+  "importancia": 5,
+  "fuentes": [
+   {
+    "medio": "Moncloa.com",
+    "titulo": "La Audiencia Nacional condena a 12 años y 3 meses al exministro Fernández Díaz y a Martínez por la Operación Kitchen",
+    "url": "https://www.moncloa.com/2026/12/15/audiencia-nacional-condena-kitchen-fernandez-diaz-3487624"
+   },
+   {
+    "medio": "El Constitucional",
+    "titulo": "El caso Kitchen ya tiene sentencia",
+    "url": "https://www.elconstitucional.es/es/nacional/tribunales/caso-kitchen-ya-tiene-sentencia-12-anos-3-meses-carcel-fernandez-diaz-francisco-martinez-cupula-interior-gobierno-rajoy_12357_102.html"
+   }
+  ],
+  "modelo": "claude-opus-5-5"
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "slug": "2026-12-15-begona-gomez-juicio-jurado-2027",
+  "titulo": "El juicio con jurado a Begoña Gómez, previsto para después del verano de 2027",
+  "entradilla": "La causa ya está en la Audiencia Provincial de Madrid, que ha rechazado el recurso de su asesora Cristina Álvarez.",
+  "parrafos": [
+   "El Juzgado de Instrucción 41 envió la causa a la Audiencia Provincial de Madrid el 9 de diciembre. El magistrado Ignacio de Torres, de la Sección Segunda, presidirá el jurado de nueve ciudadanos.",
+   "Begoña Gómez está acusada de tráfico de influencias y malversación, y mantiene la presunción de inocencia. Su defensa pide la absolución.",
+   "El juicio todavía no tiene fecha. Según fuentes judiciales citadas por la prensa, se celebraría presumiblemente después del verano de 2027."
+  ],
+  "partidos": [
+   "psoe"
+  ],
+  "creada": "2026-12-15T18:00:00Z",
+  "publicada": "2026-12-15T18:00:00Z",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Vozpópuli",
+    "titulo": "El jurado de Begoña Gómez arrancará la vista oral por corrupción tras el verano",
+    "url": "https://www.vozpopuli.com/tribunales/el-jurado-de-begona-gomez-arrancara-la-vista-oral-por-corrupcion-tras-el-verano.html"
+   },
+   {
+    "medio": "Estrella Digital",
+    "titulo": "La Audiencia de Madrid tumba el recurso de la asesora de Begoña Gómez",
+    "url": "https://www.estrelladigital.es/espana/tribunales/audiencia-madrid-rechaza-recurso-asesora-begona-gomez-juicio-jurado/20261215171619455208.html"
+   }
+  ],
+  "modelo": "claude-opus-5-5"
+ },
+ {
   "slug": "2026-12-07-pp-y-vox-pactan-recurrir-melilla-y-una-comision-sobre-el-sistema-electoral",
   "titulo": "PP y Vox pactan recurrir el resultado de Melilla y pedir una comisión sobre el sistema electoral",
   "entradilla": "Es el primer acuerdo público entre los dos partidos desde las elecciones del 29 de noviembre, según publican varios medios.",
