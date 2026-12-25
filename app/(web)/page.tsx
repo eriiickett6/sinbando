@@ -240,7 +240,7 @@ export default function Portada() {
                 </button>
               </div>
               <p className="nota">
-                O mira <Link href="/gobiernos">quién gobierna dónde</Link>, los <Link href="/congreso">diputados de tu provincia</Link> y los{" "}
+                O mira <Link href="/gobiernos">quién gobierna dónde</Link>, <Link href="/congreso">cuánto cobran los diputados de tu provincia</Link> y los{" "}
                 <Link href="/parlamentos">parlamentos autonómicos</Link>.
               </p>
               <p className="nota">

@@ -3275,3 +3275,45 @@ body { overflow-x: clip; }
 @media (max-width: 1440px) { .buscar-boton kbd { display: none; } }
 @media (max-width: 860px) { .cuenta-boton { margin-left: 0; order: 1; padding: 0.42rem 0.9rem; } .buscar-boton { order: 1; margin-left: auto; padding-inline: 0.75rem; } .navegacion { order: 2; } }
 @media (max-width: 860px) { .cabecera .contenedor { column-gap: 0.6rem; } .cabecera .navegacion { flex-basis: 100%; min-width: 0; } }
+
+/* Diputados */
+.filtro-diputados > div { align-items: end; }
+.filtro-diputados label { display: grid; gap: 0.3rem; flex: 1 1 11rem; font-size: 0.92rem; }
+.filtro-diputados input[type="search"], .filtro-diputados select { width: 100%; max-width: none; font-weight: 400; }
+.rejilla-diputados { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 0 2rem; }
+.tarjeta-diputado { display: grid; grid-template-columns: auto 1fr; gap: 0.85rem; padding: 0.85rem 0; border-bottom: 1px solid var(--regla); }
+.tarjeta-diputado > div { display: grid; gap: 0.15rem; min-width: 0; align-content: start; }
+.tarjeta-diputado a { font-weight: 700; color: var(--tinta); text-decoration-color: var(--regla); }
+.tarjeta-diputado a:hover { text-decoration-color: currentColor; }
+.diputado-cargo { font-size: 0.86rem; color: var(--tinta-suave); }
+.diputado-pie { display: flex; flex-wrap: wrap; align-items: center; gap: 0.15rem 0.4rem; font-size: 0.86rem; font-variant-numeric: tabular-nums; }
+.diputado-pie > span:last-child { color: var(--tinta-suave); }
+.retrato { width: 3.1rem; height: 3.1rem; border-radius: 50%; overflow: hidden; display: grid; place-items: center; background: var(--papel-2); border: 3px solid var(--partido, var(--regla)); font: 700 1rem var(--sans); color: var(--tinta); }
+.retrato img { width: 100%; height: 100%; object-fit: cover; }
+.retrato-grande { width: 7rem; height: 7rem; font-size: 2.1rem; border-width: 5px; }
+.siglas { display: inline-flex; align-items: center; gap: 0.35rem; font-weight: 700; font-size: 0.82rem; margin-right: 0.3rem; }
+.siglas::before { content: ""; width: 0.65rem; height: 0.65rem; border-radius: 2px; background: var(--partido, var(--regla)); }
+.siglas:has(img)::before { display: none; }
+.siglas img { height: 1.2rem; width: auto; }
+.provincia-bloque { margin-top: 2rem; }
+.provincia-bloque h3 { margin: 0; padding-bottom: 0.3rem; border-bottom: 2px solid var(--tinta); }
+.provincia-bloque h3 span { color: var(--tinta-suave); font-weight: 500; }
+.resultado-filtro { margin: 1.5rem 0 0; }
+.nota-datos, .credito-foto { font-size: 0.88rem; color: var(--tinta-suave); }
+.ficha-diputado { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; margin: 1rem 0 0; }
+.ficha-diputado > div { flex: 1 1 16rem; }
+.ficha-diputado h1 { margin: 0 0 0.4rem; }
+.ficha-diputado p { margin: 0.2rem 0; }
+.ficha-diputado .siglas { font-size: 1rem; }
+.dos-columnas-diputado { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 0 3rem; }
+.sueldo-total strong { font: 750 clamp(2rem, 7vw, 2.8rem)/1.1 var(--serif); font-variant-numeric: tabular-nums; }
+.tabla-sueldo { width: 100%; border-collapse: collapse; margin-bottom: 1rem; }
+.tabla-sueldo th { text-align: left; font-weight: 500; padding: 0.5rem 0.75rem 0.5rem 0; border-bottom: 1px solid var(--regla); }
+.tabla-sueldo th span { display: block; font-size: 0.82rem; color: var(--tinta-suave); }
+.tabla-sueldo td { text-align: right; white-space: nowrap; font-weight: 700; font-variant-numeric: tabular-nums; padding: 0.5rem 0; border-bottom: 1px solid var(--regla); }
+.datos-diputado { margin: 0; }
+.datos-diputado > div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 0.75rem; padding: 0.5rem 0; border-bottom: 1px solid var(--regla); }
+.datos-diputado dt { color: var(--tinta-suave); }
+.datos-diputado dd { margin: 0; font-weight: 600; }
+.votos-xv { list-style: none; margin: 0.8rem 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1.8rem; }
+.votos-xv b { font: 750 1.3rem var(--serif); }

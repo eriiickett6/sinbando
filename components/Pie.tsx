@@ -40,6 +40,7 @@ export function Pie() {
             <li><Link href="/gobiernos">Quién gobierna dónde</Link></li>
             <li><Link href="/municipios">Ayuntamientos</Link></li>
             <li><Link href="/congreso">Diputados</Link></li>
+            <li><Link href="/sueldo-diputados">Cuánto cobra un diputado</Link></li>
             <li><Link href="/senado">Senado</Link></li>
             <li><Link href="/parlamentos">Parlamentos autonómicos</Link></li>
             <li><Link href="/votaciones">Votaciones</Link></li>

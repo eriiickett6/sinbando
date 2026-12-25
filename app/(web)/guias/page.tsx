@@ -18,6 +18,7 @@ const GRUPOS = [
   { t: "Paso a paso", g: [
     { h: "/como-se-elige-presidente", t: "Cómo se elige al presidente", d: "Seis pasos dentro de un Congreso en 3D." },
     { h: "/mocion-de-censura", t: "Cómo funciona una moción de censura", d: "Firmas, plazos, votos y las seis que ha habido." },
+    { h: "/sueldo-diputados", t: "Cuánto cobra un diputado", d: "El sueldo base, los gastos y lo que suma cada cargo." },
     { h: "/como-funciona", t: "Cómo funciona la justicia", d: "De la investigación a la sentencia firme." },
     { h: "/diccionario", t: "Diccionario", d: `${GLOSARIO.length} palabras de política y tribunales, sin jerga.` },
   ] },

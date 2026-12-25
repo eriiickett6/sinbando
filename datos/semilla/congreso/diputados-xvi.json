@@ -1,0 +1,4150 @@
+{
+ "revisado": "2026-12-25",
+ "diputados": [
+  {
+   "nombre": "Miguel Ángel Tellado Filgueira",
+   "provincia": "A Coruña",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "miguel-angel-tellado-filgueira",
+   "xv": {
+    "si": 1312,
+    "no": 627,
+    "abst": 228,
+    "novota": 6,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Fabiola García Martínez",
+   "provincia": "A Coruña",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "fabiola-garcia-martinez"
+  },
+  {
+   "nombre": "Álvaro Pérez López",
+   "provincia": "A Coruña",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 3,
+   "slug": "alvaro-perez-lopez",
+   "xv": {
+    "si": 1308,
+    "no": 630,
+    "abst": 227,
+    "novota": 8,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Olaya Otero Sanjurjo",
+   "provincia": "A Coruña",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 4,
+   "slug": "olaya-otero-sanjurjo"
+  },
+  {
+   "nombre": "Obdulia Taboadela Álvarez",
+   "provincia": "A Coruña",
+   "partido": "PSOE",
+   "candidatura": "PSdeG-PSOE",
+   "puesto": 1,
+   "slug": "obdulia-taboadela-alvarez",
+   "xv": {
+    "si": 675,
+    "no": 1253,
+    "abst": 149,
+    "novota": 1,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-10"
+   }
+  },
+  {
+   "nombre": "Julián Reina Villalón",
+   "provincia": "A Coruña",
+   "partido": "PSOE",
+   "candidatura": "PSdeG-PSOE",
+   "puesto": 2,
+   "slug": "julian-reina-villalon"
+  },
+  {
+   "nombre": "Ana Alvite García",
+   "provincia": "A Coruña",
+   "partido": "PSOE",
+   "candidatura": "PSdeG-PSOE",
+   "puesto": 3,
+   "slug": "ana-alvite-garcia"
+  },
+  {
+   "nombre": "Néstor Rego Candamil",
+   "provincia": "A Coruña",
+   "partido": "BNG",
+   "candidatura": "BNG",
+   "puesto": 1,
+   "slug": "nestor-rego-candamil",
+   "xv": {
+    "si": 985,
+    "no": 764,
+    "abst": 328,
+    "novota": 96,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Francisco Navarro Cebrián",
+   "provincia": "Albacete",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "francisco-navarro-cebrian"
+  },
+  {
+   "nombre": "María Carmen Navarro Lacoba",
+   "conocido": "Carmen Navarro",
+   "provincia": "Albacete",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "carmen-navarro",
+   "xv": {
+    "si": 1308,
+    "no": 630,
+    "abst": 226,
+    "novota": 9,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Amparo Torres Valencoso",
+   "provincia": "Albacete",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "amparo-torres-valencoso"
+  },
+  {
+   "nombre": "Rubén Herrero de Castro",
+   "provincia": "Albacete",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "ruben-herrero-de-castro"
+  },
+  {
+   "nombre": "Macarena Montesinos de Miguel",
+   "provincia": "Alicante",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "macarena-montesinos-de-miguel",
+   "xv": {
+    "si": 1306,
+    "no": 627,
+    "abst": 225,
+    "novota": 15,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "César Sánchez Pérez",
+   "provincia": "Alicante",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "cesar-sanchez-perez",
+   "xv": {
+    "si": 1312,
+    "no": 630,
+    "abst": 228,
+    "novota": 3,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María Gómez García",
+   "provincia": "Alicante",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 3,
+   "slug": "maria-gomez-garcia"
+  },
+  {
+   "nombre": "Joaquín Melgarejo Moreno",
+   "provincia": "Alicante",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 4,
+   "slug": "joaquin-melgarejo-moreno",
+   "xv": {
+    "si": 1300,
+    "no": 627,
+    "abst": 225,
+    "novota": 21,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Celia María Lastra Díaz",
+   "provincia": "Alicante",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 5,
+   "slug": "celia-maria-lastra-diaz"
+  },
+  {
+   "nombre": "Antonio Alfonso Francés Pérez",
+   "provincia": "Alicante",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "antonio-alfonso-frances-perez"
+  },
+  {
+   "nombre": "María del Pilar Gay Bódalo",
+   "provincia": "Alicante",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "maria-del-pilar-gay-bodalo"
+  },
+  {
+   "nombre": "Fulgencio José Cerdán Barceló",
+   "provincia": "Alicante",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 3,
+   "slug": "fulgencio-jose-cerdan-barcelo"
+  },
+  {
+   "nombre": "David García Gomis",
+   "provincia": "Alicante",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "david-garcia-gomis",
+   "xv": {
+    "si": 1023,
+    "no": 845,
+    "abst": 303,
+    "novota": 2,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Ana María Cerdán Martínez",
+   "provincia": "Alicante",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 2,
+   "slug": "ana-maria-cerdan-martinez"
+  },
+  {
+   "nombre": "José María Sánchez García",
+   "provincia": "Alicante",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 3,
+   "slug": "jose-maria-sanchez-garcia",
+   "xv": {
+    "si": 972,
+    "no": 823,
+    "abst": 282,
+    "novota": 96,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María Teresa Pérez Díaz",
+   "provincia": "Alicante",
+   "partido": "Compromís",
+   "candidatura": "Compromís",
+   "puesto": 1,
+   "slug": "maria-teresa-perez-diaz"
+  },
+  {
+   "nombre": "María Carmen Crespo Díaz",
+   "provincia": "Almería",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "maria-carmen-crespo-diaz"
+  },
+  {
+   "nombre": "Rafael Antonio Hernando Fraile",
+   "conocido": "Rafael Hernando",
+   "provincia": "Almería",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "rafael-hernando",
+   "xv": {
+    "si": 1300,
+    "no": 624,
+    "abst": 225,
+    "novota": 24,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Anabel Mateos Sánchez",
+   "provincia": "Almería",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "anabel-mateos-sanchez"
+  },
+  {
+   "nombre": "Juan Antonio Lorenzo Cazorla",
+   "provincia": "Almería",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "juan-antonio-lorenzo-cazorla",
+   "xv": {
+    "si": 705,
+    "no": 1301,
+    "abst": 160,
+    "novota": 1,
+    "desde": "2023-11-28",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Rocío de Meer Méndez",
+   "provincia": "Almería",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "rocio-de-meer-mendez",
+   "xv": {
+    "si": 1012,
+    "no": 843,
+    "abst": 302,
+    "novota": 16,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Rodrigo Javier Alonso Fernández",
+   "provincia": "Almería",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 2,
+   "slug": "rodrigo-javier-alonso-fernandez"
+  },
+  {
+   "nombre": "Javier Hurtado Domínguez",
+   "provincia": "Álava",
+   "partido": "PSOE",
+   "candidatura": "PSE-EE",
+   "puesto": 1,
+   "slug": "javier-hurtado-dominguez"
+  },
+  {
+   "nombre": "Igor Salazar Ochoa",
+   "provincia": "Álava",
+   "partido": "PSOE",
+   "candidatura": "PSE-EE",
+   "puesto": 3,
+   "sustituyeA": "Ana López de Uralde Gómez",
+   "slug": "igor-salazar-ochoa"
+  },
+  {
+   "nombre": "Mikel Otero Gabirondo",
+   "provincia": "Álava",
+   "partido": "EH Bildu",
+   "candidatura": "EH Bildu",
+   "puesto": 1,
+   "slug": "mikel-otero-gabirondo",
+   "xv": {
+    "si": 545,
+    "no": 582,
+    "abst": 124,
+    "novota": 4,
+    "desde": "2025-02-18",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Iñaki Oyarzábal de Miguel",
+   "provincia": "Álava",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "inaki-oyarzabal-de-miguel"
+  },
+  {
+   "nombre": "Ángela Pumariega Menéndez",
+   "provincia": "Asturias",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "angela-pumariega-menendez"
+  },
+  {
+   "nombre": "Mario Arias Navia",
+   "provincia": "Asturias",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "mario-arias-navia"
+  },
+  {
+   "nombre": "María Mercedes Fernández González",
+   "conocido": "Mercedes Fernández",
+   "provincia": "Asturias",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 3,
+   "slug": "mercedes-fernandez",
+   "xv": {
+    "si": 1311,
+    "no": 627,
+    "abst": 228,
+    "novota": 7,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Adriana Lastra Fernández",
+   "provincia": "Asturias",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "adriana-lastra-fernandez",
+   "xv": {
+    "si": 143,
+    "no": 268,
+    "abst": 38,
+    "novota": 0,
+    "desde": "2023-09-19",
+    "hasta": "2024-07-11"
+   }
+  },
+  {
+   "nombre": "Roberto García Morís",
+   "provincia": "Asturias",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "roberto-garcia-moris",
+   "xv": {
+    "si": 708,
+    "no": 1303,
+    "abst": 160,
+    "novota": 2,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María Álvarez Collada",
+   "provincia": "Asturias",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 3,
+   "slug": "maria-alvarez-collada"
+  },
+  {
+   "nombre": "José María Figaredo Álvarez-Sala",
+   "provincia": "Asturias",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "jose-maria-figaredo-alvarez-sala",
+   "xv": {
+    "si": 1010,
+    "no": 834,
+    "abst": 301,
+    "novota": 28,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Héctor Palencia Rubio",
+   "provincia": "Ávila",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "hector-palencia-rubio",
+   "xv": {
+    "si": 1312,
+    "no": 630,
+    "abst": 227,
+    "novota": 4,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Piedad Sánchez García",
+   "provincia": "Ávila",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "piedad-sanchez-garcia"
+  },
+  {
+   "nombre": "Manuel Arribas Maroto",
+   "provincia": "Ávila",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "manuel-arribas-maroto",
+   "xv": {
+    "si": 708,
+    "no": 1303,
+    "abst": 160,
+    "novota": 2,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María Teresa Tortonda Gordillo",
+   "provincia": "Badajoz",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "maria-teresa-tortonda-gordillo"
+  },
+  {
+   "nombre": "Antonio Cavacasillas Rodríguez",
+   "provincia": "Badajoz",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "antonio-cavacasillas-rodriguez",
+   "xv": {
+    "si": 1313,
+    "no": 630,
+    "abst": 228,
+    "novota": 2,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María Yolanda García Seco",
+   "provincia": "Badajoz",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "maria-yolanda-garcia-seco"
+  },
+  {
+   "nombre": "Ángel Caballero Fernández",
+   "provincia": "Badajoz",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "angel-caballero-fernandez"
+  },
+  {
+   "nombre": "Ignacio Hoces Íñiguez",
+   "provincia": "Badajoz",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "ignacio-hoces-iniguez",
+   "xv": {
+    "si": 1021,
+    "no": 843,
+    "abst": 303,
+    "novota": 6,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Jordi Hereu Boher",
+   "provincia": "Barcelona",
+   "partido": "PSOE",
+   "candidatura": "PSC",
+   "puesto": 1,
+   "slug": "jordi-hereu-boher"
+  },
+  {
+   "nombre": "Eva Granados Galiano",
+   "provincia": "Barcelona",
+   "partido": "PSOE",
+   "candidatura": "PSC",
+   "puesto": 2,
+   "slug": "eva-granados-galiano"
+  },
+  {
+   "nombre": "José Zaragoza Alonso",
+   "provincia": "Barcelona",
+   "partido": "PSOE",
+   "candidatura": "PSC",
+   "puesto": 3,
+   "slug": "jose-zaragoza-alonso",
+   "xv": {
+    "si": 712,
+    "no": 1299,
+    "abst": 160,
+    "novota": 2,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Belinda Morillo Carretero",
+   "provincia": "Barcelona",
+   "partido": "PSOE",
+   "candidatura": "PSC",
+   "puesto": 4,
+   "slug": "belinda-morillo-carretero"
+  },
+  {
+   "nombre": "Francisco Aranda Vargas",
+   "provincia": "Barcelona",
+   "partido": "PSOE",
+   "candidatura": "PSC",
+   "puesto": 5,
+   "slug": "francisco-aranda-vargas",
+   "xv": {
+    "si": 708,
+    "no": 1304,
+    "abst": 160,
+    "novota": 1,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Rosa Sanz Sánchez",
+   "provincia": "Barcelona",
+   "partido": "PSOE",
+   "candidatura": "PSC",
+   "puesto": 6,
+   "slug": "rosa-sanz-sanchez"
+  },
+  {
+   "nombre": "Carlos Prieto Gómez",
+   "provincia": "Barcelona",
+   "partido": "PSOE",
+   "candidatura": "PSC",
+   "puesto": 7,
+   "slug": "carlos-prieto-gomez"
+  },
+  {
+   "nombre": "M. Carmen García-Calvillo Moreno",
+   "provincia": "Barcelona",
+   "partido": "PSOE",
+   "candidatura": "PSC",
+   "puesto": 8,
+   "slug": "m-carmen-garcia-calvillo-moreno"
+  },
+  {
+   "nombre": "Arnau Ramírez Carner",
+   "provincia": "Barcelona",
+   "partido": "PSOE",
+   "candidatura": "PSC",
+   "puesto": 9,
+   "slug": "arnau-ramirez-carner",
+   "xv": {
+    "si": 709,
+    "no": 1304,
+    "abst": 160,
+    "novota": 0,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Andrea Canelo Matito",
+   "provincia": "Barcelona",
+   "partido": "PSOE",
+   "candidatura": "PSC",
+   "puesto": 10,
+   "slug": "andrea-canelo-matito",
+   "xv": {
+    "si": 544,
+    "no": 982,
+    "abst": 121,
+    "novota": 0,
+    "desde": "2024-09-10",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Gabriel Rufián Romero",
+   "provincia": "Barcelona",
+   "partido": "ERC",
+   "candidatura": "ERC",
+   "puesto": 1,
+   "slug": "gabriel-rufian-romero",
+   "xv": {
+    "si": 992,
+    "no": 898,
+    "abst": 225,
+    "novota": 58,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Mireia Ingla Mas",
+   "provincia": "Barcelona",
+   "partido": "ERC",
+   "candidatura": "ERC",
+   "puesto": 2,
+   "slug": "mireia-ingla-mas"
+  },
+  {
+   "nombre": "Jordi Albert Caballero",
+   "provincia": "Barcelona",
+   "partido": "ERC",
+   "candidatura": "ERC",
+   "puesto": 3,
+   "slug": "jordi-albert-caballero"
+  },
+  {
+   "nombre": "Laura Pelay Bargalló",
+   "provincia": "Barcelona",
+   "partido": "ERC",
+   "candidatura": "ERC",
+   "puesto": 4,
+   "slug": "laura-pelay-bargallo"
+  },
+  {
+   "nombre": "David Minoves Llucià",
+   "provincia": "Barcelona",
+   "partido": "ERC",
+   "candidatura": "ERC",
+   "puesto": 5,
+   "slug": "david-minoves-llucia"
+  },
+  {
+   "nombre": "Alejandra Sandoval Villalobos",
+   "provincia": "Barcelona",
+   "partido": "ERC",
+   "candidatura": "ERC",
+   "puesto": 6,
+   "slug": "alejandra-sandoval-villalobos"
+  },
+  {
+   "nombre": "Àlex Ramon Sierra",
+   "provincia": "Barcelona",
+   "partido": "ERC",
+   "candidatura": "ERC",
+   "puesto": 7,
+   "slug": "alex-ramon-sierra"
+  },
+  {
+   "nombre": "Xavier García Albiol",
+   "provincia": "Barcelona",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "xavier-garcia-albiol"
+  },
+  {
+   "nombre": "Marta Urgellés Gil de Solá",
+   "provincia": "Barcelona",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "marta-urgelles-gil-de-sola"
+  },
+  {
+   "nombre": "Juan Bautista Milián Querol",
+   "provincia": "Barcelona",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 3,
+   "slug": "juan-bautista-milian-querol"
+  },
+  {
+   "nombre": "Belén Marrón Reigosa",
+   "provincia": "Barcelona",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 4,
+   "slug": "belen-marron-reigosa"
+  },
+  {
+   "nombre": "Ignacio de Loyola Martín Blanco",
+   "conocido": "Nacho Martín Blanco",
+   "provincia": "Barcelona",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 5,
+   "slug": "nacho-martin-blanco",
+   "xv": {
+    "si": 1307,
+    "no": 632,
+    "abst": 227,
+    "novota": 7,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Cristina Agüera Gago",
+   "provincia": "Barcelona",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 6,
+   "slug": "cristina-aguera-gago",
+   "xv": {
+    "si": 1312,
+    "no": 627,
+    "abst": 229,
+    "novota": 5,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Juan José Aizcorbe Torra",
+   "provincia": "Barcelona",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "juan-jose-aizcorbe-torra",
+   "xv": {
+    "si": 1023,
+    "no": 845,
+    "abst": 302,
+    "novota": 3,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Carina Mejías Sánchez",
+   "provincia": "Barcelona",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 2,
+   "slug": "carina-mejias-sanchez",
+   "xv": {
+    "si": 1012,
+    "no": 814,
+    "abst": 299,
+    "novota": 48,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Ignacio Fontcuberta Fernández",
+   "provincia": "Barcelona",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 3,
+   "slug": "ignacio-fontcuberta-fernandez"
+  },
+  {
+   "nombre": "Ada Colau Ballano",
+   "provincia": "Barcelona",
+   "partido": "Frente Amplio",
+   "candidatura": "Comuns-Front Ampli",
+   "puesto": 1,
+   "slug": "ada-colau-ballano"
+  },
+  {
+   "nombre": "Andrés García Berrio",
+   "provincia": "Barcelona",
+   "partido": "Frente Amplio",
+   "candidatura": "Comuns-Front Ampli",
+   "puesto": 4,
+   "sustituyeA": "Ernest Urtasun Domènech",
+   "slug": "andres-garcia-berrio"
+  },
+  {
+   "nombre": "Júlia Miralles de Imperial Pujol",
+   "provincia": "Barcelona",
+   "partido": "Frente Amplio",
+   "candidatura": "Comuns-Front Ampli",
+   "puesto": 3,
+   "slug": "julia-miralles-de-imperial-pujol"
+  },
+  {
+   "nombre": "Míriam Nogueras i Camero",
+   "conocido": "Míriam Nogueras",
+   "provincia": "Barcelona",
+   "partido": "Junts",
+   "candidatura": "Junts",
+   "puesto": 1,
+   "slug": "miriam-nogueras",
+   "xv": {
+    "si": 831,
+    "no": 832,
+    "abst": 316,
+    "novota": 194,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Josep Pagès i Massó",
+   "provincia": "Barcelona",
+   "partido": "Junts",
+   "candidatura": "Junts",
+   "puesto": 2,
+   "slug": "josep-pages-i-masso",
+   "xv": {
+    "si": 684,
+    "no": 666,
+    "abst": 280,
+    "novota": 17,
+    "desde": "2024-09-10",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Pilar Calvo i Gómez",
+   "provincia": "Barcelona",
+   "partido": "Junts",
+   "candidatura": "Junts",
+   "puesto": 3,
+   "slug": "pilar-calvo-i-gomez",
+   "xv": {
+    "si": 869,
+    "no": 891,
+    "abst": 338,
+    "novota": 75,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Patxi López Álvarez",
+   "provincia": "Bizkaia",
+   "partido": "PSOE",
+   "candidatura": "PSE-EE",
+   "puesto": 1,
+   "slug": "patxi-lopez-alvarez",
+   "xv": {
+    "si": 709,
+    "no": 1302,
+    "abst": 160,
+    "novota": 2,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Maria Guijarro Ceballos",
+   "provincia": "Bizkaia",
+   "partido": "PSOE",
+   "candidatura": "PSE-EE",
+   "puesto": 2,
+   "slug": "maria-guijarro-ceballos",
+   "xv": {
+    "si": 391,
+    "no": 677,
+    "abst": 75,
+    "novota": 0,
+    "desde": "2023-09-19",
+    "hasta": "2025-05-28"
+   }
+  },
+  {
+   "nombre": "Gabriel Blanco Arrue",
+   "provincia": "Bizkaia",
+   "partido": "PSOE",
+   "candidatura": "PSE-EE",
+   "puesto": 3,
+   "slug": "gabriel-blanco-arrue",
+   "xv": {
+    "si": 318,
+    "no": 627,
+    "abst": 85,
+    "novota": 0,
+    "desde": "2025-06-10",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Oskar Matute García de Jalón",
+   "provincia": "Bizkaia",
+   "partido": "EH Bildu",
+   "candidatura": "EH Bildu",
+   "puesto": 1,
+   "slug": "oskar-matute-garcia-de-jalon",
+   "xv": {
+    "si": 923,
+    "no": 992,
+    "abst": 204,
+    "novota": 54,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Marije Fullaondo La Cruz",
+   "provincia": "Bizkaia",
+   "partido": "EH Bildu",
+   "candidatura": "EH Bildu",
+   "puesto": 2,
+   "slug": "marije-fullaondo-la-cruz",
+   "xv": {
+    "si": 940,
+    "no": 1016,
+    "abst": 206,
+    "novota": 11,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Idoia Sagastizabal Unzetabarrenetxea",
+   "provincia": "Bizkaia",
+   "partido": "PNV",
+   "candidatura": "EAJ-PNV",
+   "puesto": 1,
+   "slug": "idoia-sagastizabal-unzetabarrenetxea",
+   "xv": {
+    "si": 830,
+    "no": 992,
+    "abst": 317,
+    "novota": 34,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Igotz López Torre",
+   "provincia": "Bizkaia",
+   "partido": "PNV",
+   "candidatura": "EAJ-PNV",
+   "puesto": 2,
+   "slug": "igotz-lopez-torre"
+  },
+  {
+   "nombre": "Esther Martínez Fernández",
+   "provincia": "Bizkaia",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "esther-martinez-fernandez"
+  },
+  {
+   "nombre": "Ángel Mariano Ibáñez Hernando",
+   "provincia": "Burgos",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "angel-mariano-ibanez-hernando",
+   "xv": {
+    "si": 1304,
+    "no": 624,
+    "abst": 228,
+    "novota": 17,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Andrea Ballesteros Palacios",
+   "provincia": "Burgos",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "andrea-ballesteros-palacios"
+  },
+  {
+   "nombre": "Esther Peña Camarero",
+   "provincia": "Burgos",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "esther-pena-camarero",
+   "xv": {
+    "si": 708,
+    "no": 1302,
+    "abst": 160,
+    "novota": 3,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Álvaro Morales Álvarez",
+   "provincia": "Burgos",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "alvaro-morales-alvarez",
+   "xv": {
+    "si": 709,
+    "no": 1303,
+    "abst": 160,
+    "novota": 1,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Irene Pozas García",
+   "provincia": "Cáceres",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "irene-pozas-garcia"
+  },
+  {
+   "nombre": "Antonio Díaz Alías",
+   "provincia": "Cáceres",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "antonio-diaz-alias"
+  },
+  {
+   "nombre": "Cristina Elena Teniente Sánchez",
+   "conocido": "Cristina Teniente",
+   "provincia": "Cáceres",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "cristina-teniente",
+   "xv": {
+    "si": 1300,
+    "no": 632,
+    "abst": 226,
+    "novota": 15,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Carlos Javier Floriano Corrales",
+   "conocido": "Carlos Floriano",
+   "provincia": "Cáceres",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "carlos-floriano",
+   "xv": {
+    "si": 1315,
+    "no": 627,
+    "abst": 227,
+    "novota": 4,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María José García-Pelayo Jurado",
+   "provincia": "Cádiz",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "maria-jose-garcia-pelayo-jurado"
+  },
+  {
+   "nombre": "Miguel Ángel Sastre Uya",
+   "provincia": "Cádiz",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "miguel-angel-sastre-uya",
+   "xv": {
+    "si": 1312,
+    "no": 629,
+    "abst": 227,
+    "novota": 5,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Macarena Lorente Anaya",
+   "provincia": "Cádiz",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 3,
+   "slug": "macarena-lorente-anaya",
+   "xv": {
+    "si": 1313,
+    "no": 629,
+    "abst": 228,
+    "novota": 3,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "José Manuel Albares Bueno",
+   "provincia": "Cádiz",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "jose-manuel-albares-bueno",
+   "xv": {
+    "si": 8,
+    "no": 3,
+    "abst": 0,
+    "novota": 0,
+    "desde": "2023-09-19",
+    "hasta": "2023-11-28"
+   }
+  },
+  {
+   "nombre": "María del Carmen Sánchez Díaz",
+   "provincia": "Cádiz",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "maria-del-carmen-sanchez-diaz",
+   "xv": {
+    "si": 709,
+    "no": 1297,
+    "abst": 162,
+    "novota": 5,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Blanca Armario González",
+   "provincia": "Cádiz",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "blanca-armario-gonzalez",
+   "xv": {
+    "si": 1023,
+    "no": 843,
+    "abst": 304,
+    "novota": 3,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Alfonso Benito Carreto Pérez Barbadillo",
+   "provincia": "Cádiz",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 2,
+   "slug": "alfonso-benito-carreto-perez-barbadillo"
+  },
+  {
+   "nombre": "María Sánchez Barrada",
+   "provincia": "Cádiz",
+   "partido": "Adelante Andalucía",
+   "candidatura": "Adelante Andalucía",
+   "puesto": 1,
+   "slug": "maria-sanchez-barrada"
+  },
+  {
+   "nombre": "María Isabel Urrutia de los Mozos",
+   "provincia": "Cantabria",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "maria-isabel-urrutia-de-los-mozos"
+  },
+  {
+   "nombre": "Félix de las Cuevas Cortés",
+   "provincia": "Cantabria",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "felix-de-las-cuevas-cortes",
+   "xv": {
+    "si": 1310,
+    "no": 624,
+    "abst": 228,
+    "novota": 11,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Susana Herrán Martín",
+   "provincia": "Cantabria",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "susana-herran-martin"
+  },
+  {
+   "nombre": "Eduardo Magaldi González",
+   "provincia": "Cantabria",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "eduardo-magaldi-gonzalez"
+  },
+  {
+   "nombre": "Emilio Jesús del Valle Rodríguez",
+   "provincia": "Cantabria",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "emilio-jesus-del-valle-rodriguez",
+   "xv": {
+    "si": 1014,
+    "no": 832,
+    "abst": 308,
+    "novota": 19,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Elena Albalat Aguilella",
+   "provincia": "Castellón",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "elena-albalat-aguilella"
+  },
+  {
+   "nombre": "Óscar Clavell López",
+   "provincia": "Castellón",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "oscar-clavell-lopez",
+   "xv": {
+    "si": 1313,
+    "no": 628,
+    "abst": 228,
+    "novota": 4,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María Jiménez Román",
+   "provincia": "Castellón",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "maria-jimenez-roman"
+  },
+  {
+   "nombre": "Sergio Bou Ayza",
+   "provincia": "Castellón",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "sergio-bou-ayza"
+  },
+  {
+   "nombre": "Alberto Teófilo Asarta Cuevas",
+   "provincia": "Castellón",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "alberto-teofilo-asarta-cuevas",
+   "xv": {
+    "si": 1025,
+    "no": 840,
+    "abst": 305,
+    "novota": 3,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Rafael Martínez Peñalver Mateos",
+   "provincia": "Ceuta",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "rafael-martinez-penalver-mateos"
+  },
+  {
+   "nombre": "María del Carmen Fúnez de Gregorio",
+   "conocido": "Carmen Fúnez",
+   "provincia": "Ciudad Real",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "carmen-funez",
+   "xv": {
+    "si": 1313,
+    "no": 630,
+    "abst": 224,
+    "novota": 6,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Enrique Belda Pérez Pedrero",
+   "provincia": "Ciudad Real",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "enrique-belda-perez-pedrero",
+   "xv": {
+    "si": 1308,
+    "no": 632,
+    "abst": 226,
+    "novota": 7,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Isabel Rodríguez García",
+   "provincia": "Ciudad Real",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "isabel-rodriguez-garcia",
+   "xv": {
+    "si": 8,
+    "no": 3,
+    "abst": 0,
+    "novota": 0,
+    "desde": "2023-09-19",
+    "hasta": "2023-11-28"
+   }
+  },
+  {
+   "nombre": "Julián Nieva Delgado",
+   "provincia": "Ciudad Real",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "julian-nieva-delgado"
+  },
+  {
+   "nombre": "Ricardo Chamorro Delmo",
+   "provincia": "Ciudad Real",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "ricardo-chamorro-delmo",
+   "xv": {
+    "si": 1015,
+    "no": 839,
+    "abst": 297,
+    "novota": 22,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Lorena Guerra Sánchez",
+   "provincia": "Córdoba",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "lorena-guerra-sanchez"
+  },
+  {
+   "nombre": "Fernando Priego Chacón",
+   "provincia": "Córdoba",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "fernando-priego-chacon"
+  },
+  {
+   "nombre": "Cristina Casanueva Jiménez",
+   "provincia": "Córdoba",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 3,
+   "slug": "cristina-casanueva-jimenez"
+  },
+  {
+   "nombre": "Alberto Mayoral de Lamo",
+   "provincia": "Córdoba",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "alberto-mayoral-de-lamo",
+   "xv": {
+    "si": 700,
+    "no": 1301,
+    "abst": 160,
+    "novota": 1,
+    "desde": "2023-12-12",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Carmen Lara Estepa",
+   "provincia": "Córdoba",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "carmen-lara-estepa"
+  },
+  {
+   "nombre": "José Ramírez del Río",
+   "provincia": "Córdoba",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "jose-ramirez-del-rio",
+   "xv": {
+    "si": 1023,
+    "no": 845,
+    "abst": 303,
+    "novota": 2,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Raquel Oliver Chico",
+   "provincia": "Cuenca",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "raquel-oliver-chico"
+  },
+  {
+   "nombre": "Luis Carlos Sahuquillo García",
+   "provincia": "Cuenca",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "luis-carlos-sahuquillo-garcia",
+   "xv": {
+    "si": 705,
+    "no": 1305,
+    "abst": 162,
+    "novota": 1,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Ismael Iván Vélez Cipriano",
+   "provincia": "Cuenca",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "ismael-ivan-velez-cipriano"
+  },
+  {
+   "nombre": "Oihana Etxebarrieta Legrand",
+   "provincia": "Gipuzkoa",
+   "partido": "EH Bildu",
+   "candidatura": "EH Bildu",
+   "puesto": 1,
+   "slug": "oihana-etxebarrieta-legrand"
+  },
+  {
+   "nombre": "Gorka Elejabarrieta Diaz",
+   "provincia": "Gipuzkoa",
+   "partido": "EH Bildu",
+   "candidatura": "EH Bildu",
+   "puesto": 2,
+   "slug": "gorka-elejabarrieta-diaz"
+  },
+  {
+   "nombre": "Aizpea Otaegi Mitxelena",
+   "provincia": "Gipuzkoa",
+   "partido": "EH Bildu",
+   "candidatura": "EH Bildu",
+   "puesto": 3,
+   "slug": "aizpea-otaegi-mitxelena"
+  },
+  {
+   "nombre": "Rafaela Romero Pozo",
+   "provincia": "Gipuzkoa",
+   "partido": "PSOE",
+   "candidatura": "PSE-EE",
+   "puesto": 1,
+   "slug": "rafaela-romero-pozo",
+   "xv": {
+    "si": 708,
+    "no": 1305,
+    "abst": 159,
+    "novota": 1,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "José Ignacio Asensio Bazterra",
+   "provincia": "Gipuzkoa",
+   "partido": "PSOE",
+   "candidatura": "PSE-EE",
+   "puesto": 2,
+   "slug": "jose-ignacio-asensio-bazterra"
+  },
+  {
+   "nombre": "Maribel Vaquero Montero",
+   "provincia": "Gipuzkoa",
+   "partido": "PNV",
+   "candidatura": "EAJ-PNV",
+   "puesto": 1,
+   "slug": "maribel-vaquero-montero",
+   "xv": {
+    "si": 796,
+    "no": 956,
+    "abst": 311,
+    "novota": 110,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Marc Lamuà Estañol",
+   "provincia": "Girona",
+   "partido": "PSOE",
+   "candidatura": "PSC",
+   "puesto": 1,
+   "slug": "marc-lamua-estanol",
+   "xv": {
+    "si": 709,
+    "no": 1303,
+    "abst": 160,
+    "novota": 1,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Maria Blanca Cercas Mena",
+   "provincia": "Girona",
+   "partido": "PSOE",
+   "candidatura": "PSC",
+   "puesto": 2,
+   "slug": "maria-blanca-cercas-mena",
+   "xv": {
+    "si": 709,
+    "no": 1305,
+    "abst": 158,
+    "novota": 1,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Teresa Jordà Roura",
+   "provincia": "Girona",
+   "partido": "ERC",
+   "candidatura": "ERC",
+   "puesto": 1,
+   "slug": "teresa-jorda-roura",
+   "xv": {
+    "si": 1031,
+    "no": 899,
+    "abst": 235,
+    "novota": 8,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Marta Madrenas i Mir",
+   "provincia": "Girona",
+   "partido": "Junts",
+   "candidatura": "Junts",
+   "puesto": 1,
+   "slug": "marta-madrenas-i-mir",
+   "xv": {
+    "si": 891,
+    "no": 908,
+    "abst": 351,
+    "novota": 23,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Diana Moya Redondo",
+   "provincia": "Girona",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "diana-moya-redondo"
+  },
+  {
+   "nombre": "Ignasi Mulleras Vinzia",
+   "provincia": "Girona",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "ignasi-mulleras-vinzia"
+  },
+  {
+   "nombre": "Jorge Saavedra Requena",
+   "provincia": "Granada",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "jorge-saavedra-requena"
+  },
+  {
+   "nombre": "María Lourdes Ramírez Martín",
+   "provincia": "Granada",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "maria-lourdes-ramirez-martin",
+   "xv": {
+    "si": 1305,
+    "no": 629,
+    "abst": 227,
+    "novota": 12,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Francisco Joaquín Camacho Borrego",
+   "provincia": "Granada",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 3,
+   "slug": "francisco-joaquin-camacho-borrego"
+  },
+  {
+   "nombre": "María José Sánchez Sánchez",
+   "provincia": "Granada",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "maria-jose-sanchez-sanchez"
+  },
+  {
+   "nombre": "José Antonio Rodríguez Salas",
+   "provincia": "Granada",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "jose-antonio-rodriguez-salas",
+   "xv": {
+    "si": 709,
+    "no": 1304,
+    "abst": 160,
+    "novota": 0,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Jacobo González-Robatto Perote",
+   "provincia": "Granada",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "jacobo-gonzalez-robatto-perote",
+   "xv": {
+    "si": 992,
+    "no": 834,
+    "abst": 298,
+    "novota": 49,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Elisa Gómez-Caminero González",
+   "provincia": "Granada",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 2,
+   "slug": "elisa-gomez-caminero-gonzalez"
+  },
+  {
+   "nombre": "Itziar Asenjo Domínguez",
+   "provincia": "Guadalajara",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "itziar-asenjo-dominguez"
+  },
+  {
+   "nombre": "María Jesús Merino Poyo",
+   "provincia": "Guadalajara",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "maria-jesus-merino-poyo"
+  },
+  {
+   "nombre": "Ángel López Maraver",
+   "provincia": "Guadalajara",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "angel-lopez-maraver",
+   "xv": {
+    "si": 1022,
+    "no": 844,
+    "abst": 303,
+    "novota": 4,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María del Pilar Miranda Plata",
+   "provincia": "Huelva",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "maria-del-pilar-miranda-plata"
+  },
+  {
+   "nombre": "Manuel García Félix",
+   "provincia": "Huelva",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "manuel-garcia-felix",
+   "xv": {
+    "si": 1311,
+    "no": 630,
+    "abst": 228,
+    "novota": 4,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Gabriel Cruz Santana",
+   "provincia": "Huelva",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "gabriel-cruz-santana",
+   "xv": {
+    "si": 709,
+    "no": 1303,
+    "abst": 160,
+    "novota": 1,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María Luisa Faneca López",
+   "provincia": "Huelva",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "maria-luisa-faneca-lopez",
+   "xv": {
+    "si": 708,
+    "no": 1300,
+    "abst": 160,
+    "novota": 5,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Tomás Fernández Ríos",
+   "provincia": "Huelva",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "tomas-fernandez-rios",
+   "xv": {
+    "si": 1017,
+    "no": 840,
+    "abst": 305,
+    "novota": 11,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Ana Isabel Alós López",
+   "provincia": "Huesca",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "ana-isabel-alos-lopez",
+   "xv": {
+    "si": 1305,
+    "no": 628,
+    "abst": 228,
+    "novota": 12,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "José Ignacio Gramún Castillo",
+   "provincia": "Huesca",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "jose-ignacio-gramun-castillo"
+  },
+  {
+   "nombre": "Begoña Nasarre Oliva",
+   "provincia": "Huesca",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "begona-nasarre-oliva",
+   "xv": {
+    "si": 709,
+    "no": 1303,
+    "abst": 160,
+    "novota": 1,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "José Vicente Marí Bosó",
+   "provincia": "Illes Balears",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "jose-vicente-mari-boso",
+   "xv": {
+    "si": 1311,
+    "no": 630,
+    "abst": 228,
+    "novota": 4,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Antònia Roca Bellinfante",
+   "provincia": "Illes Balears",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "antonia-roca-bellinfante"
+  },
+  {
+   "nombre": "Joan Mesquida Mayans",
+   "provincia": "Illes Balears",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 3,
+   "slug": "joan-mesquida-mayans",
+   "xv": {
+    "si": 1311,
+    "no": 631,
+    "abst": 228,
+    "novota": 3,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Francesca Lluch Armengol Socias",
+   "conocido": "Francina Armengol",
+   "provincia": "Illes Balears",
+   "partido": "PSOE",
+   "candidatura": "PSIB-PSOE",
+   "puesto": 1,
+   "slug": "francina-armengol",
+   "xv": {
+    "si": 702,
+    "no": 1281,
+    "abst": 159,
+    "novota": 31,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Marc Isaac Pons Pons",
+   "conocido": "Marc Pons",
+   "provincia": "Illes Balears",
+   "partido": "PSOE",
+   "candidatura": "PSIB-PSOE",
+   "puesto": 2,
+   "slug": "marc-pons"
+  },
+  {
+   "nombre": "María Isabel Cerezo Sánchez",
+   "provincia": "Illes Balears",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "maria-isabel-cerezo-sanchez"
+  },
+  {
+   "nombre": "Antonio Salvá Verd",
+   "provincia": "Illes Balears",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 2,
+   "slug": "antonio-salva-verd"
+  },
+  {
+   "nombre": "Carme Gomila Domínguez",
+   "provincia": "Illes Balears",
+   "partido": "Frente Amplio",
+   "candidatura": "AraMés-Front Ampli",
+   "puesto": 1,
+   "slug": "carme-gomila-dominguez"
+  },
+  {
+   "nombre": "Luis Mariano Camacho Núñez",
+   "conocido": "Chiqui Camacho",
+   "provincia": "Jaén",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "chiqui-camacho"
+  },
+  {
+   "nombre": "Mariola Aranda García",
+   "provincia": "Jaén",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "mariola-aranda-garcia"
+  },
+  {
+   "nombre": "Isabel Uceda Cantero",
+   "provincia": "Jaén",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "isabel-uceda-cantero"
+  },
+  {
+   "nombre": "Juan Francisco Serrano Martínez",
+   "provincia": "Jaén",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "juan-francisco-serrano-martinez",
+   "xv": {
+    "si": 690,
+    "no": 1299,
+    "abst": 156,
+    "novota": 28,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Francisco José Alcaraz Martos",
+   "provincia": "Jaén",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "francisco-jose-alcaraz-martos",
+   "xv": {
+    "si": 1023,
+    "no": 845,
+    "abst": 303,
+    "novota": 2,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María Concepción Gamarra Ruiz-Clavijo",
+   "conocido": "Cuca Gamarra",
+   "provincia": "La Rioja",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "cuca-gamarra",
+   "xv": {
+    "si": 1311,
+    "no": 631,
+    "abst": 227,
+    "novota": 4,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Alberto Galiana García",
+   "provincia": "La Rioja",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "alberto-galiana-garcia"
+  },
+  {
+   "nombre": "Elisa Garrido Jiménez",
+   "provincia": "La Rioja",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "elisa-garrido-jimenez",
+   "xv": {
+    "si": 709,
+    "no": 1304,
+    "abst": 160,
+    "novota": 0,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Raúl Díaz Marín",
+   "provincia": "La Rioja",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "raul-diaz-marin",
+   "xv": {
+    "si": 709,
+    "no": 1304,
+    "abst": 160,
+    "novota": 0,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María Dolores Corujo Berriel",
+   "conocido": "Dolores Corujo",
+   "provincia": "Las Palmas",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "dolores-corujo",
+   "xv": {
+    "si": 709,
+    "no": 1303,
+    "abst": 159,
+    "novota": 2,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Luc Andre Diouf Dioh",
+   "provincia": "Las Palmas",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "luc-andre-diouf-dioh",
+   "xv": {
+    "si": 709,
+    "no": 1302,
+    "abst": 160,
+    "novota": 2,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Vanesa María Cabrera Ramos",
+   "provincia": "Las Palmas",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 3,
+   "slug": "vanesa-maria-cabrera-ramos"
+  },
+  {
+   "nombre": "Sergio Ramos Acosta",
+   "provincia": "Las Palmas",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "sergio-ramos-acosta"
+  },
+  {
+   "nombre": "María Teresa Ortega Granados",
+   "provincia": "Las Palmas",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "maria-teresa-ortega-granados"
+  },
+  {
+   "nombre": "Andrés Alberto Rodríguez Almeida",
+   "provincia": "Las Palmas",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "andres-alberto-rodriguez-almeida",
+   "xv": {
+    "si": 996,
+    "no": 836,
+    "abst": 297,
+    "novota": 44,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Inés Lucía Cuartero Lorenzo",
+   "provincia": "Las Palmas",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 2,
+   "slug": "ines-lucia-cuartero-lorenzo"
+  },
+  {
+   "nombre": "Teodoro Claret Sosa Monzón",
+   "provincia": "Las Palmas",
+   "partido": "CC",
+   "candidatura": "Primero Canarias-CC",
+   "puesto": 1,
+   "slug": "teodoro-claret-sosa-monzon"
+  },
+  {
+   "nombre": "Ester Muñoz de la Iglesia",
+   "conocido": "Ester Muñoz",
+   "provincia": "León",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "ester-munoz",
+   "xv": {
+    "si": 1308,
+    "no": 628,
+    "abst": 228,
+    "novota": 9,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Ricardo Gavilanes Fernández Llamazares",
+   "provincia": "León",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "ricardo-gavilanes-fernandez-llamazares"
+  },
+  {
+   "nombre": "Javier Alfonso Cendón",
+   "provincia": "León",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "javier-alfonso-cendon",
+   "xv": {
+    "si": 708,
+    "no": 1301,
+    "abst": 159,
+    "novota": 5,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Lorena Valle Alba",
+   "provincia": "León",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "lorena-valle-alba"
+  },
+  {
+   "nombre": "Cristina Morón Molina",
+   "provincia": "Lleida",
+   "partido": "PSOE",
+   "candidatura": "PSC",
+   "puesto": 1,
+   "slug": "cristina-moron-molina"
+  },
+  {
+   "nombre": "Inés Granollers i Cunillera",
+   "conocido": "Inés Granollers",
+   "provincia": "Lleida",
+   "partido": "ERC",
+   "candidatura": "ERC",
+   "puesto": 1,
+   "slug": "ines-granollers",
+   "xv": {
+    "si": 1026,
+    "no": 900,
+    "abst": 234,
+    "novota": 13,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Roger Melero Serra",
+   "provincia": "Lleida",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "roger-melero-serra"
+  },
+  {
+   "nombre": "Isidre Gavín i Valls",
+   "provincia": "Lleida",
+   "partido": "Junts",
+   "candidatura": "Junts",
+   "puesto": 1,
+   "slug": "isidre-gavin-i-valls",
+   "xv": {
+    "si": 879,
+    "no": 898,
+    "abst": 344,
+    "novota": 52,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Francisco José Conde López",
+   "provincia": "Lugo",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "francisco-jose-conde-lopez",
+   "xv": {
+    "si": 1311,
+    "no": 631,
+    "abst": 226,
+    "novota": 5,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María Cristina Abades Martínez",
+   "provincia": "Lugo",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "maria-cristina-abades-martinez",
+   "xv": {
+    "si": 1313,
+    "no": 630,
+    "abst": 228,
+    "novota": 2,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Jaime de Olano Vela",
+   "conocido": "Jaime de Olano",
+   "provincia": "Lugo",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 3,
+   "slug": "jaime-de-olano",
+   "xv": {
+    "si": 1310,
+    "no": 628,
+    "abst": 228,
+    "novota": 7,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Patricia Otero Rodríguez",
+   "provincia": "Lugo",
+   "partido": "PSOE",
+   "candidatura": "PSdeG-PSOE",
+   "puesto": 1,
+   "slug": "patricia-otero-rodriguez",
+   "xv": {
+    "si": 662,
+    "no": 1254,
+    "abst": 157,
+    "novota": 1,
+    "desde": "2024-03-12",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Alberto Núñez Feijóo",
+   "provincia": "Madrid",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "alberto-nunez-feijoo",
+   "xv": {
+    "si": 930,
+    "no": 478,
+    "abst": 171,
+    "novota": 594,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Cayetana Álvarez de Toledo Peralta-Ramos",
+   "conocido": "Cayetana Álvarez de Toledo",
+   "provincia": "Madrid",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "cayetana-alvarez-de-toledo",
+   "xv": {
+    "si": 1310,
+    "no": 627,
+    "abst": 231,
+    "novota": 5,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Borja Sémper Pascual",
+   "conocido": "Borja Sémper",
+   "provincia": "Madrid",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 3,
+   "slug": "borja-semper",
+   "xv": {
+    "si": 1300,
+    "no": 623,
+    "abst": 227,
+    "novota": 23,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Alma Lucía Ezcurra Almansa",
+   "conocido": "Alma Ezcurra",
+   "provincia": "Madrid",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 4,
+   "slug": "alma-ezcurra"
+  },
+  {
+   "nombre": "Jaime Miguel de los Santos González",
+   "provincia": "Madrid",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 5,
+   "slug": "jaime-miguel-de-los-santos-gonzalez",
+   "xv": {
+    "si": 1296,
+    "no": 630,
+    "abst": 227,
+    "novota": 20,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Marta Varela Pazos",
+   "provincia": "Madrid",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 6,
+   "slug": "marta-varela-pazos",
+   "xv": {
+    "si": 1217,
+    "no": 608,
+    "abst": 215,
+    "novota": 133,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Carlos Novillo Piris",
+   "provincia": "Madrid",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 7,
+   "slug": "carlos-novillo-piris"
+  },
+  {
+   "nombre": "María del Mar Sánchez Sierra",
+   "provincia": "Madrid",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 8,
+   "slug": "maria-del-mar-sanchez-sierra",
+   "xv": {
+    "si": 1230,
+    "no": 589,
+    "abst": 223,
+    "novota": 131,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Alberto Nadal Belda",
+   "provincia": "Madrid",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 9,
+   "slug": "alberto-nadal-belda"
+  },
+  {
+   "nombre": "Paloma Martín Martín",
+   "provincia": "Madrid",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 10,
+   "slug": "paloma-martin-martin"
+  },
+  {
+   "nombre": "Ildefonso Castro López",
+   "provincia": "Madrid",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 11,
+   "slug": "ildefonso-castro-lopez"
+  },
+  {
+   "nombre": "María Martín Revuelta",
+   "provincia": "Madrid",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 12,
+   "slug": "maria-martin-revuelta"
+  },
+  {
+   "nombre": "José Enrique Núñez Guijarro",
+   "provincia": "Madrid",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 13,
+   "slug": "jose-enrique-nunez-guijarro",
+   "xv": {
+    "si": 1291,
+    "no": 614,
+    "abst": 224,
+    "novota": 2,
+    "desde": "2024-01-30",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Lucía Soledad Fernández Alonso",
+   "provincia": "Madrid",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 14,
+   "slug": "lucia-soledad-fernandez-alonso"
+  },
+  {
+   "nombre": "Manuel Cobo Vega",
+   "provincia": "Madrid",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 15,
+   "slug": "manuel-cobo-vega",
+   "xv": {
+    "si": 1305,
+    "no": 618,
+    "abst": 225,
+    "novota": 25,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Rocío García Alcántara",
+   "provincia": "Madrid",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 16,
+   "slug": "rocio-garcia-alcantara"
+  },
+  {
+   "nombre": "Pedro Muñoz Abrines",
+   "provincia": "Madrid",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 17,
+   "slug": "pedro-munoz-abrines",
+   "xv": {
+    "si": 1311,
+    "no": 631,
+    "abst": 227,
+    "novota": 4,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Vicente Montávez Aguillaume",
+   "provincia": "Madrid",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 11,
+   "sustituyeA": "Pedro Sánchez Pérez-Castejón",
+   "slug": "vicente-montavez-aguillaume",
+   "xv": {
+    "si": 540,
+    "no": 971,
+    "abst": 122,
+    "novota": 0,
+    "desde": "2024-09-17",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María Margarita Robles Fernández",
+   "conocido": "Margarita Robles",
+   "provincia": "Madrid",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "margarita-robles",
+   "xv": {
+    "si": 8,
+    "no": 3,
+    "abst": 0,
+    "novota": 0,
+    "desde": "2023-09-19",
+    "hasta": "2023-11-28"
+   }
+  },
+  {
+   "nombre": "Félix Bolaños García",
+   "conocido": "Félix Bolaños",
+   "provincia": "Madrid",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 3,
+   "slug": "felix-bolanos",
+   "xv": {
+    "si": 682,
+    "no": 1285,
+    "abst": 158,
+    "novota": 48,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Pilar Sánchez Acera",
+   "provincia": "Madrid",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 4,
+   "slug": "pilar-sanchez-acera"
+  },
+  {
+   "nombre": "Zina Elena Arafat Rautu",
+   "conocido": "Elena Arafat",
+   "provincia": "Madrid",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 12,
+   "sustituyeA": "Fernando Grande-Marlaska Gómez",
+   "slug": "elena-arafat"
+  },
+  {
+   "nombre": "Manuela Villa Acosta",
+   "provincia": "Madrid",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 6,
+   "slug": "manuela-villa-acosta"
+  },
+  {
+   "nombre": "Rafael Simancas Simancas",
+   "provincia": "Madrid",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 7,
+   "slug": "rafael-simancas-simancas",
+   "xv": {
+    "si": 709,
+    "no": 1303,
+    "abst": 160,
+    "novota": 1,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Aránzazu Figueroa Toledo",
+   "provincia": "Madrid",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 8,
+   "slug": "aranzazu-figueroa-toledo"
+  },
+  {
+   "nombre": "Borja Luis Cabezón Royo",
+   "provincia": "Madrid",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 9,
+   "slug": "borja-luis-cabezon-royo"
+  },
+  {
+   "nombre": "Lorena Morales Porro",
+   "provincia": "Madrid",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 10,
+   "slug": "lorena-morales-porro"
+  },
+  {
+   "nombre": "Santiago Abascal Conde",
+   "conocido": "Santiago Abascal",
+   "provincia": "Madrid",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "santiago-abascal",
+   "xv": {
+    "si": 1000,
+    "no": 837,
+    "abst": 300,
+    "novota": 36,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Montserrat Lluís Serret",
+   "provincia": "Madrid",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 2,
+   "slug": "montserrat-lluis-serret"
+  },
+  {
+   "nombre": "Juan Sergio Redondo Pacheco",
+   "provincia": "Madrid",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 3,
+   "slug": "juan-sergio-redondo-pacheco"
+  },
+  {
+   "nombre": "María José Rodríguez de Millán Parro",
+   "conocido": "Pepa Millán",
+   "provincia": "Madrid",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 4,
+   "slug": "pepa-millan",
+   "xv": {
+    "si": 1014,
+    "no": 835,
+    "abst": 299,
+    "novota": 25,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Cristian Isaac Toro Carballo",
+   "provincia": "Madrid",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 5,
+   "slug": "cristian-isaac-toro-carballo"
+  },
+  {
+   "nombre": "María de la Cabeza Ruiz Solás",
+   "provincia": "Madrid",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 6,
+   "slug": "maria-de-la-cabeza-ruiz-solas",
+   "xv": {
+    "si": 1021,
+    "no": 840,
+    "abst": 302,
+    "novota": 10,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Emilio Delgado Orgaz",
+   "provincia": "Madrid",
+   "partido": "Frente Amplio",
+   "candidatura": "Frente Amplio",
+   "puesto": 1,
+   "slug": "emilio-delgado-orgaz"
+  },
+  {
+   "nombre": "Teslem Andala Ubbi",
+   "conocido": "Tesh Sidi",
+   "provincia": "Madrid",
+   "partido": "Frente Amplio",
+   "candidatura": "Frente Amplio",
+   "puesto": 2,
+   "slug": "tesh-sidi",
+   "xv": {
+    "si": 852,
+    "no": 1213,
+    "abst": 106,
+    "novota": 2,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Juan Antonio Valero Morales",
+   "provincia": "Madrid",
+   "partido": "Frente Amplio",
+   "candidatura": "Frente Amplio",
+   "puesto": 3,
+   "slug": "juan-antonio-valero-morales",
+   "xv": {
+    "si": 849,
+    "no": 1209,
+    "abst": 104,
+    "novota": 11,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Verónica Martínez Barbero",
+   "provincia": "Madrid",
+   "partido": "Frente Amplio",
+   "candidatura": "Frente Amplio",
+   "puesto": 4,
+   "slug": "veronica-martinez-barbero",
+   "xv": {
+    "si": 835,
+    "no": 1176,
+    "abst": 97,
+    "novota": 65,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Eduardo Fernández Rubiño",
+   "provincia": "Madrid",
+   "partido": "Frente Amplio",
+   "candidatura": "Frente Amplio",
+   "puesto": 5,
+   "slug": "eduardo-fernandez-rubino"
+  },
+  {
+   "nombre": "Elías Bendodo Benasayag",
+   "provincia": "Málaga",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "elias-bendodo-benasayag",
+   "xv": {
+    "si": 1308,
+    "no": 632,
+    "abst": 224,
+    "novota": 9,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María Paloma Saborido Sánchez",
+   "provincia": "Málaga",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "maria-paloma-saborido-sanchez"
+  },
+  {
+   "nombre": "Ángel Luis González Muñoz",
+   "provincia": "Málaga",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 3,
+   "slug": "angel-luis-gonzalez-munoz"
+  },
+  {
+   "nombre": "María Francisca Caracuel García",
+   "provincia": "Málaga",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 4,
+   "slug": "maria-francisca-caracuel-garcia"
+  },
+  {
+   "nombre": "José Bernal Gutiérrez",
+   "provincia": "Málaga",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "jose-bernal-gutierrez"
+  },
+  {
+   "nombre": "Desiree Flores Cortés Rodríguez",
+   "provincia": "Málaga",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "desiree-flores-cortes-rodriguez"
+  },
+  {
+   "nombre": "Francisco Javier Salas Ruiz",
+   "provincia": "Málaga",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 3,
+   "slug": "francisco-javier-salas-ruiz"
+  },
+  {
+   "nombre": "Carlos Hernández Quero",
+   "provincia": "Málaga",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "carlos-hernandez-quero",
+   "xv": {
+    "si": 1001,
+    "no": 828,
+    "abst": 295,
+    "novota": 49,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Patricia Rueda Perelló",
+   "provincia": "Málaga",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 2,
+   "slug": "patricia-rueda-perello",
+   "xv": {
+    "si": 1022,
+    "no": 842,
+    "abst": 303,
+    "novota": 6,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Juan Jesús Ruiz Ballesteros",
+   "provincia": "Málaga",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 3,
+   "slug": "juan-jesus-ruiz-ballesteros"
+  },
+  {
+   "nombre": "Ana María Jiménez Navarro",
+   "provincia": "Málaga",
+   "partido": "Adelante Andalucía",
+   "candidatura": "Adelante Andalucía",
+   "puesto": 1,
+   "slug": "ana-maria-jimenez-navarro"
+  },
+  {
+   "nombre": "Riduan Moh Abdelkader",
+   "provincia": "Melilla",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "riduan-moh-abdelkader"
+  },
+  {
+   "nombre": "Mirian Guardiola Salmerón",
+   "provincia": "Murcia",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "mirian-guardiola-salmeron",
+   "xv": {
+    "si": 1312,
+    "no": 629,
+    "abst": 228,
+    "novota": 4,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Diego Avilés Correas",
+   "provincia": "Murcia",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "diego-aviles-correas"
+  },
+  {
+   "nombre": "Carmen María Conesa Nieto",
+   "provincia": "Murcia",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 3,
+   "slug": "carmen-maria-conesa-nieto"
+  },
+  {
+   "nombre": "Juan Luis Pedreño Molina",
+   "provincia": "Murcia",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 4,
+   "slug": "juan-luis-pedreno-molina",
+   "xv": {
+    "si": 1302,
+    "no": 620,
+    "abst": 226,
+    "novota": 25,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María González Veracruz",
+   "provincia": "Murcia",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "maria-gonzalez-veracruz"
+  },
+  {
+   "nombre": "Miguel Ángel Ortega Pérez",
+   "provincia": "Murcia",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "miguel-angel-ortega-perez"
+  },
+  {
+   "nombre": "Caridad Rives Arcayna",
+   "provincia": "Murcia",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 3,
+   "slug": "caridad-rives-arcayna",
+   "xv": {
+    "si": 710,
+    "no": 1302,
+    "abst": 160,
+    "novota": 1,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Joaquín Robles López",
+   "provincia": "Murcia",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "joaquin-robles-lopez",
+   "xv": {
+    "si": 1020,
+    "no": 843,
+    "abst": 304,
+    "novota": 6,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Ascensión María Gómez Lorente",
+   "provincia": "Murcia",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 2,
+   "slug": "ascension-maria-gomez-lorente"
+  },
+  {
+   "nombre": "Luis Gestoso de Miguel",
+   "provincia": "Murcia",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 3,
+   "slug": "luis-gestoso-de-miguel"
+  },
+  {
+   "nombre": "Elma Saiz Delgado",
+   "provincia": "Navarra",
+   "partido": "PSOE",
+   "candidatura": "PSN-PSOE",
+   "puesto": 1,
+   "slug": "elma-saiz-delgado"
+  },
+  {
+   "nombre": "Juan Cruz Cigudosa García",
+   "provincia": "Navarra",
+   "partido": "PSOE",
+   "candidatura": "PSN-PSOE",
+   "puesto": 2,
+   "slug": "juan-cruz-cigudosa-garcia"
+  },
+  {
+   "nombre": "Leticia San Martín Rodríguez",
+   "provincia": "Navarra",
+   "partido": "UPN-PP",
+   "candidatura": "UPN-PP",
+   "puesto": 1,
+   "slug": "leticia-san-martin-rodriguez"
+  },
+  {
+   "nombre": "Sergio Sayas López",
+   "provincia": "Navarra",
+   "partido": "UPN-PP",
+   "candidatura": "UPN-PP",
+   "puesto": 2,
+   "slug": "sergio-sayas-lopez",
+   "xv": {
+    "si": 1309,
+    "no": 629,
+    "abst": 227,
+    "novota": 8,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Eneka Maiz Ulaiar",
+   "provincia": "Navarra",
+   "partido": "EH Bildu",
+   "candidatura": "EH Bildu",
+   "puesto": 1,
+   "slug": "eneka-maiz-ulaiar"
+  },
+  {
+   "nombre": "Ana Belén Vázquez Blanco",
+   "provincia": "Ourense",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "ana-belen-vazquez-blanco",
+   "xv": {
+    "si": 1310,
+    "no": 628,
+    "abst": 229,
+    "novota": 6,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Roberto González Rodríguez",
+   "provincia": "Ourense",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "roberto-gonzalez-rodriguez"
+  },
+  {
+   "nombre": "Rosa María Quintana Carballo",
+   "provincia": "Ourense",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 3,
+   "slug": "rosa-maria-quintana-carballo",
+   "xv": {
+    "si": 1314,
+    "no": 626,
+    "abst": 228,
+    "novota": 5,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María del Carmen Rodríguez Dacosta",
+   "provincia": "Ourense",
+   "partido": "PSOE",
+   "candidatura": "PSdeG-PSOE",
+   "puesto": 1,
+   "slug": "maria-del-carmen-rodriguez-dacosta"
+  },
+  {
+   "nombre": "Milagros Marcos Ortega",
+   "provincia": "Palencia",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "milagros-marcos-ortega",
+   "xv": {
+    "si": 1313,
+    "no": 629,
+    "abst": 228,
+    "novota": 3,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Luis Miguel Cárcel Cárcel",
+   "provincia": "Palencia",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "luis-miguel-carcel-carcel"
+  },
+  {
+   "nombre": "María Luz Martínez Seijo",
+   "provincia": "Palencia",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "maria-luz-martinez-seijo",
+   "xv": {
+    "si": 709,
+    "no": 1302,
+    "abst": 160,
+    "novota": 2,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Julio García Comesaña",
+   "provincia": "Pontevedra",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "julio-garcia-comesana"
+  },
+  {
+   "nombre": "María José Pardo Pumar",
+   "conocido": "Pepa Pardo",
+   "provincia": "Pontevedra",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "pepa-pardo"
+  },
+  {
+   "nombre": "Pedro Puy Fraga",
+   "provincia": "Pontevedra",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 3,
+   "slug": "pedro-puy-fraga",
+   "xv": {
+    "si": 1308,
+    "no": 630,
+    "abst": 228,
+    "novota": 7,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Abel Fermín Losada Álvarez",
+   "provincia": "Pontevedra",
+   "partido": "PSOE",
+   "candidatura": "PSdeG-PSOE",
+   "puesto": 1,
+   "slug": "abel-fermin-losada-alvarez"
+  },
+  {
+   "nombre": "María Margarita Peregrina Adrio Taracido",
+   "conocido": "Marica Adrio",
+   "provincia": "Pontevedra",
+   "partido": "PSOE",
+   "candidatura": "PSdeG-PSOE",
+   "puesto": 2,
+   "slug": "marica-adrio",
+   "xv": {
+    "si": 709,
+    "no": 1302,
+    "abst": 160,
+    "novota": 2,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Manuel Ángel Pazos Lamoso",
+   "provincia": "Pontevedra",
+   "partido": "PSOE",
+   "candidatura": "PSdeG-PSOE",
+   "puesto": 3,
+   "slug": "manuel-angel-pazos-lamoso"
+  },
+  {
+   "nombre": "María Carme da Silva Méndez",
+   "provincia": "Pontevedra",
+   "partido": "BNG",
+   "candidatura": "BNG",
+   "puesto": 1,
+   "slug": "maria-carme-da-silva-mendez"
+  },
+  {
+   "nombre": "María del Carmen Seguín Kattán",
+   "provincia": "Salamanca",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "maria-del-carmen-seguin-kattan"
+  },
+  {
+   "nombre": "José Antonio Bermúdez de Castro Fernández",
+   "provincia": "Salamanca",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "jose-antonio-bermudez-de-castro-fernandez",
+   "xv": {
+    "si": 1312,
+    "no": 630,
+    "abst": 229,
+    "novota": 2,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "David Serrada Pariente",
+   "provincia": "Salamanca",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "david-serrada-pariente",
+   "xv": {
+    "si": 709,
+    "no": 1304,
+    "abst": 160,
+    "novota": 0,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Laura Magdalena Miguel",
+   "provincia": "Salamanca",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "laura-magdalena-miguel"
+  },
+  {
+   "nombre": "José Antonio Valbuena Alonso",
+   "provincia": "Santa Cruz de Tenerife",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "jose-antonio-valbuena-alonso"
+  },
+  {
+   "nombre": "Marta Arocha Correa",
+   "provincia": "Santa Cruz de Tenerife",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "marta-arocha-correa"
+  },
+  {
+   "nombre": "Sergio Matos Castro",
+   "provincia": "Santa Cruz de Tenerife",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 3,
+   "slug": "sergio-matos-castro",
+   "xv": {
+    "si": 251,
+    "no": 453,
+    "abst": 65,
+    "novota": 0,
+    "desde": "2023-09-19",
+    "hasta": "2024-11-28"
+   }
+  },
+  {
+   "nombre": "Gustavo González de Vega",
+   "provincia": "Santa Cruz de Tenerife",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "gustavo-gonzalez-de-vega"
+  },
+  {
+   "nombre": "María Noelia González Daza",
+   "provincia": "Santa Cruz de Tenerife",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "maria-noelia-gonzalez-daza"
+  },
+  {
+   "nombre": "Alejandro Santiago Gómez Rodríguez",
+   "provincia": "Santa Cruz de Tenerife",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "alejandro-santiago-gomez-rodriguez"
+  },
+  {
+   "nombre": "Cristina Valido García",
+   "provincia": "Santa Cruz de Tenerife",
+   "partido": "CC",
+   "candidatura": "CC-Primero Canarias",
+   "puesto": 1,
+   "slug": "cristina-valido-garcia",
+   "xv": {
+    "si": 954,
+    "no": 902,
+    "abst": 306,
+    "novota": 11,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Pablo Pérez Coronado",
+   "provincia": "Segovia",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "pablo-perez-coronado",
+   "xv": {
+    "si": 1310,
+    "no": 631,
+    "abst": 229,
+    "novota": 3,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Marta Puertas Paniagua",
+   "provincia": "Segovia",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "marta-puertas-paniagua"
+  },
+  {
+   "nombre": "José Luis Aceves Galindo",
+   "provincia": "Segovia",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "jose-luis-aceves-galindo",
+   "xv": {
+    "si": 706,
+    "no": 1302,
+    "abst": 160,
+    "novota": 5,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Juan Bravo Baena",
+   "provincia": "Sevilla",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "juan-bravo-baena",
+   "xv": {
+    "si": 1304,
+    "no": 609,
+    "abst": 224,
+    "novota": 36,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María Soledad Cruz-Guzmán García",
+   "provincia": "Sevilla",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "maria-soledad-cruz-guzman-garcia",
+   "xv": {
+    "si": 1312,
+    "no": 629,
+    "abst": 228,
+    "novota": 4,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Ricardo Tarno Blanco",
+   "provincia": "Sevilla",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 3,
+   "slug": "ricardo-tarno-blanco",
+   "xv": {
+    "si": 1317,
+    "no": 625,
+    "abst": 226,
+    "novota": 5,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Lourdes Fuster Martínez",
+   "provincia": "Sevilla",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 4,
+   "slug": "lourdes-fuster-martinez"
+  },
+  {
+   "nombre": "Alfonso Rodríguez Gómez de Celis",
+   "provincia": "Sevilla",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "alfonso-rodriguez-gomez-de-celis",
+   "xv": {
+    "si": 705,
+    "no": 1288,
+    "abst": 160,
+    "novota": 20,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María Carmen Castilla Álvarez",
+   "provincia": "Sevilla",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "maria-carmen-castilla-alvarez",
+   "xv": {
+    "si": 708,
+    "no": 1304,
+    "abst": 161,
+    "novota": 0,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Francisco Toscano Rodero",
+   "provincia": "Sevilla",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 3,
+   "slug": "francisco-toscano-rodero"
+  },
+  {
+   "nombre": "Trinidad Carmen Argota Castro",
+   "provincia": "Sevilla",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 4,
+   "slug": "trinidad-carmen-argota-castro",
+   "xv": {
+    "si": 707,
+    "no": 1305,
+    "abst": 160,
+    "novota": 1,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María de los Reyes Romero Vilches",
+   "provincia": "Sevilla",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "maria-de-los-reyes-romero-vilches",
+   "xv": {
+    "si": 1021,
+    "no": 844,
+    "abst": 304,
+    "novota": 4,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Fernando Rodríguez Galisteo",
+   "provincia": "Sevilla",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 2,
+   "slug": "fernando-rodriguez-galisteo"
+  },
+  {
+   "nombre": "Luis María de los Santos Castillo",
+   "provincia": "Sevilla",
+   "partido": "Adelante Andalucía",
+   "candidatura": "Adelante Andalucía",
+   "puesto": 1,
+   "slug": "luis-maria-de-los-santos-castillo"
+  },
+  {
+   "nombre": "Inmaculada Martínez Vargas",
+   "provincia": "Sevilla",
+   "partido": "Adelante Andalucía",
+   "candidatura": "Adelante Andalucía",
+   "puesto": 2,
+   "slug": "inmaculada-martinez-vargas"
+  },
+  {
+   "nombre": "Tomás Cabezón Casas",
+   "provincia": "Soria",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "tomas-cabezon-casas",
+   "xv": {
+    "si": 1309,
+    "no": 630,
+    "abst": 228,
+    "novota": 6,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Luis Alfonso Rey de las Heras",
+   "provincia": "Soria",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "luis-alfonso-rey-de-las-heras",
+   "xv": {
+    "si": 708,
+    "no": 1305,
+    "abst": 160,
+    "novota": 0,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Ione Montalvo Aguirrezabala",
+   "provincia": "Tarragona",
+   "partido": "PSOE",
+   "candidatura": "PSC",
+   "puesto": 1,
+   "slug": "ione-montalvo-aguirrezabala"
+  },
+  {
+   "nombre": "Andreu Martín Martínez",
+   "provincia": "Tarragona",
+   "partido": "PSOE",
+   "candidatura": "PSC",
+   "puesto": 2,
+   "slug": "andreu-martin-martinez",
+   "xv": {
+    "si": 709,
+    "no": 1304,
+    "abst": 160,
+    "novota": 0,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Norma Pujol Farré",
+   "provincia": "Tarragona",
+   "partido": "ERC",
+   "candidatura": "ERC",
+   "puesto": 1,
+   "slug": "norma-pujol-farre"
+  },
+  {
+   "nombre": "Eduard Rovira Gual",
+   "provincia": "Tarragona",
+   "partido": "ERC",
+   "candidatura": "ERC",
+   "puesto": 2,
+   "slug": "eduard-rovira-gual"
+  },
+  {
+   "nombre": "Mónica Landete Oliva",
+   "provincia": "Tarragona",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "monica-landete-oliva"
+  },
+  {
+   "nombre": "Jordi Albert de la Fuente i Miró",
+   "provincia": "Tarragona",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "jordi-albert-de-la-fuente-i-miro"
+  },
+  {
+   "nombre": "José Alberto Herrero Bono",
+   "provincia": "Teruel",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "jose-alberto-herrero-bono",
+   "xv": {
+    "si": 1310,
+    "no": 632,
+    "abst": 227,
+    "novota": 4,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Herminio Rufino Sancho Íñiguez",
+   "provincia": "Teruel",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "herminio-rufino-sancho-iniguez",
+   "xv": {
+    "si": 709,
+    "no": 1304,
+    "abst": 159,
+    "novota": 1,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Daniel Alda Chércoles",
+   "provincia": "Teruel",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "daniel-alda-chercoles"
+  },
+  {
+   "nombre": "Carlos Velázquez Romo",
+   "provincia": "Toledo",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "carlos-velazquez-romo"
+  },
+  {
+   "nombre": "Carolina Agudo Alonso",
+   "provincia": "Toledo",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "carolina-agudo-alonso"
+  },
+  {
+   "nombre": "José Manuel Velasco Retamosa",
+   "provincia": "Toledo",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 3,
+   "slug": "jose-manuel-velasco-retamosa",
+   "xv": {
+    "si": 1311,
+    "no": 630,
+    "abst": 227,
+    "novota": 5,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Milagros Tolón Jaime",
+   "provincia": "Toledo",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "milagros-tolon-jaime",
+   "xv": {
+    "si": 13,
+    "no": 5,
+    "abst": 0,
+    "novota": 0,
+    "desde": "2023-09-19",
+    "hasta": "2023-12-12"
+   }
+  },
+  {
+   "nombre": "Sergio Gutiérrez Prieto",
+   "provincia": "Toledo",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "sergio-gutierrez-prieto",
+   "xv": {
+    "si": 709,
+    "no": 1302,
+    "abst": 160,
+    "novota": 2,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Manuel Mariscal Zabala",
+   "provincia": "Toledo",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "manuel-mariscal-zabala",
+   "xv": {
+    "si": 1014,
+    "no": 842,
+    "abst": 304,
+    "novota": 13,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María José Catalá Verdet",
+   "provincia": "Valencia",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "maria-jose-catala-verdet"
+  },
+  {
+   "nombre": "Ricardo Gabaldón Gabaldón",
+   "provincia": "Valencia",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "ricardo-gabaldon-gabaldon"
+  },
+  {
+   "nombre": "Belén Hoyo Juliá",
+   "provincia": "Valencia",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 3,
+   "slug": "belen-hoyo-julia",
+   "xv": {
+    "si": 1312,
+    "no": 629,
+    "abst": 228,
+    "novota": 4,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Fernando de Rosa Torner",
+   "provincia": "Valencia",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 4,
+   "slug": "fernando-de-rosa-torner",
+   "xv": {
+    "si": 1313,
+    "no": 630,
+    "abst": 228,
+    "novota": 2,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Esperanza Reynal Reillo",
+   "provincia": "Valencia",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 5,
+   "slug": "esperanza-reynal-reillo",
+   "xv": {
+    "si": 1313,
+    "no": 630,
+    "abst": 228,
+    "novota": 2,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Luis Javier Santamaría Ruiz",
+   "provincia": "Valencia",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 6,
+   "slug": "luis-javier-santamaria-ruiz"
+  },
+  {
+   "nombre": "Pilar Bernabé García",
+   "provincia": "Valencia",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "pilar-bernabe-garcia"
+  },
+  {
+   "nombre": "Arcadi España García",
+   "provincia": "Valencia",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "arcadi-espana-garcia"
+  },
+  {
+   "nombre": "Rebeca Torró Soler",
+   "provincia": "Valencia",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 3,
+   "slug": "rebeca-torro-soler"
+  },
+  {
+   "nombre": "José Enrique Muñoz Lladró",
+   "provincia": "Valencia",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 4,
+   "slug": "jose-enrique-munoz-lladro"
+  },
+  {
+   "nombre": "Carmen Martínez Ramírez",
+   "provincia": "Valencia",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 5,
+   "slug": "carmen-martinez-ramirez",
+   "xv": {
+    "si": 709,
+    "no": 1304,
+    "abst": 160,
+    "novota": 0,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Ignacio Gil Lázaro",
+   "provincia": "Valencia",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "ignacio-gil-lazaro",
+   "xv": {
+    "si": 1022,
+    "no": 843,
+    "abst": 303,
+    "novota": 5,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Ana María Bellver Alcántara",
+   "provincia": "Valencia",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 2,
+   "slug": "ana-maria-bellver-alcantara"
+  },
+  {
+   "nombre": "Carlos Flores Juberías",
+   "provincia": "Valencia",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 3,
+   "slug": "carlos-flores-juberias",
+   "xv": {
+    "si": 1019,
+    "no": 839,
+    "abst": 308,
+    "novota": 7,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Àgueda Micó Micó",
+   "provincia": "Valencia",
+   "partido": "Compromís",
+   "candidatura": "Compromís",
+   "puesto": 1,
+   "slug": "agueda-mico-mico",
+   "xv": {
+    "si": 952,
+    "no": 1089,
+    "abst": 129,
+    "novota": 3,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Alberto Ibáñez Mezquita",
+   "provincia": "Valencia",
+   "partido": "Compromís",
+   "candidatura": "Compromís",
+   "puesto": 2,
+   "slug": "alberto-ibanez-mezquita",
+   "xv": {
+    "si": 835,
+    "no": 1207,
+    "abst": 112,
+    "novota": 19,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María Pardo Álvarez",
+   "provincia": "Valladolid",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "maria-pardo-alvarez"
+  },
+  {
+   "nombre": "Eduardo Carazo Hermoso",
+   "provincia": "Valladolid",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "eduardo-carazo-hermoso",
+   "xv": {
+    "si": 1313,
+    "no": 630,
+    "abst": 228,
+    "novota": 2,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Óscar Puente Santiago",
+   "provincia": "Valladolid",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "oscar-puente-santiago",
+   "xv": {
+    "si": 683,
+    "no": 1287,
+    "abst": 152,
+    "novota": 51,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Ana María Carmen Redondo García",
+   "conocido": "Ana Redondo",
+   "provincia": "Valladolid",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "ana-redondo"
+  },
+  {
+   "nombre": "Pablo Sáez Alonso-Muñumer",
+   "provincia": "Valladolid",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 1,
+   "slug": "pablo-saez-alonso-munumer",
+   "xv": {
+    "si": 1023,
+    "no": 843,
+    "abst": 304,
+    "novota": 3,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María Montserrat Chimeno Viñas",
+   "provincia": "Zamora",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "maria-montserrat-chimeno-vinas"
+  },
+  {
+   "nombre": "Fernando Martínez-Maillo Toribio",
+   "provincia": "Zamora",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "fernando-martinez-maillo-toribio"
+  },
+  {
+   "nombre": "Antidio Fagúndez Campo",
+   "provincia": "Zamora",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "antidio-fagundez-campo",
+   "xv": {
+    "si": 703,
+    "no": 1308,
+    "abst": 160,
+    "novota": 2,
+    "desde": "2023-09-19",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "María del Rocío Dívar Conde",
+   "provincia": "Zaragoza",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 1,
+   "slug": "maria-del-rocio-divar-conde"
+  },
+  {
+   "nombre": "Javier Campoy Monreal",
+   "provincia": "Zaragoza",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 2,
+   "slug": "javier-campoy-monreal"
+  },
+  {
+   "nombre": "Susana Cobos Barrio",
+   "provincia": "Zaragoza",
+   "partido": "PP",
+   "candidatura": "PP",
+   "puesto": 3,
+   "slug": "susana-cobos-barrio"
+  },
+  {
+   "nombre": "Fernando Ángel Beltrán Blázquez",
+   "provincia": "Zaragoza",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 1,
+   "slug": "fernando-angel-beltran-blazquez"
+  },
+  {
+   "nombre": "Marta Gracia Blanco",
+   "provincia": "Zaragoza",
+   "partido": "PSOE",
+   "candidatura": "PSOE",
+   "puesto": 2,
+   "slug": "marta-gracia-blanco",
+   "xv": {
+    "si": 682,
+    "no": 1290,
+    "abst": 159,
+    "novota": 2,
+    "desde": "2024-01-16",
+    "hasta": "2026-09-30"
+   }
+  },
+  {
+   "nombre": "Juan José Coca López",
+   "provincia": "Zaragoza",
+   "partido": "Vox",
+   "candidatura": "Vox",
+   "puesto": 2,
+   "sustituyeA": "María Carmen Rouco Laliena",
+   "slug": "juan-jose-coca-lopez"
+  },
+  {
+   "nombre": "Marina Rodríguez Hernando",
+   "provincia": "Zaragoza",
+   "partido": "Frente Amplio",
+   "candidatura": "CHA-Frente Amplio Aragón",
+   "puesto": 1,
+   "slug": "marina-rodriguez-hernando"
+  }
+ ]
+}

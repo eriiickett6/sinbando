@@ -1,90 +1,101 @@
 import type { Metadata } from "next";
-import { Anuncio } from "@/components/Anuncio";
 import Link from "next/link";
-import { BarraReparto, Punto, SinDatos } from "@/components/Graficos";
-import { diputadosCongreso } from "@/lib/datos";
-import { familiaDe } from "@/lib/familias";
+import { Anuncio } from "@/components/Anuncio";
+import { TarjetaDiputado } from "@/components/Diputado";
+import { BarraReparto } from "@/components/Graficos";
+import { JsonLd, migas } from "@/components/JsonLd";
+import { CARGOS, colorPartido, diputados, normaliza, PARTIDOS_XVI, sueldoDe } from "@/lib/diputados";
 import { fechaLarga } from "@/lib/formato";
+import { euros, sueldoMensual } from "@/lib/sueldos";
 
 export const metadata: Metadata = {
-  title: "Diputados del Congreso por provincia",
-  description: "Quién te representa en el Congreso: los diputados de cada provincia, su partido y su grupo.",
+  title: "Los 350 diputados del Congreso y cuánto cobran",
+  description: "Lista de los 350 diputados de la XVI Legislatura con su sueldo, su cargo, su partido y su provincia. Busca los de la tuya.",
 };
 
-type Busqueda = Promise<{ provincia?: string }>;
+type Busqueda = Promise<{ provincia?: string; partido?: string; q?: string; cargo?: string }>;
+const uno = (v: unknown) => (typeof v === "string" ? v.slice(0, 80) : "");
 
 export default async function Congreso({ searchParams }: { searchParams: Busqueda }) {
-  const { provincia } = await searchParams;
-  const datos = diputadosCongreso();
-  if (!datos) {
-    return (
-      <div className="contenedor pagina">
-        <h1>Diputados del Congreso</h1>
-        <SinDatos que="diputados" />
-      </div>
-    );
-  }
-  const porGrupo = new Map<string, number>();
-  for (const d of datos.diputados) porGrupo.set(d.grupo, (porGrupo.get(d.grupo) ?? 0) + 1);
-  const partes = [...porGrupo.entries()]
-    .sort((a, b) => b[1] - a[1])
-    .map(([g, n]) => ({ nombre: g.replace("Grupo Parlamentario ", ""), valor: n, color: familiaDe(g).color }));
-  const provincias = [...new Set(datos.diputados.map((d) => d.circunscripcion))].sort((a, b) => a.localeCompare(b, "es"));
-  const elegida = provincias.find((p) => p === provincia);
-  const lista = datos.diputados
-    .filter((d) => !elegida || d.circunscripcion === elegida)
-    .sort((a, b) => a.circunscripcion.localeCompare(b.circunscripcion, "es") || a.nombre.localeCompare(b.nombre, "es"));
+  const b = await searchParams;
+  const { lista, revisado, oficial } = diputados();
+  const provincias = [...new Set(lista.map((d) => d.provincia))].sort((x, y) => x.localeCompare(y, "es"));
+  const provincia = provincias.find((p) => p === uno(b.provincia));
+  const partido = PARTIDOS_XVI[uno(b.partido)] ? uno(b.partido) : undefined;
+  const q = uno(b.q).trim();
+  const conCargo = b.cargo === "si";
+  const terminos = normaliza(q).split(" ").filter(Boolean);
+  const hallados = lista.filter(
+    (d) =>
+      (!provincia || d.provincia === provincia) &&
+      (!partido || d.partido === partido) &&
+      (!conCargo || CARGOS[d.slug]) &&
+      terminos.every((t) => normaliza(`${d.nombre} ${d.conocido ?? ""}`).includes(t)),
+  );
+  const porPartido = new Map<string, number>();
+  for (const d of lista) porPartido.set(d.partido, (porPartido.get(d.partido) ?? 0) + 1);
+  const partes = [...porPartido.entries()].sort((x, y) => y[1] - x[1]).map(([nombre, valor]) => ({ nombre, valor, color: colorPartido(nombre) }));
+  const mesa = lista.filter((d) => CARGOS[d.slug]).sort((x, y) => sueldoDe(y).total - sueldoDe(x).total);
   const grupos = new Map<string, typeof lista>();
-  for (const d of lista) grupos.set(d.circunscripcion, [...(grupos.get(d.circunscripcion) ?? []), d]);
+  for (const d of hallados) grupos.set(d.provincia, [...(grupos.get(d.provincia) ?? []), d]);
+  const filtrando = provincia || partido || q || conCargo;
 
   return (
     <div className="contenedor pagina">
       <header className="pagina-cabeza">
-        <h1>Diputados del Congreso</h1>
+        <h1>Los 350 diputados y cuánto cobran</h1>
         <p>
-          {datos.diputados.length} diputados. {datos.nota ?? ""} Datos abiertos del Congreso, actualizados el{" "}
-          {fechaLarga(datos.actualizado.slice(0, 10))}. Para ver cómo vota cada uno, entra en las <Link href="/votaciones">votaciones</Link>.
+          Sin cargo, un diputado cobra {euros(sueldoMensual("Madrid").total)} al mes si lo eligió Madrid y {euros(sueldoMensual("").total)} si lo eligió otra provincia.{" "}
+          <Link href="/sueldo-diputados">Así se calcula cada sueldo</Link>.
         </p>
       </header>
+      <BarraReparto partes={partes} etiqueta="Diputados por partido" />
 
-      <BarraReparto partes={partes} etiqueta="Diputados por grupo" />
-
-      <form className="buscador-lista" action="/congreso">
-        <label htmlFor="provincia">Ver los diputados de una provincia</label>
+      <form className="buscador-lista filtro-diputados" action="/congreso">
         <div>
-          <select id="provincia" name="provincia" defaultValue={elegida ?? ""}>
-            <option value="">Todas las provincias</option>
-            {provincias.map((p) => (
-              <option key={p} value={p}>
-                {p}
-              </option>
-            ))}
-          </select>
-          <button className="boton" type="submit">
-            Ver
-          </button>
+          <label>Nombre<input type="search" name="q" defaultValue={q} placeholder="Apellido o nombre" maxLength={80} /></label>
+          <label>Provincia
+            <select name="provincia" defaultValue={provincia ?? ""}>
+              <option value="">Todas</option>
+              {provincias.map((p) => <option key={p}>{p}</option>)}
+            </select>
+          </label>
+          <label>Partido
+            <select name="partido" defaultValue={partido ?? ""}>
+              <option value="">Todos</option>
+              {partes.map((p) => <option key={p.nombre}>{p.nombre}</option>)}
+            </select>
+          </label>
+          <button className="boton" type="submit">Buscar</button>
         </div>
       </form>
 
-      <div className="provincias-diputados">
-        {[...grupos.entries()].map(([prov, ds]) => (
-          <section key={prov} aria-label={prov}>
-            <h2>
-              {prov} <span>{ds.length}</span>
-            </h2>
-            <ul>
-              {ds.map((d) => (
-                <li key={d.nombre}>
-                  <Punto color={familiaDe(d.grupo).color} />
-                  <span>{d.nombre}</span>
-                  <em>{d.formacion}</em>
-                </li>
-              ))}
-            </ul>
-          </section>
-        ))}
-      </div>
+      {!filtrando && (
+        <section className="bloque" aria-labelledby="t-mas">
+          <h2 id="t-mas">Quién cobra más</h2>
+          <p>Son la Mesa del Congreso y los portavoces. Los portavoces cobrarán el complemento cuando se constituyan los grupos, con plazo hasta el 4 de enero. Faltan los cargos de las comisiones, que aún no se han repartido.</p>
+          <ul className="rejilla-diputados">{mesa.map((d) => <TarjetaDiputado key={d.slug} d={d} provincia />)}</ul>
+        </section>
+      )}
       <Anuncio hueco="horizontal" />
+
+      {filtrando ? (
+        <p className="resultado-filtro" role="status">
+          {hallados.length === 0 ? "No hay ningún diputado con esos filtros." : `${hallados.length} ${hallados.length === 1 ? "diputado" : "diputados"}.`} <Link href="/congreso">Ver los {lista.length}</Link>
+        </p>
+      ) : (
+        <h2>Todos, por provincia</h2>
+      )}
+      {[...grupos.entries()].sort((x, y) => x[0].localeCompare(y[0], "es")).map(([prov, ds]) => (
+        <section key={prov} className="provincia-bloque" aria-label={prov}>
+          <h3>{prov} <span>{ds.length}</span></h3>
+          <ul className="rejilla-diputados">{ds.map((d) => <TarjetaDiputado key={d.slug} d={d} />)}</ul>
+        </section>
+      ))}
+      <p className="nota-datos">
+        {oficial ? "Composición según los datos abiertos del Congreso" : "Composición según las candidaturas publicadas en el BOE y las renuncias conocidas"}, revisada el {fechaLarga(revisado)}. Si ves un error, <Link href="/rectificar">dínoslo</Link>.
+      </p>
+      <JsonLd datos={migas([["Portada", "/"], ["Diputados", "/congreso"]])} />
     </div>
   );
 }

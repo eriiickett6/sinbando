@@ -158,3 +158,13 @@ Los gobiernos autonómicos y el Gobierno central están en `lib/data/gobiernos.t
 - Comentarios: ejecutar `supabase/comentarios.sql` en Supabase, poner `SUPABASE_SERVICE_ROLE_KEY` en el `.env` y, en Supabase >
   Authentication > URL Configuration, poner la URL de la web como Site URL y añadir `https://TU-DOMINIO/auth/callback` a Redirect URLs.
   Los usuarios entran con un enlace por email; cada comentario pasa un filtro de palabras y una revisión con Claude Haiku.
+
+## Diputados: fotos y logos
+
+La web enseña iniciales y siglas mientras no haya imágenes. Para añadirlas en el servidor, sin recompilar:
+
+- Fotos: `datos/vivos/imagenes/fotos/<slug>.jpg` (o .webp, .png). El slug es el final de la dirección de su ficha, por ejemplo `pepa-millan`.
+- Crédito obligatorio en `datos/vivos/imagenes/creditos.json`: `{"pepa-millan": "Nombre del autor, CC BY 4.0"}`. Sin crédito, la foto no se muestra.
+- Logos: `datos/vivos/imagenes/logos/<clave>.png` (o .webp, .jpg), con las claves `pp`, `psoe`, `vox`, `erc`, `frente-amplio`, `bildu`, `junts`, `adelante`, `compromis`, `pnv`, `bng`, `cc` y `upn`. Son marcas registradas: úsalos solo si tienes permiso o te lo confirma un abogado.
+
+Los cargos y complementos están en `lib/diputados.ts` y `lib/sueldos.ts`. La lista de partida se rehace con `node scripts/importar/diputados-xvi.mjs`.

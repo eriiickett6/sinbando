@@ -1,0 +1,160 @@
+# Electos el 29N según las candidaturas del BOE (3 y 7 de noviembre de 2026), en orden de lista. Copia ordenada: https://pactometro.es/29n/
+# provincia | partido | lista | nombres. "A>B#n" = A renunció antes de tomar posesión y entra B, número n de la lista. "(X)" = nombre con el que se le conoce.
+A Coruña | PP | PP | Miguel Ángel Tellado Filgueira; Fabiola García Martínez; Álvaro Pérez López; Olaya Otero Sanjurjo
+A Coruña | PSOE | PSdeG-PSOE | Obdulia Taboadela Álvarez; Julián Reina Villalón; Ana Alvite García
+A Coruña | BNG | BNG | Néstor Rego Candamil
+Albacete | PP | PP | Francisco Navarro Cebrián; María Carmen Navarro Lacoba (Carmen Navarro)
+Albacete | PSOE | PSOE | Amparo Torres Valencoso
+Albacete | Vox | Vox | Rubén Herrero de Castro
+Alicante | PP | PP | Macarena Montesinos de Miguel; César Sánchez Pérez; María Gómez García; Joaquín Melgarejo Moreno; Celia María Lastra Díaz
+Alicante | PSOE | PSOE | Antonio Alfonso Francés Pérez; María del Pilar Gay Bódalo; Fulgencio José Cerdán Barceló
+Alicante | Vox | Vox | David García Gomis; Ana María Cerdán Martínez; José María Sánchez García
+Alicante | Compromís | Compromís | María Teresa Pérez Díaz
+Almería | PP | PP | María Carmen Crespo Díaz; Rafael Antonio Hernando Fraile (Rafael Hernando)
+Almería | PSOE | PSOE | Anabel Mateos Sánchez; Juan Antonio Lorenzo Cazorla
+Almería | Vox | Vox | Rocío de Meer Méndez; Rodrigo Javier Alonso Fernández
+Álava | PSOE | PSE-EE | Javier Hurtado Domínguez; Ana López de Uralde Gómez > Igor Salazar Ochoa #3
+Álava | EH Bildu | EH Bildu | Mikel Otero Gabirondo
+Álava | PP | PP | Iñaki Oyarzábal de Miguel
+Asturias | PP | PP | Ángela Pumariega Menéndez; Mario Arias Navia; María Mercedes Fernández González (Mercedes Fernández)
+Asturias | PSOE | PSOE | Adriana Lastra Fernández; Roberto García Morís; María Álvarez Collada
+Asturias | Vox | Vox | José María Figaredo Álvarez-Sala
+Ávila | PP | PP | Héctor Palencia Rubio; Piedad Sánchez García
+Ávila | PSOE | PSOE | Manuel Arribas Maroto
+Badajoz | PP | PP | María Teresa Tortonda Gordillo; Antonio Cavacasillas Rodríguez
+Badajoz | PSOE | PSOE | María Yolanda García Seco; Ángel Caballero Fernández
+Badajoz | Vox | Vox | Ignacio Hoces Íñiguez
+Barcelona | PSOE | PSC | Jordi Hereu Boher; Eva Granados Galiano; José Zaragoza Alonso; Belinda Morillo Carretero; Francisco Aranda Vargas; Rosa Sanz Sánchez; Carlos Prieto Gómez; M. Carmen García-Calvillo Moreno; Arnau Ramírez Carner; Andrea Canelo Matito
+Barcelona | ERC | ERC | Gabriel Rufián Romero; Mireia Ingla Mas; Jordi Albert Caballero; Laura Pelay Bargalló; David Minoves Llucià; Alejandra Sandoval Villalobos; Àlex Ramon Sierra
+Barcelona | PP | PP | Xavier García Albiol; Marta Urgellés Gil de Solá; Juan Bautista Milián Querol; Belén Marrón Reigosa; Ignacio de Loyola Martín Blanco (Nacho Martín Blanco); Cristina Agüera Gago
+Barcelona | Vox | Vox | Juan José Aizcorbe Torra; Carina Mejías Sánchez; Ignacio Fontcuberta Fernández
+Barcelona | Frente Amplio | Comuns-Front Ampli | Ada Colau Ballano; Ernest Urtasun Domènech > Andrés García Berrio #4; Júlia Miralles de Imperial Pujol
+Barcelona | Junts | Junts | Míriam Nogueras i Camero (Míriam Nogueras); Josep Pagès i Massó; Pilar Calvo i Gómez
+Bizkaia | PSOE | PSE-EE | Patxi López Álvarez; Maria Guijarro Ceballos; Gabriel Blanco Arrue
+Bizkaia | EH Bildu | EH Bildu | Oskar Matute García de Jalón; Marije Fullaondo La Cruz
+Bizkaia | PNV | EAJ-PNV | Idoia Sagastizabal Unzetabarrenetxea; Igotz López Torre
+Bizkaia | PP | PP | Esther Martínez Fernández
+Burgos | PP | PP | Ángel Mariano Ibáñez Hernando; Andrea Ballesteros Palacios
+Burgos | PSOE | PSOE | Esther Peña Camarero; Álvaro Morales Álvarez
+Cáceres | PSOE | PSOE | Irene Pozas García; Antonio Díaz Alías
+Cáceres | PP | PP | Cristina Elena Teniente Sánchez (Cristina Teniente); Carlos Javier Floriano Corrales (Carlos Floriano)
+Cádiz | PP | PP | María José García-Pelayo Jurado; Miguel Ángel Sastre Uya; Macarena Lorente Anaya
+Cádiz | PSOE | PSOE | José Manuel Albares Bueno; María del Carmen Sánchez Díaz
+Cádiz | Vox | Vox | Blanca Armario González; Alfonso Benito Carreto Pérez Barbadillo
+Cádiz | Adelante Andalucía | Adelante Andalucía | María Sánchez Barrada
+Cantabria | PP | PP | María Isabel Urrutia de los Mozos; Félix de las Cuevas Cortés
+Cantabria | PSOE | PSOE | Susana Herrán Martín; Eduardo Magaldi González
+Cantabria | Vox | Vox | Emilio Jesús del Valle Rodríguez
+Castellón | PP | PP | Elena Albalat Aguilella; Óscar Clavell López
+Castellón | PSOE | PSOE | María Jiménez Román; Sergio Bou Ayza
+Castellón | Vox | Vox | Alberto Teófilo Asarta Cuevas
+Ceuta | PP | PP | Rafael Martínez Peñalver Mateos
+Ciudad Real | PP | PP | María del Carmen Fúnez de Gregorio (Carmen Fúnez); Enrique Belda Pérez Pedrero
+Ciudad Real | PSOE | PSOE | Isabel Rodríguez García; Julián Nieva Delgado
+Ciudad Real | Vox | Vox | Ricardo Chamorro Delmo
+Córdoba | PP | PP | Lorena Guerra Sánchez; Fernando Priego Chacón; Cristina Casanueva Jiménez
+Córdoba | PSOE | PSOE | Alberto Mayoral de Lamo; Carmen Lara Estepa
+Córdoba | Vox | Vox | José Ramírez del Río
+Cuenca | PP | PP | Raquel Oliver Chico
+Cuenca | PSOE | PSOE | Luis Carlos Sahuquillo García
+Cuenca | Vox | Vox | Ismael Iván Vélez Cipriano
+Gipuzkoa | EH Bildu | EH Bildu | Oihana Etxebarrieta Legrand; Gorka Elejabarrieta Diaz; Aizpea Otaegi Mitxelena
+Gipuzkoa | PSOE | PSE-EE | Rafaela Romero Pozo; José Ignacio Asensio Bazterra
+Gipuzkoa | PNV | EAJ-PNV | Maribel Vaquero Montero
+Girona | PSOE | PSC | Marc Lamuà Estañol; Maria Blanca Cercas Mena
+Girona | ERC | ERC | Teresa Jordà Roura
+Girona | Junts | Junts | Marta Madrenas i Mir
+Girona | PP | PP | Diana Moya Redondo
+Girona | Vox | Vox | Ignasi Mulleras Vinzia
+Granada | PP | PP | Jorge Saavedra Requena; María Lourdes Ramírez Martín; Francisco Joaquín Camacho Borrego
+Granada | PSOE | PSOE | María José Sánchez Sánchez; José Antonio Rodríguez Salas
+Granada | Vox | Vox | Jacobo González-Robatto Perote; Elisa Gómez-Caminero González
+Guadalajara | PP | PP | Itziar Asenjo Domínguez
+Guadalajara | PSOE | PSOE | María Jesús Merino Poyo
+Guadalajara | Vox | Vox | Ángel López Maraver
+Huelva | PP | PP | María del Pilar Miranda Plata; Manuel García Félix
+Huelva | PSOE | PSOE | Gabriel Cruz Santana; María Luisa Faneca López
+Huelva | Vox | Vox | Tomás Fernández Ríos
+Huesca | PP | PP | Ana Isabel Alós López; José Ignacio Gramún Castillo
+Huesca | PSOE | PSOE | Begoña Nasarre Oliva
+Illes Balears | PP | PP | José Vicente Marí Bosó; Antònia Roca Bellinfante; Joan Mesquida Mayans
+Illes Balears | PSOE | PSIB-PSOE | Francesca Lluch Armengol Socias (Francina Armengol); Marc Isaac Pons Pons (Marc Pons)
+Illes Balears | Vox | Vox | María Isabel Cerezo Sánchez; Antonio Salvá Verd
+Illes Balears | Frente Amplio | AraMés-Front Ampli | Carme Gomila Domínguez
+Jaén | PP | PP | Luis Mariano Camacho Núñez (Chiqui Camacho); Mariola Aranda García
+Jaén | PSOE | PSOE | Isabel Uceda Cantero; Juan Francisco Serrano Martínez
+Jaén | Vox | Vox | Francisco José Alcaraz Martos
+La Rioja | PP | PP | María Concepción Gamarra Ruiz-Clavijo (Cuca Gamarra); Alberto Galiana García
+La Rioja | PSOE | PSOE | Elisa Garrido Jiménez; Raúl Díaz Marín
+Las Palmas | PSOE | PSOE | María Dolores Corujo Berriel (Dolores Corujo); Luc Andre Diouf Dioh; Vanesa María Cabrera Ramos
+Las Palmas | PP | PP | Sergio Ramos Acosta; María Teresa Ortega Granados
+Las Palmas | Vox | Vox | Andrés Alberto Rodríguez Almeida; Inés Lucía Cuartero Lorenzo
+Las Palmas | CC | Primero Canarias-CC | Teodoro Claret Sosa Monzón
+León | PP | PP | Ester Muñoz de la Iglesia (Ester Muñoz); Ricardo Gavilanes Fernández Llamazares
+León | PSOE | PSOE | Javier Alfonso Cendón; Lorena Valle Alba
+Lleida | PSOE | PSC | Cristina Morón Molina
+Lleida | ERC | ERC | Inés Granollers i Cunillera (Inés Granollers)
+Lleida | PP | PP | Roger Melero Serra
+Lleida | Junts | Junts | Isidre Gavín i Valls
+Lugo | PP | PP | Francisco José Conde López; María Cristina Abades Martínez; Jaime de Olano Vela (Jaime de Olano)
+Lugo | PSOE | PSdeG-PSOE | Patricia Otero Rodríguez
+Madrid | PP | PP | Alberto Núñez Feijóo; Cayetana Álvarez de Toledo Peralta-Ramos (Cayetana Álvarez de Toledo); Borja Sémper Pascual (Borja Sémper); Alma Lucía Ezcurra Almansa (Alma Ezcurra); Jaime Miguel de los Santos González; Marta Varela Pazos; Carlos Novillo Piris; María del Mar Sánchez Sierra; Alberto Nadal Belda; Paloma Martín Martín; Ildefonso Castro López; María Martín Revuelta; José Enrique Núñez Guijarro; Lucía Soledad Fernández Alonso; Manuel Cobo Vega; Rocío García Alcántara; Pedro Muñoz Abrines
+Madrid | PSOE | PSOE | Pedro Sánchez Pérez-Castejón > Vicente Montávez Aguillaume #11; María Margarita Robles Fernández (Margarita Robles); Félix Bolaños García (Félix Bolaños); Pilar Sánchez Acera; Fernando Grande-Marlaska Gómez > Zina Elena Arafat Rautu (Elena Arafat) #12; Manuela Villa Acosta; Rafael Simancas Simancas; Aránzazu Figueroa Toledo; Borja Luis Cabezón Royo; Lorena Morales Porro
+Madrid | Vox | Vox | Santiago Abascal Conde (Santiago Abascal); Montserrat Lluís Serret; Juan Sergio Redondo Pacheco; María José Rodríguez de Millán Parro (Pepa Millán); Cristian Isaac Toro Carballo; María de la Cabeza Ruiz Solás
+Madrid | Frente Amplio | Frente Amplio | Emilio Delgado Orgaz; Teslem Andala Ubbi (Tesh Sidi); Juan Antonio Valero Morales; Verónica Martínez Barbero; Eduardo Fernández Rubiño
+Málaga | PP | PP | Elías Bendodo Benasayag; María Paloma Saborido Sánchez; Ángel Luis González Muñoz; María Francisca Caracuel García
+Málaga | PSOE | PSOE | José Bernal Gutiérrez; Desiree Flores Cortés Rodríguez; Francisco Javier Salas Ruiz
+Málaga | Vox | Vox | Carlos Hernández Quero; Patricia Rueda Perelló; Juan Jesús Ruiz Ballesteros
+Málaga | Adelante Andalucía | Adelante Andalucía | Ana María Jiménez Navarro
+Melilla | PSOE | PSOE | Riduan Moh Abdelkader
+Murcia | PP | PP | Mirian Guardiola Salmerón; Diego Avilés Correas; Carmen María Conesa Nieto; Juan Luis Pedreño Molina
+Murcia | PSOE | PSOE | María González Veracruz; Miguel Ángel Ortega Pérez; Caridad Rives Arcayna
+Murcia | Vox | Vox | Joaquín Robles López; Ascensión María Gómez Lorente; Luis Gestoso de Miguel
+Navarra | PSOE | PSN-PSOE | Elma Saiz Delgado; Juan Cruz Cigudosa García
+Navarra | UPN-PP | UPN-PP | Leticia San Martín Rodríguez; Sergio Sayas López
+Navarra | EH Bildu | EH Bildu | Eneka Maiz Ulaiar
+Ourense | PP | PP | Ana Belén Vázquez Blanco; Roberto González Rodríguez; Rosa María Quintana Carballo
+Ourense | PSOE | PSdeG-PSOE | María del Carmen Rodríguez Dacosta
+Palencia | PP | PP | Milagros Marcos Ortega; Luis Miguel Cárcel Cárcel
+Palencia | PSOE | PSOE | María Luz Martínez Seijo
+Pontevedra | PP | PP | Julio García Comesaña; María José Pardo Pumar (Pepa Pardo); Pedro Puy Fraga
+Pontevedra | PSOE | PSdeG-PSOE | Abel Fermín Losada Álvarez; María Margarita Peregrina Adrio Taracido (Marica Adrio); Manuel Ángel Pazos Lamoso
+Pontevedra | BNG | BNG | María Carme da Silva Méndez
+Salamanca | PP | PP | María del Carmen Seguín Kattán; José Antonio Bermúdez de Castro Fernández
+Salamanca | PSOE | PSOE | David Serrada Pariente
+Salamanca | Vox | Vox | Laura Magdalena Miguel
+Santa Cruz de Tenerife | PSOE | PSOE | José Antonio Valbuena Alonso; Marta Arocha Correa; Sergio Matos Castro
+Santa Cruz de Tenerife | PP | PP | Gustavo González de Vega; María Noelia González Daza
+Santa Cruz de Tenerife | Vox | Vox | Alejandro Santiago Gómez Rodríguez
+Santa Cruz de Tenerife | CC | CC-Primero Canarias | Cristina Valido García
+Segovia | PP | PP | Pablo Pérez Coronado; Marta Puertas Paniagua
+Segovia | PSOE | PSOE | José Luis Aceves Galindo
+Sevilla | PP | PP | Juan Bravo Baena; María Soledad Cruz-Guzmán García; Ricardo Tarno Blanco; Lourdes Fuster Martínez
+Sevilla | PSOE | PSOE | Alfonso Rodríguez Gómez de Celis; María Carmen Castilla Álvarez; Francisco Toscano Rodero; Trinidad Carmen Argota Castro
+Sevilla | Vox | Vox | María de los Reyes Romero Vilches; Fernando Rodríguez Galisteo
+Sevilla | Adelante Andalucía | Adelante Andalucía | Luis María de los Santos Castillo; Inmaculada Martínez Vargas
+Soria | PP | PP | Tomás Cabezón Casas
+Soria | PSOE | PSOE | Luis Alfonso Rey de las Heras
+Tarragona | PSOE | PSC | Ione Montalvo Aguirrezabala; Andreu Martín Martínez
+Tarragona | ERC | ERC | Norma Pujol Farré; Eduard Rovira Gual
+Tarragona | PP | PP | Mónica Landete Oliva
+Tarragona | Vox | Vox | Jordi Albert de la Fuente i Miró
+Teruel | PP | PP | José Alberto Herrero Bono
+Teruel | PSOE | PSOE | Herminio Rufino Sancho Íñiguez
+Teruel | Vox | Vox | Daniel Alda Chércoles
+Toledo | PP | PP | Carlos Velázquez Romo; Carolina Agudo Alonso; José Manuel Velasco Retamosa
+Toledo | PSOE | PSOE | Milagros Tolón Jaime; Sergio Gutiérrez Prieto
+Toledo | Vox | Vox | Manuel Mariscal Zabala
+Valencia | PP | PP | María José Catalá Verdet; Ricardo Gabaldón Gabaldón; Belén Hoyo Juliá; Fernando de Rosa Torner; Esperanza Reynal Reillo; Luis Javier Santamaría Ruiz
+Valencia | PSOE | PSOE | Pilar Bernabé García; Arcadi España García; Rebeca Torró Soler; José Enrique Muñoz Lladró; Carmen Martínez Ramírez
+Valencia | Vox | Vox | Ignacio Gil Lázaro; Ana María Bellver Alcántara; Carlos Flores Juberías
+Valencia | Compromís | Compromís | Àgueda Micó Micó; Alberto Ibáñez Mezquita
+Valladolid | PP | PP | María Pardo Álvarez; Eduardo Carazo Hermoso
+Valladolid | PSOE | PSOE | Óscar Puente Santiago; Ana María Carmen Redondo García (Ana Redondo)
+Valladolid | Vox | Vox | Pablo Sáez Alonso-Muñumer
+Zamora | PP | PP | María Montserrat Chimeno Viñas; Fernando Martínez-Maillo Toribio
+Zamora | PSOE | PSOE | Antidio Fagúndez Campo
+Zaragoza | PP | PP | María del Rocío Dívar Conde; Javier Campoy Monreal; Susana Cobos Barrio
+Zaragoza | PSOE | PSOE | Fernando Ángel Beltrán Blázquez; Marta Gracia Blanco
+Zaragoza | Vox | Vox | María Carmen Rouco Laliena > Juan José Coca López #2
+Zaragoza | Frente Amplio | CHA-Frente Amplio Aragón | Marina Rodríguez Hernando
