@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Anuncio } from "@/components/Anuncio";
 import Link from "next/link";
 import { Hemiciclo, LeyendaEscanos } from "@/components/Hemiciclo";
 import { CONGRESO_2026, PACTOS } from "@/lib/data/pactos";
@@ -35,6 +36,7 @@ export default function Pactos() {
           </p>
         </div>
       </section>
+      <Anuncio hueco="horizontal" />
 
       <section aria-labelledby="t-linea">
         <h2 id="t-linea">Cronología</h2>

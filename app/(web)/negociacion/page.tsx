@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Anuncio } from "@/components/Anuncio";
 import Link from "next/link";
 import { NEGOCIACION as N } from "@/lib/data/negociacion";
 import { fechaLarga } from "@/lib/formato";
@@ -46,6 +47,7 @@ export default function Negociacion() {
           después, basta con más síes que noes.
         </p>
       </section>
+      <Anuncio hueco="horizontal" />
 
       <section className="bloque" aria-labelledby="t-conf">
         <h2 id="t-conf">Lo confirmado</h2>

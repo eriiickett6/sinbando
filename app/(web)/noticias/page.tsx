@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Anuncio } from "@/components/Anuncio";
 import Link from "next/link";
 import { fechaLarga } from "@/lib/formato";
 import { noticiasPublicadas } from "@/lib/noticias";
@@ -81,6 +82,7 @@ export default async function PaginaNoticias({ searchParams }: { searchParams: P
           </p>
         </aside>
       </div>
+      <Anuncio hueco="horizontal" />
     </div>
   );
 }

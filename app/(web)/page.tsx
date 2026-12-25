@@ -17,8 +17,7 @@ import {
   recuentoPorEstado,
   todasLasPersonas,
   todosLosCasos,
-  ultimosMovimientos,
-} from "@/lib/consultas";
+  ultimosMovimientos, ultimaActualizacion } from "@/lib/consultas";
 import { DEUDA_FUENTE, DEUDA_TOTAL } from "@/lib/data/deuda";
 import { CONGRESO_2026 } from "@/lib/data/pactos";
 import { PARTIDOS } from "@/lib/data/partidos";
@@ -71,7 +70,7 @@ export default function Portada() {
             <div className="hoja hoja-3">
               <header>
                 <span>Expediente Sin Bando</span>
-                <span>{fechaLarga(casos[0].actualizado)}</span>
+                <span>{fechaLarga(ultimaActualizacion())}</span>
               </header>
               <ol>
                 {portadaCasos.map((c) => (
@@ -270,6 +269,19 @@ export default function Portada() {
                 <Link href="/votaciones">Todas las votaciones</Link> · <Link href="/leyes">Leyes aprobadas y derogadas</Link>
               </p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="seccion banda-guia" aria-labelledby="titulo-guia">
+        <div className="contenedor">
+          <div>
+            <h2 id="titulo-guia">Entra en el Congreso</h2>
+            <p>350 diputados en 3D. Recorre cómo se elige al presidente o decide tú qué vota cada partido y mira si salen los números.</p>
+          </div>
+          <div className="heroe-acciones">
+            <Link className="boton boton-claro" href="/pactometro">Abrir el pactómetro</Link>
+            <Link className="boton boton-fantasma" href="/como-se-elige-presidente">Ver los seis pasos</Link>
           </div>
         </div>
       </section>

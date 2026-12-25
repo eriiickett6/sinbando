@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Anuncio } from "@/components/Anuncio";
 import Link from "next/link";
 import { Sello } from "@/components/Sello";
 import { VideoVertical } from "@/components/VideoVertical";
@@ -42,6 +43,7 @@ export default function Documentales() {
           ))}
         </ul>
       )}
+      <Anuncio hueco="horizontal" />
     </div>
   );
 }

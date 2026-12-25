@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Anuncio } from "@/components/Anuncio";
 import { Contador } from "@/components/Contador";
 import { GraficoDeuda } from "@/components/GraficoDeuda";
 import { DEUDA_CCAA, DEUDA_FUENTE, DEUDA_TOTAL } from "@/lib/data/deuda";
@@ -45,6 +46,7 @@ export default function Comunidades() {
           </dl>
         </div>
       </section>
+      <Anuncio hueco="horizontal" />
       <section className="seccion seccion-noche" aria-labelledby="t-grafico">
         <div className="contenedor">
           <h2 id="t-grafico">Deuda sobre el PIB de cada comunidad</h2>

@@ -1,6 +1,7 @@
 "use server";
 
 import { headers } from "next/headers";
+import { ipDe } from "@/lib/ip";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 import { permitir } from "@/lib/limite";
@@ -16,7 +17,7 @@ export async function pedirEnlace(_prev: EstadoCuenta, datos: FormData): Promise
   const correo = z.email().max(200).safeParse(String(datos.get("correo") ?? "").trim().toLowerCase());
   if (!correo.success) return { ok: false, mensaje: "Escribe un correo válido." };
   const h = await headers();
-  const ip = (h.get("x-forwarded-for") ?? "").split(",")[0].trim() || "desconocida";
+  const ip = ipDe(h);
   if (!permitir(`login:${ip}`, 5, 60 * 60 * 1000) || !permitir(`login:${correo.data}`, 3, 60 * 60 * 1000)) {
     return { ok: false, mensaje: "Has pedido varios enlaces seguidos. Espera un rato." };
   }

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { clicsPorPatrocinio, patrocinios } from "@/lib/patrocinios";
 import { claveConfigurada, esAdmin } from "@/lib/admin";
 import { fechaLarga } from "@/lib/formato";
 import { gastoNoticias, todasLasNoticias } from "@/lib/noticias";
@@ -131,6 +132,15 @@ export default async function PaginaAdmin() {
           </article>
         ))}
         <p className="nota">Suscriptores del boletín: {suscriptores}.</p>
+      </section>
+
+      <section className="bloque" aria-labelledby="t-patro">
+        <h2 id="t-patro">Patrocinios</h2>
+        {patrocinios().length === 0 ? (
+          <p className="nota">No hay ninguno. Copia datos/ejemplo-patrocinios.json en datos/vivos/patrocinios.json y cámbialo.</p>
+        ) : (
+          <ul>{patrocinios().map((p) => <li key={p.id}><strong>{p.marca}</strong>: {p.titulo}. Del {p.desde} al {p.hasta}. Clics: {clicsPorPatrocinio()[p.id] ?? 0}</li>)}</ul>
+        )}
       </section>
 
       <section className="bloque" aria-labelledby="t-pub">

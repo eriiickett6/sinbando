@@ -11,6 +11,7 @@ const ENLACES = [
   { href: "/votaciones", texto: "Votaciones" },
   { href: "/partidos", texto: "Partidos" },
   { href: "/programas", texto: "Programas" },
+  { href: "/guias", texto: "Guías" },
   { href: "/foro", texto: "Foro" },
 ];
 

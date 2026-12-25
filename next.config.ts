@@ -5,7 +5,6 @@ import type { NextConfig } from "next";
 const securityHeaders = [
   { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains; preload" },
   { key: "X-Content-Type-Options", value: "nosniff" },
-  { key: "X-Frame-Options", value: "DENY" },
   { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
   {
     key: "Permissions-Policy",
@@ -27,6 +26,8 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },
+      // Nadie puede meter la web en un marco, salvo /incrustar, que está hecho para eso
+      { source: "/((?!incrustar/).*)", headers: [{ key: "X-Frame-Options", value: "DENY" }] },
       {
         // Copias de documentos oficiales: se descargan, no se abren dentro de nuestro dominio
         source: "/documentos/:archivo+",

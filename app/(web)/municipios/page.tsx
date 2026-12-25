@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Anuncio } from "@/components/Anuncio";
 import Link from "next/link";
 import { BarraReparto, Punto } from "@/components/Graficos";
 import { idMunicipio, municipios } from "@/lib/datos";
@@ -48,7 +49,8 @@ export default async function Municipios({ searchParams }: { searchParams: Busqu
           />
           <Fuentes fuentes={MUNICIPALES_2023.fuentes} />
         </section>
-        <Tarjetas titulo="Cómo se gobierna un ayuntamiento" items={MUNICIPALES_2023.comoFunciona} />
+        <Anuncio hueco="horizontal" />
+      <Tarjetas titulo="Cómo se gobierna un ayuntamiento" items={MUNICIPALES_2023.comoFunciona} />
         <div className="panel">
           <h2>Busca tu municipio</h2>
           <p>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Anuncio } from "@/components/Anuncio";
 import Link from "next/link";
 import { BarraReparto, Punto } from "@/components/Graficos";
 import { Hemiciclo } from "@/components/Hemiciclo";
@@ -71,6 +72,7 @@ export default function Gobiernos() {
           . Mira también los <Link href="/pactos">pactos</Link> y las <Link href="/leyes">próximas votaciones</Link>.
         </p>
       </section>
+      <Anuncio hueco="horizontal" />
       <aside>
         <div className="panel">
           <h2>El nuevo Congreso</h2>

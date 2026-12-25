@@ -1,0 +1,13 @@
+[
+  {
+    "id": "ejemplo-academia-enero",
+    "marca": "Academia Ejemplo",
+    "titulo": "Prepara tu oposición desde casa",
+    "texto": "Temario al día y tutor por videollamada.",
+    "boton": "Ver cursos",
+    "url": "https://example.com/oposiciones",
+    "huecos": ["horizontal", "articulo"],
+    "desde": "2027-01-01",
+    "hasta": "2027-01-31"
+  }
+]

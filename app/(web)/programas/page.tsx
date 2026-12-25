@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Anuncio } from "@/components/Anuncio";
 import Link from "next/link";
 import { ETIQUETAS_UE, FUENTES, MEDIDAS, OBLIGACIONES_UE, PARTIDOS_PROGRAMA, PERFILES } from "@/lib/data/programas";
 import { Comparador } from "./Comparador";
@@ -55,6 +56,7 @@ export default function Programas() {
           ))}
         </ul>
       </section>
+      <Anuncio hueco="horizontal" />
 
       <Comparador perfiles={PERFILES} partidos={PARTIDOS_PROGRAMA} medidas={MEDIDAS} fuentes={FUENTES} />
 

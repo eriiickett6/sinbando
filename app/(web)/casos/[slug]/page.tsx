@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Comentarios } from "@/components/Comentarios";
 import { Opinion } from "@/components/Opinion";
+import { EDITOR, JsonLd, migas } from "@/components/JsonLd";
+import { SITE } from "@/lib/site";
 
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -40,8 +42,25 @@ export default async function FichaCaso({ params }: { params: Params }) {
   const documental = documentalDeCaso(caso.slug);
   const importe = IMPORTES.find((i) => i.slug === caso.slug);
 
+  const publicado = caso.hitos.at(-1)?.fecha;
   return (
     <article>
+      <JsonLd datos={[
+        migas([["Portada", "/"], ["Casos", "/casos"], [caso.titulo, `/casos/${caso.slug}`]]),
+        {
+          "@type": "Article",
+          headline: `${caso.titulo}: ${ESTADOS[caso.estado].etiqueta.toLowerCase()}`,
+          description: caso.entradilla,
+          inLanguage: "es-ES",
+          dateModified: caso.actualizado,
+          ...(publicado && publicado.length === 10 ? { datePublished: publicado } : {}),
+          author: EDITOR,
+          publisher: EDITOR,
+          mainEntityOfPage: `${SITE.url}/casos/${caso.slug}`,
+          citation: caso.fuentes.map((f) => f.url),
+        },
+        ...(video ? [{ "@type": "VideoObject", name: caso.titulo, description: caso.entradilla, thumbnailUrl: `${SITE.url}${video.poster ?? "/icon"}`, contentUrl: `${SITE.url}${video.mp4}`, uploadDate: "2026-12-07T00:00:00+01:00" }] : []),
+      ]} />
       <div className="ficha-heroe">
         <div className="contenedor">
           <nav className="miga" aria-label="Estás aquí">

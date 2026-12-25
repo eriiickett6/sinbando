@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Anuncio } from "@/components/Anuncio";
 import Link from "next/link";
 import { BarraReparto, Punto, SinDatos } from "@/components/Graficos";
 import { diputadosCongreso } from "@/lib/datos";
@@ -83,6 +84,7 @@ export default async function Congreso({ searchParams }: { searchParams: Busqued
           </section>
         ))}
       </div>
+      <Anuncio hueco="horizontal" />
     </div>
   );
 }

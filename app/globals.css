@@ -3178,3 +3178,100 @@ body { overflow-x: clip; }
   .navegacion ul { gap: 0.25rem 0.75rem; flex-wrap: wrap; }
   .cuenta-boton { padding: 0.4rem 0.75rem; }
 }
+
+/* Escena 3D */
+.escena3d { position: relative; background: #0b111c; border-radius: 14px; overflow: hidden; height: min(70vh, 34rem); min-height: 22rem; color: var(--sobre-noche); }
+.escena3d canvas { width: 100%; height: 100%; display: block; opacity: 0; transition: opacity 0.6s; touch-action: pan-y; }
+.escena3d[data-fase="lista"] canvas { opacity: 1; }
+.escena3d-espera { position: absolute; inset: 0; margin: 0; display: grid; place-items: center; color: var(--sobre-noche-suave); }
+.escena3d .hemiciclo { max-width: 44rem; margin: 1.5rem auto; }
+.escena3d .hemiciclo text { fill: #fff; }
+.pasos3d { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(19rem, 1fr); background: #0b111c; color: var(--sobre-noche); border-radius: 16px; overflow: hidden; margin-top: 1.5rem; }
+.pasos3d .escena3d { border-radius: 0; height: auto; min-height: 34rem; }
+.pasos3d-texto { padding: 2rem 2rem 1.5rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1.5rem; background: var(--noche-2); }
+.pasos3d-texto h2 { color: #fff; margin: 0.3rem 0 0; font-size: 1.7rem; line-height: 1.15; }
+.pasos3d-texto p { margin: 0.7rem 0 0; }
+.pasos3d-texto .pasos3d-cuenta { margin: 0; color: var(--sobre-noche-suave); font-size: 0.9rem; }
+.pasos3d-texto .pasos3d-dato { font-family: var(--serif); font-weight: 700; font-size: 1.45rem; color: var(--foco); }
+.pasos3d-aviso { font-size: 0.86rem; color: var(--sobre-noche-suave); }
+.pasos3d-mandos { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+.pasos3d-mandos .boton[disabled], .pactometro .boton[disabled] { opacity: 0.35; cursor: default; }
+.pasos3d-indice { list-style: none; display: flex; gap: 0.35rem; padding: 0; margin: 0; }
+.pasos3d-indice li { flex: 1; }
+.pasos3d-indice button { width: 100%; height: 1.6rem; padding: 0; border: 0; background: linear-gradient(#ffffff40, #ffffff40) center / 100% 5px no-repeat; cursor: pointer; }
+.pasos3d-indice button[aria-current] { background-image: linear-gradient(var(--foco), var(--foco)); }
+@media (max-width: 860px) {
+  .pasos3d { grid-template-columns: 1fr; }
+  .pasos3d .escena3d { min-height: 0; height: 24rem; }
+  .pasos3d-texto { padding: 1.25rem 1.25rem 1rem; }
+  .pasos3d-texto > div:first-child { min-height: 15.5rem; }
+}
+
+/* Pactómetro */
+.pactometro { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(19rem, 1fr); gap: 1.25rem; align-items: start; margin-top: 1.5rem; }
+.pactometro-sala { background: #0b111c; border-radius: 16px; overflow: hidden; color: var(--sobre-noche); position: sticky; top: 5rem; }
+.pactometro-sala .escena3d { border-radius: 0; height: min(58vh, 29rem); min-height: 17rem; }
+.pactometro-sala canvas { cursor: pointer; }
+.pactometro-marcador { padding: 0.9rem 1.4rem 1.3rem; background: var(--noche-2); }
+.pactometro-marcador svg { width: 100%; height: 14px; border-radius: 4px; display: block; }
+.pactometro-numero { margin: 0 0 0.4rem; font-size: 1.05rem; }
+.pactometro-numero b { font-family: var(--serif); font-size: 2.6rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.pactometro-numero[data-llega] b { color: #3ddc97; }
+.pactometro-fallo { margin: 0.7rem 0 0; min-height: 3em; }
+.pactometro-lista fieldset { border: 0; border-bottom: 1px solid var(--regla); margin: 0; padding: 0.4rem 0; display: flex; align-items: center; gap: 0.25rem; }
+.pactometro-lista legend { float: left; flex: 1; padding: 0; font-weight: 600; display: flex; align-items: center; gap: 0.5rem; min-width: 0; line-height: 1.2; }
+.pactometro-lista legend svg { width: 0.85rem; height: 0.85rem; flex: none; }
+.pactometro-lista legend b { font-variant-numeric: tabular-nums; color: var(--tinta-suave); }
+.pactometro-lista label { position: relative; cursor: pointer; }
+.pactometro-lista input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+.pactometro-lista label span { display: block; min-width: 3.1rem; text-align: center; padding: 0.45rem 0.5rem; border-radius: 6px; font-size: 0.88rem; background: var(--papel-2); }
+.pactometro-lista input:checked + span { background: var(--tinta-suave); color: #fff; font-weight: 700; }
+.pactometro-lista label[data-voto="si"] input:checked + span { background: #1b7a50; }
+.pactometro-lista input:focus-visible + span { outline: 3px solid var(--foco); outline-offset: 1px; }
+.pactometro-acciones { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem; }
+.boton-borde { background: transparent; color: var(--tinta); }
+.boton-borde:hover { background: var(--papel-2); }
+.codigo-incrustar { display: block; font-size: 0.78rem; background: var(--papel); border: 1px solid var(--regla); border-radius: 8px; padding: 0.7rem; overflow-wrap: anywhere; user-select: all; }
+@media (max-width: 860px) {
+  .pactometro { grid-template-columns: 1fr; }
+  .pactometro-sala { position: static; }
+  .pactometro-sala .escena3d { height: 19rem; }
+}
+.incrustado { padding: 0.75rem; }
+.incrustado .pactometro { margin-top: 0; }
+
+/* Diccionario, guías y pasos */
+.diccionario { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); gap: 0 2.5rem; margin: 0; }
+.diccionario > div { border-top: 1px solid var(--regla); padding: 0.85rem 0 1rem; }
+.diccionario dt { font-family: var(--serif); font-weight: 700; font-size: 1.15rem; }
+.diccionario dd { margin: 0.25rem 0 0; color: var(--tinta-suave); }
+.ojo { border-left: 4px solid var(--foco); padding: 0.2rem 0 0.2rem 1rem; }
+.lista-guias { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: 0 2.5rem; }
+.lista-guias li { border-top: 2px solid var(--tinta); padding: 1rem 0 1.5rem; }
+.lista-guias a { font-family: var(--serif); font-size: 1.4rem; font-weight: 700; color: var(--tinta); text-decoration: none; line-height: 1.2; }
+.lista-guias a:hover { text-decoration: underline; }
+.lista-guias p { margin: 0.35rem 0 0; color: var(--tinta-suave); }
+.pasos-lista { list-style: none; counter-reset: p; padding: 0; margin: 0; }
+.pasos-lista li { counter-increment: p; position: relative; padding: 0 0 1.4rem 3.4rem; }
+.pasos-lista li::before { content: counter(p); position: absolute; left: 0; top: -0.2rem; font-family: var(--serif); font-weight: 700; font-size: 2.1rem; color: var(--enlace); line-height: 1; }
+.pasos-lista h2 { font-size: 1.25rem; margin: 0; }
+.pasos-lista p { margin: 0.3rem 0 0; }
+.chips-enlace { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1.5rem; }
+.banda-guia { background: var(--noche); color: var(--sobre-noche); }
+.banda-guia > .contenedor { display: grid; grid-template-columns: minmax(0, 1.3fr) auto; gap: 1.5rem 3rem; align-items: center; }
+.banda-guia h2 { color: #fff; margin: 0 0 0.4rem; }
+.banda-guia p { margin: 0; max-width: 40rem; }
+@media (max-width: 760px) { .banda-guia > .contenedor { grid-template-columns: 1fr; } }
+
+/* Patrocinio directo */
+.patrocinio { min-height: 0; text-align: left; }
+.patrocinio a { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 1.2rem; color: var(--tinta); text-decoration: none; }
+.patrocinio strong { font-size: 1.1rem; }
+.patrocinio-boton { margin-left: auto; border: 1px solid var(--tinta); border-radius: 999px; padding: 0.35rem 1rem; font-weight: 650; font-size: 0.9rem; }
+.patrocinio a:hover .patrocinio-boton { background: var(--tinta); color: var(--papel); }
+
+/* Cabecera: el botón de entrar nunca se corta y la tecla rápida solo sale si cabe */
+.cuenta-boton, .buscar-boton { flex-shrink: 0; }
+@media (max-width: 1440px) { .buscar-boton kbd { display: none; } }
+@media (max-width: 860px) { .cuenta-boton { margin-left: 0; order: 1; padding: 0.42rem 0.9rem; } .buscar-boton { order: 1; margin-left: auto; padding-inline: 0.75rem; } .navegacion { order: 2; } }
+@media (max-width: 860px) { .cabecera .contenedor { column-gap: 0.6rem; } .cabecera .navegacion { flex-basis: 100%; min-width: 0; } }

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Anuncio } from "@/components/Anuncio";
 import Link from "next/link";
 import { TiraEstados } from "@/components/BarraEstados";
 import { Insignia } from "@/components/Insignia";
@@ -61,6 +62,7 @@ export default function Partidos() {
         En revisión, todavía sin fichas: {PARTIDOS_PENDIENTES.join(", ")}. Sus programas sí están en{" "}
         <Link href="/programas">qué te da y qué te quita cada partido</Link>. <Link href="/metodologia">Cómo elegimos los casos</Link>.
       </p>
+      <Anuncio hueco="horizontal" />
     </div>
   );
 }

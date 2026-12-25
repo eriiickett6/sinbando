@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Anuncio } from "@/components/Anuncio";
 import Link from "next/link";
 import { SinDatos } from "@/components/Graficos";
 import { votacionesCongreso } from "@/lib/datos";
@@ -71,6 +72,7 @@ export default function PaginaTest() {
           </div>
         </aside>
       </div>
+      <Anuncio hueco="horizontal" />
     </div>
   );
 }

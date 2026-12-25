@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Anuncio } from "@/components/Anuncio";
 import Link from "next/link";
 import { BarraReparto, Punto } from "@/components/Graficos";
 import { diputadosAutonomicos } from "@/lib/datos";
@@ -65,6 +66,7 @@ export default function Parlamentos() {
         , revisado el {fechaLarga(PARLAMENTOS_FUENTE.revisado)}. Son los escaños obtenidos por cada candidatura; si algún diputado cambia
         después de grupo, el reparto en la cámara puede variar.
       </p>
+      <Anuncio hueco="horizontal" />
     </div>
   );
 }

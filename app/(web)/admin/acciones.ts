@@ -1,18 +1,21 @@
 "use server";
 
 import { headers } from "next/headers";
+import { ipDe } from "@/lib/ip";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { z } from "zod";
-import { abrirSesionAdmin, cerrarSesionAdmin, claveCorrecta, esAdmin } from "@/lib/admin";
+import { abrirSesionAdmin, cerrarSesionAdmin, claveCorrecta, esAdmin, ipPermitida } from "@/lib/admin";
 import { permitir } from "@/lib/limite";
 import { cambiarEstado, noticia } from "@/lib/noticias";
 import { clienteServicio } from "@/lib/sesion";
 
 export async function entrar(_prev: string, datos: FormData): Promise<string> {
   const h = await headers();
-  const ip = (h.get("x-forwarded-for") ?? "").split(",")[0].trim() || "desconocida";
+  const ip = ipDe(h);
   if (!permitir(`admin:${ip}`, 5, 15 * 60 * 1000)) return "Demasiados intentos. Espera 15 minutos.";
+  if (!permitir("admin:todos", 30, 60 * 60 * 1000)) return "Demasiados intentos. Espera una hora.";
+  if (!(await ipPermitida())) return "Desde esta conexión no se puede entrar.";
   if (!claveCorrecta(String(datos.get("clave") ?? ""))) return "Clave incorrecta.";
   await abrirSesionAdmin();
   redirect("/admin");

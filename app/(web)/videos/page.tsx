@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Anuncio } from "@/components/Anuncio";
 import Link from "next/link";
 import { Sello } from "@/components/Sello";
 import { VideoVertical } from "@/components/VideoVertical";
@@ -15,6 +16,8 @@ export default function Videos() {
     .map((c) => ({ caso: c, video: videoDeCaso(c.slug) }))
     .filter((x) => x.video);
 
+  const guia = videoDeCaso("como-se-elige-presidente");
+
   return (
     <div className="contenedor pagina">
       <header className="pagina-cabeza">
@@ -25,6 +28,15 @@ export default function Videos() {
         </p>
       </header>
       <ul className="galeria-videos">
+        {guia && (
+          <li>
+            <VideoVertical mp4={guia.mp4} poster={guia.poster} titulo="Cómo se elige al presidente" />
+            <div className="galeria-texto">
+              <h2><Link href="/como-se-elige-presidente">Cómo se elige al presidente, en 3D</Link></h2>
+              <p>Guía</p>
+            </div>
+          </li>
+        )}
         {casos.map(({ caso, video }) => (
           <li key={caso.slug}>
             <VideoVertical mp4={video!.mp4} poster={video!.poster} titulo={caso.titulo} />
@@ -38,6 +50,7 @@ export default function Videos() {
           </li>
         ))}
       </ul>
+      <Anuncio hueco="horizontal" />
     </div>
   );
 }

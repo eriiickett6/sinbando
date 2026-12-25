@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Anuncio } from "@/components/Anuncio";
 import { Comentarios } from "@/components/Comentarios";
 import { Opinion } from "@/components/Opinion";
 
@@ -21,9 +22,13 @@ type Params = Promise<{ id: string }>;
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const m = municipioPorId((await params).id);
   if (!m) return { title: "Municipio no encontrado" };
+  const contratos = m.ine ? contratosMunicipales()?.municipios[m.ine]?.length ?? 0 : 0;
+  // Sin cargos ni contratos la página es casi igual en miles de pueblos: no se ofrece a los buscadores hasta que tenga datos
+  const vacia = m.cargos.length === 0 && contratos === 0 && !ciudadConDistritos(m.ine);
   return {
-    title: `${m.nombre}: alcalde y concejales`,
-    description: `Quién gobierna en ${m.nombre} (${m.provincia}): alcalde, partido y concejales del ayuntamiento.`,
+    ...(vacia ? { robots: { index: false, follow: true } } : {}),
+    title: `${m.nombre}: ${m.cargos.length ? "alcalde, concejales y contratos" : "ayuntamiento, contratos y dónde ver lo que aprueba"}`,
+    description: `Ayuntamiento de ${m.nombre} (${m.provincia}): ${m.cargos.length ? "alcalde, partido y concejales" : "contratos, comunidad"} y dónde se publica lo que aprueba.`,
   };
 }
 
@@ -142,6 +147,7 @@ export default async function Municipio({ params }: { params: Params }) {
         </section>
       )}
 
+      <Anuncio hueco="articulo" />
       {m.ine && (
         <>
           <Opinion hilo={`mun-${m.ine}`} ruta={`/municipios/${m.ine}`} pregunta={`¿Cómo valoras la gestión del Ayuntamiento de ${m.nombre}?`} etiquetas={{ a_favor: "Bien", neutral: "Regular", en_contra: "Mal" }} />

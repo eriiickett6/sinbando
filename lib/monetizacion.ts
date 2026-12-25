@@ -3,6 +3,8 @@ import "server-only";
 // Todo lo que da dinero se activa desde el .env del servidor, sin tocar código:
 //   ADSENSE_CLIENT=ca-pub-XXXXXXXXXXXXXXXX   y   ADSENSE_SLOT_HORIZONTAL / ADSENSE_SLOT_LATERAL / ADSENSE_SLOT_ARTICULO
 //   MIEMBROS_URL_MENSUAL / MIEMBROS_URL_ANUAL / MIEMBROS_URL_MECENAS  (enlaces de pago de Stripe, Ko-fi, etc.)
+//   ADS_TXT_EXTRA (líneas de otras redes para /ads.txt, separadas por |)
+//   Patrocinios vendidos a mano: datos/vivos/patrocinios.json (ver lib/patrocinios.ts)
 //   PUBLICIDAD_CORREO (contacto para anunciantes)
 export const ADSENSE_CLIENT = /^ca-pub-\d{10,20}$/.test(process.env.ADSENSE_CLIENT ?? "") ? process.env.ADSENSE_CLIENT! : null;
 

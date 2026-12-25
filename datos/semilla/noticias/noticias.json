@@ -1,5 +1,70 @@
 [
  {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-12-23-absuelto-ignacio-gonzalez-golf-canal",
+  "titulo": "La Audiencia Nacional absuelve a Ignacio González por el campo de golf del Canal de Isabel II",
+  "entradilla": "El tribunal absuelve también a los otros cuatro acusados: cree que las pruebas dejan dudas y no certezas.",
+  "parrafos": [
+   "La Audiencia Nacional ha absuelto al expresidente de la Comunidad de Madrid Ignacio González en la pieza 2 del caso Lezo, sobre dos contratos de 2006 ligados a un campo de golf en terrenos del Canal de Isabel II. La sentencia se conoció el 23 de diciembre.",
+   "La Fiscalía Anticorrupción pedía 5 años de cárcel por cohecho y la Comunidad de Madrid, 16 para González. Los magistrados no ven probado ningún soborno ni que él se beneficiara.",
+   "El tribunal sí describe maniobras para ocultar al Canal quién estaba detrás de una de las empresas, pero concluye que no se acreditó el delito del que se acusaba. La absolución se puede recurrir ante la Sala de Apelación de la Audiencia Nacional."
+  ],
+  "partidos": [
+   "pp"
+  ],
+  "creada": "2026-12-23T12:00:00Z",
+  "publicada": "2026-12-23T12:00:00Z",
+  "importancia": 5,
+  "fuentes": [
+   {
+    "medio": "CGPJ",
+    "titulo": "La Audiencia Nacional absuelve a los acusados por el campo de golf del Canal",
+    "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-absuelve-a-los-acusados-por-las-adjudicaciones-de-las-obras-de-un-campo-de-golf-en-terrenos-del-Canal-de-Isabel-II-en-Madrid"
+   },
+   {
+    "medio": "Estrella Digital",
+    "titulo": "La Audiencia Nacional absuelve a Ignacio González en el caso Lezo",
+    "url": "https://estrelladigital.es/espana/tribunales/audiencia-nacional-absuelve-ignacio-gonzalez-caso-lezo-campo-golf-canal-isabel-ii/20261224061500455629.html"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-12-23-cortes-alvarez-de-toledo-ronda-consultas",
+  "titulo": "Álvarez de Toledo preside el Congreso y el rey convoca consultas el 28 y el 29 de diciembre",
+  "entradilla": "PP, Vox y UPN suman 186 votos en la primera votación de la legislatura. La investidura todavía no tiene fecha.",
+  "parrafos": [
+   "Las nuevas Cortes se constituyeron el 23 de diciembre. Cayetana Álvarez de Toledo (PP) fue elegida presidenta del Congreso en la primera votación, con 186 votos de PP, Vox y UPN. Francina Armengol (PSOE) recibió 157 y hubo 7 en blanco.",
+   "La Mesa queda con 3 puestos para el PP, 3 para el PSOE, 2 para Vox y 1 para ERC. En el Senado repite como presidente Pedro Rollán (PP).",
+   "La Casa del Rey ha convocado a los partidos el 28 y el 29 de diciembre. Después, el rey propondrá un candidato. El PP quiere que la investidura sea en la semana del 11 de enero."
+  ],
+  "partidos": [
+   "pp",
+   "vox",
+   "psoe",
+   "upn"
+  ],
+  "creada": "2026-12-23T18:00:00Z",
+  "publicada": "2026-12-23T18:00:00Z",
+  "importancia": 5,
+  "fuentes": [
+   {
+    "medio": "La Noción",
+    "titulo": "Cayetana Álvarez de Toledo preside el Congreso tras pactar PP y Vox",
+    "url": "https://www.lanocion.es/espanya/20261223/cayetana-alvarez-de-toledo-preside-el-congreso-tra-a3z15.html"
+   },
+   {
+    "medio": "Demócrata",
+    "titulo": "El Rey fija la ronda de consultas para los días 28 y 29 de diciembre",
+    "url": "https://www.democrata.es/politica/el-rey-fija-la-ronda-de-consultas-para-los-dias-28-y-29-de-diciembre-y-activa-el-calendario-de-la-investidura/"
+   }
+  ]
+ },
+ {
   "tipo": "prensa",
   "estado": "publicada",
   "slug": "2026-12-15-condena-kitchen-fernandez-diaz",

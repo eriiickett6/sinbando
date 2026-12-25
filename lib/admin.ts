@@ -1,10 +1,11 @@
 import "server-only";
 import { createHmac, timingSafeEqual } from "node:crypto";
-import { cookies } from "next/headers";
+import { cookies, headers } from "next/headers";
+import { ipDe } from "./ip";
 
-// Acceso al panel: una clave en .env (ADMIN_CLAVE). Al entrar se guarda una cookie firmada de 30 días.
+// Acceso al panel: una clave en .env (ADMIN_CLAVE). Al entrar se guarda una cookie firmada de 12 horas.
 const COOKIE = "sb_admin";
-const DURACION = 30 * 24 * 3600;
+const DURACION = 12 * 3600;
 
 function firma(valor: string) {
   const clave = process.env.ADMIN_CLAVE ?? "";
@@ -36,8 +37,14 @@ export async function cerrarSesionAdmin() {
   (await cookies()).delete(COOKIE);
 }
 
+// Opcional: ADMIN_IPS=1.2.3.4,5.6.7.8 deja entrar al panel solo desde esas direcciones
+export async function ipPermitida() {
+  const lista = (process.env.ADMIN_IPS ?? "").split(",").map((x) => x.trim()).filter(Boolean);
+  return lista.length === 0 || lista.includes(ipDe(await headers()));
+}
+
 export async function esAdmin() {
-  if (!claveConfigurada()) return false;
+  if (!claveConfigurada() || !(await ipPermitida())) return false;
   const valor = (await cookies()).get(COOKIE)?.value ?? "";
   const [caduca, f] = valor.split(".");
   if (!caduca || !f || Number(caduca) < Date.now() / 1000) return false;

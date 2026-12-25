@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Anuncio } from "@/components/Anuncio";
 import Link from "next/link";
 import { BarraVoto, SinDatos } from "@/components/Graficos";
 import { iniciativasCongreso, leyesAprobadas, votacionesCongreso } from "@/lib/datos";
@@ -49,6 +50,7 @@ export default function Leyes() {
             : "Con la disolución de las Cortes, todas las iniciativas que estaban en tramitación caducaron. Las nuevas Cortes empiezan de cero."}
         </p>
       </section>
+      <Anuncio hueco="horizontal" />
 
       <section className="bloque" aria-labelledby="t-leyes">
         <h2 id="t-leyes">Leyes y decretos publicados</h2>

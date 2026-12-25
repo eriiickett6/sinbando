@@ -49,6 +49,9 @@ export function Pie() {
         <nav aria-labelledby="pie-web">
           <h2 id="pie-web">Sobre la web</h2>
           <ul>
+            <li><Link href="/guias">Guías</Link></li>
+            <li><Link href="/pactometro">Pactómetro</Link></li>
+            <li><Link href="/diccionario">Diccionario</Link></li>
             <li><Link href="/como-funciona">Cómo funciona la justicia</Link></li>
             <li><Link href="/metodologia">Cómo trabajamos</Link></li>
             <li><Link href="/financiacion">Quién nos paga</Link></li>
@@ -73,7 +76,7 @@ export function Pie() {
         <p>
           Las noticias de la sección Noticias están redactadas con inteligencia artificial (Claude, de Anthropic) a partir de las fuentes
           que se enlazan en cada una. Las automáticas de prensa no se publican hasta que las aprueba una persona.
-          Pueden contener errores: manda siempre lo que diga la fuente original. Los casos, los datos y los vídeos no los escribe la IA.
+          Pueden contener errores: manda siempre lo que diga la fuente original. Las fichas de los casos, las guías y los vídeos también se preparan con ayuda de IA a partir de documentos oficiales y prensa enlazada.
         </p>
       </div>
     </footer>

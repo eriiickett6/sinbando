@@ -1,16 +1,30 @@
-import { headers } from "next/headers";
 import { ADSENSE_CLIENT, slotAnuncio, type HuecoAnuncio } from "@/lib/monetizacion";
+import { patrocinioPara } from "@/lib/patrocinios";
+import { AdSense } from "./AdSense";
 
-/** Hueco de publicidad. Si no hay anuncios configurados en el .env, no ocupa espacio. */
-export async function Anuncio({ hueco }: { hueco: HuecoAnuncio }) {
+/**
+ * Hueco de publicidad. Primero, un patrocinio vendido directamente; si no hay, AdSense; si tampoco, no ocupa espacio.
+ * No se usa en las fichas de caso: lo prometemos en /financiacion.
+ */
+export function Anuncio({ hueco }: { hueco: HuecoAnuncio }) {
+  const p = patrocinioPara(hueco);
+  if (p)
+    return (
+      <aside className="anuncio patrocinio" data-hueco={hueco} aria-label="Publicidad">
+        <span className="anuncio-etiqueta">Publicidad de {p.marca}</span>
+        <a href={`/ir/${p.id}`} target="_blank" rel="sponsored noopener">
+          <strong>{p.titulo}</strong>
+          {p.texto && <span>{p.texto}</span>}
+          <span className="patrocinio-boton">{p.boton}</span>
+        </a>
+      </aside>
+    );
   const slot = slotAnuncio(hueco);
   if (!ADSENSE_CLIENT || !slot) return null;
-  const nonce = (await headers()).get("x-nonce") ?? undefined;
   return (
     <aside className="anuncio" data-hueco={hueco} aria-label="Publicidad">
       <span className="anuncio-etiqueta">Publicidad</span>
-      <ins className="adsbygoogle" data-ad-client={ADSENSE_CLIENT} data-ad-slot={slot} data-ad-format="auto" data-full-width-responsive="true" />
-      <script nonce={nonce} dangerouslySetInnerHTML={{ __html: "(adsbygoogle=window.adsbygoogle||[]).push({});" }} />
+      <AdSense cliente={ADSENSE_CLIENT} slot={slot} />
     </aside>
   );
 }

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Anuncio } from "@/components/Anuncio";
 import Link from "next/link";
 import { Sello } from "@/components/Sello";
 import { nombresPartidos, todasLasPersonas } from "@/lib/consultas";
@@ -48,6 +49,7 @@ export default function Personas() {
           </tbody>
         </table>
       </div>
+      <Anuncio hueco="horizontal" />
     </div>
   );
 }

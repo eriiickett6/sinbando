@@ -2,6 +2,7 @@
 
 import { createHash } from "node:crypto";
 import { headers } from "next/headers";
+import { ipDe } from "@/lib/ip";
 import { z } from "zod";
 import { CASOS } from "@/lib/data/casos";
 import { permitir } from "@/lib/limite";
@@ -47,7 +48,7 @@ export async function enviarRectificacion(_prev: EstadoFormulario, datos: FormDa
   }
 
   const h = await headers();
-  const ip = (h.get("x-forwarded-for") ?? "").split(",")[0].trim() || h.get("x-real-ip") || "desconocida";
+  const ip = ipDe(h);
   if (!permitir(`rect:${ip}`, 3, 60 * 60 * 1000)) {
     return { ok: false, mensaje: "Has enviado varias peticiones seguidas. Espera una hora o escríbenos por correo." };
   }

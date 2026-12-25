@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Anuncio } from "@/components/Anuncio";
 import Link from "next/link";
 import { BarraVoto, Punto, SinDatos } from "@/components/Graficos";
 import { votacionesCongreso } from "@/lib/datos";
@@ -136,6 +137,7 @@ export default async function Votaciones({ searchParams }: { searchParams: Busqu
           {pagina < paginas && <Link href={enlace({ p: String(pagina + 1) })}>Siguientes</Link>}
         </nav>
       )}
+      <Anuncio hueco="horizontal" />
     </div>
   );
 }

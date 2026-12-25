@@ -2,7 +2,12 @@ import "server-only";
 import { existsSync } from "node:fs";
 import path from "node:path";
 
+// Vídeos grabados antes de la última sentencia: cuentan una situación judicial que ya no es cierta.
+// Se ocultan hasta rehacerlos. Quita el caso de la lista cuando subas el vídeo nuevo.
+const DESACTUALIZADOS = new Set(["kitchen", "lezo-campo-de-golf"]);
+
 function buscar(carpeta: string, slug: string) {
+  if (DESACTUALIZADOS.has(slug)) return undefined;
   const mp4 = `/${carpeta}/${slug}.mp4`;
   const poster = `/${carpeta}/${slug}.jpg`;
   const raiz = path.join(process.cwd(), "public");

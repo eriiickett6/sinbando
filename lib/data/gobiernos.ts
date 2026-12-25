@@ -17,9 +17,8 @@ export const GOBIERNO_CENTRAL = {
 };
 
 export const PROXIMAS_CITAS = [
-  { fecha: "2026-12-23", texto: "Se constituyen el nuevo Congreso y el nuevo Senado: eligen a sus presidentes y Mesas." },
-  { fecha: "2026-12-30", texto: "Fecha prevista para que el rey empiece la ronda de consultas con los partidos." },
-  { fecha: "2027-01", texto: "Debate y votación de investidura, previstos para enero. Sin fecha oficial todavía." },
+  { fecha: "2026-12-28", texto: "El rey recibe a los partidos, el 28 y el 29, antes de proponer candidato a la presidencia." },
+  { fecha: "2027-01", texto: "Debate y votación de investidura. El PP la quiere en la semana del 11 de enero. Sin fecha oficial todavía." },
   { fecha: "2027-05-23", texto: "Elecciones municipales y autonómicas en la mayoría de comunidades." },
 ];
 

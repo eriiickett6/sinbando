@@ -11,3 +11,4 @@ public/documentos/
 # Datos importados cada noche en el servidor
 /datos/vivos/
 /logs/
+.next.anterior
