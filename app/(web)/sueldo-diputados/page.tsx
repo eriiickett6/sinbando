@@ -24,7 +24,7 @@ export default function SueldoDiputados() {
       <nav className="miga" aria-label="Estás en"><ol><li><Link href="/">Portada</Link></li><li><Link href="/congreso">Diputados</Link></li></ol></nav>
       <header className="pagina-cabeza">
         <h1>Cuánto cobra un diputado en 2026</h1>
-        <p>Todos tienen el mismo sueldo base. Cambia lo que se suma: de dónde vienen y qué cargo tienen. <Link href="/congreso">Mira los 350, uno a uno</Link>.</p>
+        <p>Todos tienen el mismo sueldo base. Cambia lo que se suma: de dónde vienen y qué cargo tienen. <Link href="/congreso">Mira los 350, uno a uno</Link>, o <Link href="/sueldos">compara con el Gobierno y el Senado</Link>.</p>
       </header>
       <section className="bloque" aria-labelledby="t-base">
         <h2 id="t-base">Lo que cobran todos</h2>

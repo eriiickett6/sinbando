@@ -7,6 +7,7 @@ import { PARLAMENTOS } from "@/lib/data/gobiernos";
 import { PARTIDOS } from "@/lib/data/partidos";
 import { contratosMunicipales, idMunicipio, municipios, votacionesCongreso } from "@/lib/datos";
 import { diputados } from "@/lib/diputados";
+import { senadoXVI } from "@/lib/senadores";
 import { CATEGORIAS_FORO } from "@/lib/foro";
 import { hilosForo } from "@/lib/foro-datos";
 import { noticiasPublicadas } from "@/lib/noticias";
@@ -14,7 +15,7 @@ import { SITE } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 
-const FIJAS = ["", "/noticias", "/casos", "/guias", "/pactometro", "/como-se-elige-presidente", "/mocion-de-censura", "/diccionario", "/como-funciona", "/test", "/programas", "/partidos", "/personas", "/dinero", "/videos", "/documentales", "/negociacion", "/gobiernos", "/pactos", "/comunidades", "/congreso", "/sueldo-diputados", "/senado", "/parlamentos", "/votaciones", "/leyes", "/municipios", "/documentos", "/foro", "/miembros", "/anunciate", "/metodologia", "/financiacion", "/normas"];
+const FIJAS = ["", "/noticias", "/casos", "/guias", "/pactometro", "/como-se-elige-presidente", "/mocion-de-censura", "/diccionario", "/como-funciona", "/test", "/programas", "/partidos", "/personas", "/dinero", "/videos", "/documentales", "/negociacion", "/gobiernos", "/pactos", "/comunidades", "/congreso", "/sueldo-diputados", "/sueldos", "/senado", "/parlamentos", "/votaciones", "/leyes", "/municipios", "/documentos", "/foro", "/miembros", "/anunciate", "/metodologia", "/financiacion", "/normas"];
 
 // Solo entran páginas con contenido propio. Los municipios sin cargos ni contratos no se envían: a Google le parecerían páginas vacías.
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -30,6 +31,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...PARTIDOS.map((p) => u(`/partidos/${p.slug}`)),
     ...GLOSARIO.map((t) => u(`/diccionario/${t.slug}`)),
     ...diputados().lista.map((d) => u(`/congreso/${d.slug}`)),
+    ...senadoXVI().lista.map((s) => u(`/senado/${s.slug}`)),
     ...PARLAMENTOS.map((p) => u(`/parlamentos/${p.comunidad}`)),
     ...(votacionesCongreso()?.votaciones ?? []).slice(0, 5000).map((v) => u(`/votaciones/${v.id}`)),
     ...conContenido.map((m) => u(`/municipios/${idMunicipio(m)}`)),

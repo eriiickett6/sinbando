@@ -5,11 +5,12 @@ import { Anuncio } from "@/components/Anuncio";
 import { Retrato, Siglas, TarjetaDiputado } from "@/components/Diputado";
 import { BarraVoto } from "@/components/Graficos";
 import { JsonLd, migas } from "@/components/JsonLd";
+import { FUENTES_GOBIERNO, ministroDiputado } from "@/lib/data/gobierno-central";
 import { PARTIDOS } from "@/lib/data/partidos";
-import { CARGOS, clavePartido, diputado, diputados, fotoDe, FUENTE_ELECTOS, FUENTE_RENUNCIA, nombreCorto, PARTIDOS_XVI, sueldoDe } from "@/lib/diputados";
+import { CARGOS, cargoVisible, clavePartido, diputado, diputados, fotoDe, FUENTE_ELECTOS, FUENTE_RENUNCIA, nombreCorto, PARTIDOS_XVI, sueldoDe } from "@/lib/diputados";
 import { fechaLarga } from "@/lib/formato";
 import { SITE } from "@/lib/site";
-import { anualSinCargo, euros, eurosRedondos, FUENTES_SUELDO } from "@/lib/sueldos";
+import { anualSinCargo, euros, eurosRedondos, FUENTES_SUELDO, sueldoMensual } from "@/lib/sueldos";
 
 type Params = Promise<{ slug: string }>;
 
@@ -18,7 +19,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   if (!d) return {};
   return {
     title: `${nombreCorto(d)}: sueldo, cargo y partido`,
-    description: `Cuánto cobra ${nombreCorto(d)} (${d.partido}) en el Congreso: ${euros(sueldoDe(d).total)} brutos al mes. ${CARGOS[d.slug]?.titulo ?? "Escaño"} por ${d.provincia}, con el desglose y las fuentes.`,
+    description: `Cuánto cobra ${nombreCorto(d)} (${d.partido}) en el Congreso: ${euros(sueldoDe(d).total)} brutos al mes. ${cargoVisible(d) ?? "Escaño"} por ${d.provincia}, con el desglose y las fuentes.`,
   };
 }
 
@@ -27,13 +28,15 @@ export default async function FichaDiputado({ params }: { params: Params }) {
   if (!d) notFound();
   const { lista, revisado } = diputados();
   const cargo = CARGOS[d.slug];
+  const ministro = ministroDiputado(d.slug);
+  const visible = cargoVisible(d);
   const { partes, total } = sueldoDe(d);
   const foto = fotoDe(d.slug);
   const clave = clavePartido(d.partido);
   const vecinos = lista.filter((x) => x.provincia === d.provincia && x.slug !== d.slug);
   const xv = d.xv;
   const totalXV = xv ? xv.si + xv.no + xv.abst + xv.novota : 0;
-  const fuentes = [...FUENTES_SUELDO, FUENTE_ELECTOS, ...(cargo ? [cargo.fuente] : []), ...(d.sustituyeA && FUENTE_RENUNCIA[d.slug] ? [FUENTE_RENUNCIA[d.slug]] : [])];
+  const fuentes = [...FUENTES_SUELDO, FUENTE_ELECTOS, ...(ministro ? FUENTES_GOBIERNO : []), ...(cargo ? [cargo.fuente] : []), ...(d.sustituyeA && FUENTE_RENUNCIA[d.slug] ? [FUENTE_RENUNCIA[d.slug]] : [])];
   const num = (n: number) => n.toLocaleString("es-ES", { useGrouping: "always" as never });
 
   return (
@@ -43,7 +46,7 @@ export default async function FichaDiputado({ params }: { params: Params }) {
         <Retrato d={d} grande />
         <div>
           <h1>{nombreCorto(d)}</h1>
-          <p>{cargo ? `${cargo.titulo}. ` : ""}Escaño por {d.provincia}.</p>
+          <p>{visible ? `${visible}. ` : ""}Escaño por {d.provincia}.</p>
           <p><Siglas partido={d.partido} /></p>
           {foto && <p className="credito-foto">Foto: {foto.credito}</p>}
         </div>
@@ -62,7 +65,8 @@ export default async function FichaDiputado({ params }: { params: Params }) {
             </tbody>
           </table>
           {cargo?.previsto && <p>El complemento de portavoz es una previsión: se cobra cuando se constituye el grupo, con plazo hasta el 4 de enero.</p>}
-          {!cargo && <p>Al año son unos {eurosRedondos(anualSinCargo(d.provincia))}. Subirá si entra en la dirección de una comisión, que aún no se ha repartido.</p>}
+          {ministro && <p>Mientras siga en el Gobierno cobra como ministro, no la asignación del Congreso. Cuando lo deje, le corresponderán {euros(sueldoMensual(d.provincia).total)} al mes como diputado sin cargo.</p>}
+          {!cargo && !ministro && <p>Al año son unos {eurosRedondos(anualSinCargo(d.provincia))}. Subirá si entra en la dirección de una comisión, que aún no se ha repartido.</p>}
           <p>Es la cifra que fija el Congreso para su puesto, no su nómina. Quien ya cobra otro sueldo público, como un ministro o un alcalde, no puede cobrar los dos. <Link href="/sueldo-diputados">Cómo funciona</Link>.</p>
         </section>
 
@@ -70,7 +74,7 @@ export default async function FichaDiputado({ params }: { params: Params }) {
           <h2 id="t-datos">Datos</h2>
           <dl className="datos-diputado">
             <div><dt>Nombre completo</dt><dd>{d.nombre}</dd></div>
-            <div><dt>Cargo</dt><dd>{cargo?.titulo ?? "Ninguno en la Mesa ni como portavoz de grupo"}</dd></div>
+            <div><dt>Cargo</dt><dd>{visible ?? "Ninguno en la Mesa ni como portavoz de grupo"}</dd></div>
             <div><dt>Partido</dt><dd>{PARTIDOS.some((p) => p.slug === clave) ? <Link href={`/partidos/${clave}`}>{PARTIDOS_XVI[d.partido]?.nombre ?? d.partido}</Link> : (PARTIDOS_XVI[d.partido]?.nombre ?? d.partido)}</dd></div>
             <div><dt>Candidatura</dt><dd>{d.candidatura}{d.puesto ? `, número ${d.puesto} de la lista` : ""}</dd></div>
             <div><dt>Circunscripción</dt><dd>{d.provincia}</dd></div>
@@ -106,7 +110,7 @@ export default async function FichaDiputado({ params }: { params: Params }) {
       </section>
       <JsonLd datos={[
         migas([["Portada", "/"], ["Diputados", "/congreso"], [nombreCorto(d), `/congreso/${d.slug}`]]),
-        { "@type": "Person", name: nombreCorto(d), ...(d.conocido ? { alternateName: d.nombre } : {}), url: `${SITE.url}/congreso/${d.slug}`, jobTitle: cargo?.titulo ?? "Miembro del Congreso de los Diputados", worksFor: { "@type": "GovernmentOrganization", name: "Congreso de los Diputados" } },
+        { "@type": "Person", name: nombreCorto(d), ...(d.conocido ? { alternateName: d.nombre } : {}), url: `${SITE.url}/congreso/${d.slug}`, jobTitle: visible ?? "Miembro del Congreso de los Diputados", worksFor: { "@type": "GovernmentOrganization", name: "Congreso de los Diputados" } },
       ]} />
     </div>
   );

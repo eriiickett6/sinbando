@@ -4,7 +4,8 @@ import path from "node:path";
 import { COLOR_PARTIDO } from "@/lib/colores-partido";
 import { diputadosCongreso, leerDatos } from "@/lib/datos";
 import { familiaDe } from "@/lib/familias";
-import { sueldoMensual, type ClaveCargo } from "@/lib/sueldos";
+import { mesGobierno, ministroDiputado } from "@/lib/data/gobierno-central";
+import { gastosDe, sueldoMensual, sueldoMinistro, type ClaveCargo } from "@/lib/sueldos";
 
 export interface Diputado {
   slug: string;
@@ -35,6 +36,13 @@ export const PARTIDOS_XVI: Record<string, { clave: string; nombre: string }> = {
   BNG: { clave: "bng", nombre: "Bloque Nacionalista Galego" },
   CC: { clave: "cc", nombre: "Coalición Canaria" },
   "UPN-PP": { clave: "upn", nombre: "Unión del Pueblo Navarro y Partido Popular" },
+  // Solo en el Senado o en el Gobierno
+  "PSOE y aliados": { clave: "psoe", nombre: "Coalición del PSOE con IU, Sumar y otros aliados" },
+  "ERC y EH Bildu": { clave: "erc", nombre: "Coalición de ERC y EH Bildu" },
+  IU: { clave: "sumar", nombre: "Izquierda Unida" },
+  Sumar: { clave: "sumar", nombre: "Movimiento Sumar" },
+  Comuns: { clave: "sumar", nombre: "Comuns" },
+  "Más Madrid": { clave: "sumar", nombre: "Más Madrid" },
 };
 export const clavePartido = (p: string) => PARTIDOS_XVI[p]?.clave ?? "otros";
 export const colorPartido = (p: string) => COLOR_PARTIDO[clavePartido(p)]?.color ?? "#8a93a3";
@@ -55,6 +63,7 @@ export const CARGOS: Record<string, Cargo> = {
   "juan-jose-aizcorbe-torra": { titulo: "Secretario cuarto de la Mesa", clave: "secretaria", fuente: MESA },
   "ester-munoz": { titulo: "Portavoz del PP", clave: "portavoz", previsto: true, fuente: { titulo: "Feijóo mantiene a Ester Muñoz como portavoz (Deia, 23 de diciembre de 2026)", url: "https://www.deia.eus/politica/2026/12/23/feijoo-mantiene-ester-munoz-portavoz-11888211.html" } },
   "patxi-lopez-alvarez": { titulo: "Portavoz del PSOE", clave: "portavoz", previsto: true, fuente: { titulo: "Patxi López continúa como portavoz (Crónica Vasca, 21 de diciembre de 2026)", url: "https://cronicavasca.elespanol.com/politica/20261221/patxi-lopez-continua-portavoz-psoe-congreso-diputados/1003742822547_0.html" } },
+  "rebeca-torro-soler": { titulo: "Portavoz adjunta del PSOE", clave: "adjunto", previsto: true, fuente: { titulo: "El equipo del PSOE en las Cortes (Demócrata, 22 de diciembre de 2026)", url: "https://www.democrata.es/politica/equipo-psoe-cortes-congreso-senado-quien-es-quien/" } },
   "carlos-hernandez-quero": { titulo: "Portavoz de Vox", clave: "portavoz", previsto: true, fuente: { titulo: "Constitución de las Cortes, en directo (El Debate, 23 de diciembre de 2026)", url: "https://www.eldebate.com/espana/20261223/constitucion-congreso-senado-da-inicio-xvi-legislatura-directo_494665.html" } },
   "gabriel-rufian-romero": { titulo: "Portavoz de ERC", clave: "portavoz", previsto: true, fuente: GUIA },
   "ada-colau-ballano": { titulo: "Portavoz de Frente Amplio", clave: "portavoz", previsto: true, fuente: GUIA },
@@ -74,8 +83,8 @@ export const FUENTE_RENUNCIA: Record<string, { titulo: string; url: string }> = 
 
 export const normaliza = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z ]/g, " ").replace(/\s+/g, " ").trim();
 const VACIAS = new Set(["i", "de", "del", "la", "las", "los", "y"]);
-const palabras = (t: string) => new Set(normaliza(t).split(" ").filter((x) => !VACIAS.has(x)));
-const contenida = (a: Set<string>, b: Set<string>) => [...a].every((x) => b.has(x));
+export const palabras = (t: string) => new Set(normaliza(t).split(" ").filter((x) => !VACIAS.has(x)));
+export const contenida = (a: Set<string>, b: Set<string>) => [...a].every((x) => b.has(x));
 const PROVINCIA: Record<string, string> = {
   "a coruna": "A Coruña", "coruna a": "A Coruña", "alicante alacant": "Alicante", "araba alava": "Álava", "castellon castello": "Castellón", "valencia valencia": "Valencia",
   "balears illes": "Illes Balears", "rioja la": "La Rioja", "palmas las": "Las Palmas", "s c tenerife": "Santa Cruz de Tenerife",
@@ -119,11 +128,16 @@ export function diputados() {
   return cache;
 }
 
-export const nombreCorto = (d: Diputado) => d.conocido ?? d.nombre;
+type ConNombre = { nombre: string; conocido?: string };
+export const nombreCorto = (d: ConNombre) => d.conocido ?? d.nombre;
 export const diputado = (slug: string) => diputados().lista.find((d) => d.slug === slug);
-export const sueldoDe = (d: Diputado) => sueldoMensual(d.provincia, CARGOS[d.slug]?.clave);
-export const iniciales = (d: Diputado) => {
-  const p = nombreCorto(d).split(/[\s-]+/).filter((x) => /^\p{Lu}/u.test(x));
+export function sueldoDe(d: Diputado) {
+  const g = ministroDiputado(d.slug);
+  return g ? sueldoMinistro(mesGobierno(g.rango), gastosDe(d.provincia)) : sueldoMensual(d.provincia, CARGOS[d.slug]?.clave);
+}
+export const cargoVisible = (d: Diputado) => { const g = ministroDiputado(d.slug); return g ? `${g.cargo}, en funciones` : CARGOS[d.slug]?.titulo; };
+export const iniciales = (d: ConNombre) => {
+  const p = nombreCorto(d).split(/\s+/).filter((x) => /^\p{Lu}/u.test(x));
   return ((p[0]?.[0] ?? "") + (p.length > 3 ? p[p.length - 2][0] : (p[1]?.[0] ?? ""))).toUpperCase();
 };
 

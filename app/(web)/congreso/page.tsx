@@ -4,7 +4,7 @@ import { Anuncio } from "@/components/Anuncio";
 import { TarjetaDiputado } from "@/components/Diputado";
 import { BarraReparto } from "@/components/Graficos";
 import { JsonLd, migas } from "@/components/JsonLd";
-import { CARGOS, colorPartido, diputados, normaliza, PARTIDOS_XVI, sueldoDe } from "@/lib/diputados";
+import { cargoVisible, colorPartido, diputados, normaliza, PARTIDOS_XVI, sueldoDe } from "@/lib/diputados";
 import { fechaLarga } from "@/lib/formato";
 import { euros, sueldoMensual } from "@/lib/sueldos";
 
@@ -29,13 +29,13 @@ export default async function Congreso({ searchParams }: { searchParams: Busqued
     (d) =>
       (!provincia || d.provincia === provincia) &&
       (!partido || d.partido === partido) &&
-      (!conCargo || CARGOS[d.slug]) &&
+      (!conCargo || cargoVisible(d)) &&
       terminos.every((t) => normaliza(`${d.nombre} ${d.conocido ?? ""}`).includes(t)),
   );
   const porPartido = new Map<string, number>();
   for (const d of lista) porPartido.set(d.partido, (porPartido.get(d.partido) ?? 0) + 1);
   const partes = [...porPartido.entries()].sort((x, y) => y[1] - x[1]).map(([nombre, valor]) => ({ nombre, valor, color: colorPartido(nombre) }));
-  const mesa = lista.filter((d) => CARGOS[d.slug]).sort((x, y) => sueldoDe(y).total - sueldoDe(x).total);
+  const mesa = lista.filter((d) => cargoVisible(d)).sort((x, y) => sueldoDe(y).total - sueldoDe(x).total);
   const grupos = new Map<string, typeof lista>();
   for (const d of hallados) grupos.set(d.provincia, [...(grupos.get(d.provincia) ?? []), d]);
   const filtrando = provincia || partido || q || conCargo;
@@ -46,7 +46,7 @@ export default async function Congreso({ searchParams }: { searchParams: Busqued
         <h1>Los 350 diputados y cuánto cobran</h1>
         <p>
           Sin cargo, un diputado cobra {euros(sueldoMensual("Madrid").total)} al mes si lo eligió Madrid y {euros(sueldoMensual("").total)} si lo eligió otra provincia.{" "}
-          <Link href="/sueldo-diputados">Así se calcula cada sueldo</Link>.
+          <Link href="/sueldo-diputados">Así se calcula cada sueldo</Link>. También: <Link href="/senado">senadores</Link> y <Link href="/sueldos">Gobierno</Link>.
         </p>
       </header>
       <BarraReparto partes={partes} etiqueta="Diputados por partido" />
@@ -73,7 +73,7 @@ export default async function Congreso({ searchParams }: { searchParams: Busqued
       {!filtrando && (
         <section className="bloque" aria-labelledby="t-mas">
           <h2 id="t-mas">Quién cobra más</h2>
-          <p>Son la Mesa del Congreso y los portavoces. Los portavoces cobrarán el complemento cuando se constituyan los grupos, con plazo hasta el 4 de enero. Faltan los cargos de las comisiones, que aún no se han repartido.</p>
+          <p>Son la Mesa del Congreso, los portavoces y los ministros en funciones, que cobran el sueldo del Gobierno. Los portavoces cobrarán su complemento cuando se constituyan los grupos, con plazo hasta el 4 de enero. Faltan los cargos de las comisiones, que aún no se han repartido.</p>
           <ul className="rejilla-diputados">{mesa.map((d) => <TarjetaDiputado key={d.slug} d={d} provincia />)}</ul>
         </section>
       )}

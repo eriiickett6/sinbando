@@ -1,105 +1,99 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { Anuncio } from "@/components/Anuncio";
+import { Fuentes, Tarjetas } from "@/components/Contexto";
+import { TarjetaCargo } from "@/components/Diputado";
 import { BarraReparto, BarraVoto, Punto } from "@/components/Graficos";
-import { senadores, votacionesSenado } from "@/lib/datos";
+import { JsonLd, migas } from "@/components/JsonLd";
+import { SENADO } from "@/lib/data/instituciones";
+import { votacionesSenado } from "@/lib/datos";
+import { colorPartido, normaliza } from "@/lib/diputados";
 import { familiaDe } from "@/lib/familias";
 import { fechaLarga } from "@/lib/formato";
+import { cargoSenador, senadoXVI, sueldoSenador, type SenadorXVI } from "@/lib/senadores";
+import { euros, sueldoSenado } from "@/lib/sueldos";
 import { posicion } from "@/lib/votaciones";
-import Link from "next/link";
-import { CifrasPartidos, Fuentes, Tarjetas } from "@/components/Contexto";
-import { SENADO } from "@/lib/data/instituciones";
-import { PROXIMAS_CITAS } from "@/lib/data/gobiernos";
 
 export const metadata: Metadata = {
-  title: "Senado: senadores y votaciones",
-  description: "Los senadores de cada provincia y comunidad, su grupo y lo que se vota en el Pleno del Senado.",
+  title: "Los senadores y cuánto cobran",
+  description: "Lista de senadores de la XVI Legislatura con su sueldo, su cargo, su partido y quién los eligió: las urnas o su parlamento autonómico.",
 };
 
-export default function Senado() {
-  const datos = senadores();
+type Busqueda = Promise<{ lugar?: string; partido?: string; q?: string }>;
+const uno = (v: unknown) => (typeof v === "string" ? v.slice(0, 80) : "");
+
+function Tarjeta({ s, lugar }: { s: SenadorXVI; lugar?: boolean }) {
+  const cargo = cargoSenador(s);
+  return <TarjetaCargo d={s} href={`/senado/${s.slug}`} importe={sueldoSenador(s).total} detalle={[cargo, lugar || !cargo ? `Por ${s.provincia}` : null].filter(Boolean).join(". ")} />;
+}
+
+export default async function Senado({ searchParams }: { searchParams: Busqueda }) {
+  const b = await searchParams;
+  const { lista, total, revisado, oficial } = senadoXVI();
   const votos = votacionesSenado();
-  if (!datos) {
-    return (
-      <div className="contenedor pagina">
-        <header className="pagina-cabeza">
-          <h1>Senado</h1>
-          <p>
-            La cámara de los territorios: {SENADO.elegidos} senadores elegidos en las provincias e islas y el resto designados por los
-            parlamentos autonómicos. Mayoría absoluta de los elegidos: {SENADO.mayoria}.
-          </p>
-        </header>
-        <div className="dos-columnas">
-          <div>
-            <section className="bloque" aria-labelledby="t-29n">
-              <h2 id="t-29n">Lo que salió el 29 de noviembre</h2>
-              <CifrasPartidos
-                unidad="senadores elegidos"
-                filas={[
-                  ...SENADO.resultado2026.map((r) => ({ clave: r.clave, siglas: r.siglas, valor: r.senadores })),
-                  { clave: "vox", siglas: "Vox", valor: 5, detalle: "Ninguno por elección: los 5 son de designación autonómica." },
-                ]}
-              />
-              <p>{SENADO.resumen}</p>
-              <p>{SENADO.tresQuintos}</p>
-              <Fuentes fuentes={[SENADO.fuente]} />
-            </section>
-            <Tarjetas titulo="Para qué sirve el Senado" items={SENADO.funciones} />
-          </div>
-          <aside>
-            <div className="panel">
-              <h2>Próximas fechas</h2>
-              <ul>
-                {PROXIMAS_CITAS.slice(0, 3).map((c) => (
-                  <li key={c.fecha}>
-                    <strong>{c.fecha.length > 7 ? fechaLarga(c.fecha) : "Enero de 2027"}:</strong> {c.texto}
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div className="panel">
-              <h2>Lista de senadores</h2>
-              <p>
-                La lista completa de senadores, con su provincia y grupo, y las votaciones del Pleno se cargan desde los datos abiertos del
-                Senado. Mientras tanto puedes consultarla en la{" "}
-                <a href="https://www.senado.es/web/composicionorganizacion/senadores/composicionsenado/index.html" rel="noopener" target="_blank">
-                  web oficial del Senado
-                </a>
-                .
-              </p>
-            </div>
-            <div className="panel">
-              <h2>Sigue leyendo</h2>
-              <ul>
-                <li><Link href="/negociacion">Negociación PP y Vox</Link></li>
-                <li><Link href="/pactos">Pactos de gobierno</Link></li>
-                <li><Link href="/congreso">Congreso de los Diputados</Link></li>
-              </ul>
-            </div>
-          </aside>
-        </div>
-      </div>
-    );
-  }
-  const actuales = datos.senadores.filter((s) => !s.baja);
-  const porGrupo = new Map<string, number>();
-  for (const s of actuales) porGrupo.set(s.grupoSiglas || s.grupo, (porGrupo.get(s.grupoSiglas || s.grupo) ?? 0) + 1);
-  const porLugar = new Map<string, typeof actuales>();
-  for (const s of actuales) porLugar.set(s.lugar || "Sin dato", [...(porLugar.get(s.lugar || "Sin dato") ?? []), s]);
+  const lugares = [...new Set(lista.map((s) => s.provincia))].sort((x, y) => x.localeCompare(y, "es"));
+  const cuenta = new Map<string, number>();
+  for (const s of lista) cuenta.set(s.partido, (cuenta.get(s.partido) ?? 0) + 1);
+  const partes = [...cuenta.entries()].sort((x, y) => y[1] - x[1]).map(([nombre, valor]) => ({ nombre, valor, color: colorPartido(nombre) }));
+  const lugar = lugares.find((l) => l === uno(b.lugar));
+  const partido = cuenta.has(uno(b.partido)) ? uno(b.partido) : undefined;
+  const q = uno(b.q).trim();
+  const terminos = normaliza(q).split(" ").filter(Boolean);
+  const hallados = lista.filter((s) => (!lugar || s.provincia === lugar) && (!partido || s.partido === partido) && terminos.every((t) => normaliza(`${s.nombre} ${s.conocido ?? ""}`).includes(t)));
+  const conCargo = lista.filter((s) => cargoSenador(s)).sort((x, y) => sueldoSenador(y).total - sueldoSenador(x).total);
+  const filtrando = lugar || partido || q;
+  const porLugar = (ls: SenadorXVI[]) => {
+    const m = new Map<string, SenadorXVI[]>();
+    for (const s of ls) m.set(s.provincia, [...(m.get(s.provincia) ?? []), s]);
+    return [...m.entries()].sort((x, y) => x[0].localeCompare(y[0], "es"));
+  };
+  const bloques = [
+    { t: "Elegidos en las urnas", l: hallados.filter((s) => !s.designadoPor) },
+    { t: "Designados por los parlamentos autonómicos", l: hallados.filter((s) => s.designadoPor) },
+  ].filter((x) => x.l.length);
 
   return (
     <div className="contenedor pagina">
       <header className="pagina-cabeza">
-        <h1>Senado</h1>
+        <h1>Los senadores y cuánto cobran</h1>
         <p>
-          {actuales.length} senadores de la legislatura {datos.legislatura}: los elegidos en cada provincia y los designados por los
-          parlamentos autonómicos. Datos abiertos del Senado, actualizados el {fechaLarga(datos.actualizado.slice(0, 10))}.
+          Sin cargo, un senador cobra {euros(sueldoSenado(true).total)} al mes si representa a Madrid y {euros(sueldoSenado(false).total)} si viene de otro sitio, en 14 pagas.{" "}
+          <Link href="/sueldos">Compáralo con diputados y ministros</Link>.
         </p>
       </header>
-      <BarraReparto
-        etiqueta="Senadores por grupo"
-        partes={[...porGrupo.entries()].sort((a, b) => b[1] - a[1]).map(([g, n]) => ({ nombre: g, valor: n, color: familiaDe(g).color }))}
-      />
+      <BarraReparto partes={partes} etiqueta="Senadores por partido" />
+      <form className="buscador-lista filtro-diputados" action="/senado">
+        <div>
+          <label>Nombre<input type="search" name="q" defaultValue={q} placeholder="Apellido o nombre" maxLength={80} /></label>
+          <label>Provincia, isla o comunidad
+            <select name="lugar" defaultValue={lugar ?? ""}><option value="">Todas</option>{lugares.map((l) => <option key={l}>{l}</option>)}</select>
+          </label>
+          <label>Partido
+            <select name="partido" defaultValue={partido ?? ""}><option value="">Todos</option>{partes.map((p) => <option key={p.nombre}>{p.nombre}</option>)}</select>
+          </label>
+          <button className="boton" type="submit">Buscar</button>
+        </div>
+      </form>
 
-      {votos && votos.votaciones.length > 0 && (
+      {!filtrando && (
+        <>
+          <section className="bloque" aria-labelledby="t-mas">
+            <h2 id="t-mas">Quién cobra más</h2>
+            <p>Son la Mesa del Senado, los portavoces conocidos y un ministro en funciones. Los portavoces cobrarán su complemento cuando se constituyan los grupos, con plazo hasta el 30 de diciembre.</p>
+            <ul className="rejilla-diputados">{conCargo.map((s) => <Tarjeta key={s.slug} s={s} lugar />)}</ul>
+          </section>
+          <Anuncio hueco="horizontal" />
+          <section className="bloque" aria-labelledby="t-29n">
+            <h2 id="t-29n">Quién manda en el Senado</h2>
+            <p>{SENADO.resumen}</p>
+            <p>{SENADO.tresQuintos}</p>
+            <Fuentes fuentes={[SENADO.fuente]} />
+          </section>
+          <Tarjetas titulo="Para qué sirve el Senado" items={SENADO.funciones} />
+        </>
+      )}
+
+      {!filtrando && votos && votos.votaciones.length > 0 && (
         <section className="bloque" aria-labelledby="t-votos">
           <h2 id="t-votos">Últimas votaciones del Pleno</h2>
           <ol className="lista-votaciones">
@@ -137,29 +131,29 @@ export default function Senado() {
         </section>
       )}
 
-      <div className="provincias-diputados">
-        {[...porLugar.entries()]
-          .sort((a, b) => a[0].localeCompare(b[0], "es"))
-          .map(([lugar, lista]) => (
-            <section key={lugar} aria-label={lugar}>
-              <h2>
-                {lugar} <span>{lista.length}</span>
-              </h2>
-              <ul>
-                {lista.map((s) => (
-                  <li key={s.nombre}>
-                    <Punto color={familiaDe(s.grupoSiglas || s.grupo).color} />
-                    <span>{s.nombre}</span>
-                    <em>
-                      {s.grupoSiglas || s.grupo}
-                      {s.procedencia ? `, ${s.procedencia.toLowerCase()}` : ""}
-                    </em>
-                  </li>
-                ))}
-              </ul>
-            </section>
+      {filtrando && (
+        <p className="resultado-filtro" role="status">
+          {hallados.length === 0 ? "No hay ningún senador con esos filtros." : `${hallados.length} ${hallados.length === 1 ? "senador" : "senadores"}.`} <Link href="/senado">Ver todos</Link>
+        </p>
+      )}
+      {bloques.map((x) => (
+        <section key={x.t} className="bloque">
+          <h2>{x.t}</h2>
+          {porLugar(x.l).map(([l, ss]) => (
+            <div key={l} className="provincia-bloque">
+              <h3>{l} <span>{ss.length}</span></h3>
+              <ul className="rejilla-diputados">{ss.map((s) => <Tarjeta key={s.slug} s={s} />)}</ul>
+            </div>
           ))}
-      </div>
+        </section>
+      ))}
+      <p className="nota-datos">
+        {oficial
+          ? `Composición según los datos abiertos del Senado, actualizada el ${fechaLarga(revisado)}.`
+          : `Lista de ${lista.length} senadores, revisada el ${fechaLarga(revisado)}. El Senado se constituyó con ${total}: faltan por identificar los relevos de Eva Redondo en las Corts Valencianes y de Idurre Bideguren en el Parlamento Vasco, que ahora ocupan un escaño elegido en las urnas.`}{" "}
+        ¿Ves un error? <Link href="/rectificar">Dínoslo</Link>.
+      </p>
+      <JsonLd datos={migas([["Portada", "/"], ["Senadores", "/senado"]])} />
     </div>
   );
 }

@@ -69,7 +69,7 @@ export default function Gobiernos() {
               </a>
             </span>
           ))}
-          . Mira también los <Link href="/pactos">pactos</Link> y las <Link href="/leyes">próximas votaciones</Link>.
+          . <Link href="/sueldos">Cuánto cobra cada ministro</Link>. Mira también los <Link href="/pactos">pactos</Link> y las <Link href="/leyes">próximas votaciones</Link>.
         </p>
       </section>
       <Anuncio hueco="horizontal" />

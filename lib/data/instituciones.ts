@@ -2,14 +2,14 @@
 // Se muestran siempre; los datos completos (cada senador, cada concejal) llegan con la importación diaria.
 
 export const SENADO = {
-  elegidos: 208,
-  mayoria: 134,
+  elegidos: 209,
+  mayoria: 135,
   resultado2026: [
     { clave: "pp", siglas: "PP", senadores: 126 },
     { clave: "upn", siglas: "UPN-PP", senadores: 2 },
   ],
   resumen:
-    "En las elecciones del 29 de noviembre de 2026 el PP logró 126 senadores, seis más que en 2023, y UPN, en coalición con él, otros 2. Con los senadores que designan los parlamentos autonómicos, el PP supera la mayoría absoluta. Vox no sacó ningún senador por elección, pero conserva los 5 que le corresponden por designación autonómica.",
+    "En las elecciones del 29 de noviembre de 2026 las listas del PP lograron 126 senadores y UPN, en coalición con él, otros 2. Seis de esos 126 son de Vox: iban como independientes en listas del PP. Con los 5 que designan los parlamentos autonómicos, Vox tiene 11 y forma grupo propio por primera vez.",
   tresQuintos:
     "PP y Vox juntos no llegan a los tres quintos de la Cámara, la mayoría reforzada que hace falta, por ejemplo, para algunos nombramientos del Tribunal Constitucional.",
   fuente: { titulo: "El PP revalida su mayoría en el Senado pero no alcanza los tres quintos con Vox (El Salto)", url: "https://www.elsaltodiario.com/elecciones/pp-revalida-mayoria-senado" },

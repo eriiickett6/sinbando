@@ -1,0 +1,1881 @@
+{
+ "revisado": "2026-12-25",
+ "total": 267,
+ "senadores": [
+  {
+   "slug": "jose-manuel-rey-varela",
+   "nombre": "José Manuel Rey Varela",
+   "provincia": "A Coruña",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "marta-gonzalez-vazquez",
+   "nombre": "Marta González Vázquez",
+   "provincia": "A Coruña",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "adrian-pardo-lopez",
+   "nombre": "Adrián Pardo López",
+   "provincia": "A Coruña",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "gumersindo-guinarte-cabada",
+   "nombre": "Gumersindo Guinarte Cabada",
+   "provincia": "A Coruña",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "eva-ortiz-vilella",
+   "nombre": "Eva Ortiz Vilella",
+   "provincia": "Alicante",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "agustin-almodobar-barcelo",
+   "nombre": "Agustín Almodóbar Barceló",
+   "provincia": "Alicante",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-francisca-sempere-ripoll",
+   "nombre": "María Francisca Sempere Ripoll",
+   "provincia": "Alicante",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "inmaculada-orozco-ripoll",
+   "nombre": "Inmaculada Orozco Ripoll",
+   "provincia": "Alicante",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "miriam-garcia-navarro",
+   "nombre": "Miriam García Navarro",
+   "provincia": "Albacete",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "antonio-martinez-gomez",
+   "nombre": "Antonio Martínez Gómez",
+   "provincia": "Albacete",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "pilar-milagros-rojo-noguera",
+   "nombre": "Pilar Milagros Rojo Noguera",
+   "provincia": "Albacete",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "isabel-belen-iniesta-egido",
+   "nombre": "Isabel Belén Iniesta Egido",
+   "provincia": "Albacete",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "miguel-angel-castellon-rubio",
+   "nombre": "Miguel Ángel Castellón Rubio",
+   "provincia": "Almería",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "ana-maria-martinez-labella",
+   "nombre": "Ana María Martínez Labella",
+   "provincia": "Almería",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "juan-jose-matari-saez",
+   "nombre": "Juan José Matarí Sáez",
+   "provincia": "Almería",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "jose-maria-martin-fernandez",
+   "nombre": "José María Martín Fernández",
+   "provincia": "Almería",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "daniel-senderos-oraa",
+   "nombre": "Daniel Senderos Oraá",
+   "provincia": "Álava",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "paula-somalo-garcia",
+   "nombre": "Paula Somalo García",
+   "provincia": "Álava",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "adolfo-lander-vera",
+   "nombre": "Adolfo Lander Vera",
+   "provincia": "Álava",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "josu-estarrona-elizondo",
+   "nombre": "Josu Estarrona Elizondo",
+   "provincia": "Álava",
+   "partido": "ERC y EH Bildu",
+   "candidatura": "EH Bildu-ERC"
+  },
+  {
+   "slug": "maria-del-pilar-fernandez-pardo",
+   "nombre": "María del Pilar Fernández Pardo",
+   "provincia": "Asturias",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "silverio-arguelles-garcia",
+   "nombre": "Silverio Argüelles García",
+   "provincia": "Asturias",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "ivan-gonzalez-espina",
+   "nombre": "Iván González Espina",
+   "provincia": "Asturias",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "antona-luengo",
+   "nombre": "Antona Luengo Sánchez",
+   "conocido": "Antona Luengo",
+   "provincia": "Asturias",
+   "partido": "IU",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "carlos-garcia-gonzalez",
+   "nombre": "Carlos García González",
+   "provincia": "Ávila",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "alicia-garcia",
+   "nombre": "Alicia García Rodríguez",
+   "conocido": "Alicia García",
+   "provincia": "Ávila",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-pilar-rodriguez-aparicio",
+   "nombre": "María Pilar Rodríguez Aparicio",
+   "provincia": "Ávila",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "carlos-montesino-garro",
+   "nombre": "Carlos Montesino Garro",
+   "provincia": "Ávila",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "ana-fernandez-salguero-elena",
+   "nombre": "Ana Fernández Salguero Elena",
+   "provincia": "Badajoz",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "jose-antonio-monago-terraza",
+   "nombre": "José Antonio Monago Terraza",
+   "provincia": "Badajoz",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "manuel-lavado-barroso",
+   "nombre": "Manuel Lavado Barroso",
+   "provincia": "Badajoz",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "jose-luis-quintana-alvarez",
+   "nombre": "José Luis Quintana Álvarez",
+   "provincia": "Badajoz",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "raquel-sanchez-jimenez",
+   "nombre": "Raquel Sánchez Jiménez",
+   "provincia": "Barcelona",
+   "partido": "PSOE",
+   "candidatura": "PSC"
+  },
+  {
+   "slug": "gabriel-colome-garcia",
+   "nombre": "Gabriel Colomé García",
+   "provincia": "Barcelona",
+   "partido": "PSOE",
+   "candidatura": "PSC"
+  },
+  {
+   "slug": "cristobalina-albendiz-perez",
+   "nombre": "Cristobalina Albéndiz Pérez",
+   "provincia": "Barcelona",
+   "partido": "PSOE",
+   "candidatura": "PSC"
+  },
+  {
+   "slug": "francesc-marc-alvaro-i-vidal",
+   "nombre": "Francesc-Marc Álvaro i Vidal",
+   "provincia": "Barcelona",
+   "partido": "ERC y EH Bildu",
+   "candidatura": "ERC-EH Bildu"
+  },
+  {
+   "slug": "txema-oleaga-zalvidea",
+   "nombre": "Txema Oleaga Zalvidea",
+   "provincia": "Bizkaia",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "alba-gutierrez-gomez",
+   "nombre": "Alba Gutiérrez Gómez",
+   "provincia": "Bizkaia",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "txitxo-abascal",
+   "nombre": "Juan Carlos Abascal Candas",
+   "conocido": "Txitxo Abascal",
+   "provincia": "Bizkaia",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "idurre-bideguren-gabantxo",
+   "nombre": "Idurre Bideguren Gabantxo",
+   "provincia": "Bizkaia",
+   "partido": "ERC y EH Bildu",
+   "candidatura": "EH Bildu-ERC"
+  },
+  {
+   "slug": "francisco-javier-lacalle-lacalle",
+   "nombre": "Francisco Javier Lacalle Lacalle",
+   "provincia": "Burgos",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-sandra-moneo-diez",
+   "nombre": "María Sandra Moneo Díez",
+   "provincia": "Burgos",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "salvador-de-foronda-vaquero",
+   "nombre": "Salvador de Foronda Vaquero",
+   "provincia": "Burgos",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-aitana-hernando-ruiz",
+   "nombre": "María Aitana Hernando Ruiz",
+   "provincia": "Burgos",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "fernando-pizarro-garcia",
+   "nombre": "Fernando Pizarro García",
+   "provincia": "Cáceres",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-ines-rubio-diaz",
+   "nombre": "María Inés Rubio Díaz",
+   "provincia": "Cáceres",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "emilio-jose-borrega-romero",
+   "nombre": "Emilio José Borrega Romero",
+   "provincia": "Cáceres",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "joaquin-cuello-martinez-pereda",
+   "nombre": "Joaquín Cuello Martínez-Pereda",
+   "provincia": "Cáceres",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "jacinto-munoz-madrid",
+   "nombre": "Jacinto Muñoz Madrid",
+   "provincia": "Cádiz",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-del-carmen-perez-becerra",
+   "nombre": "María del Carmen Pérez Becerra",
+   "provincia": "Cádiz",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "enrique-garcia-maiquez",
+   "nombre": "Enrique José García-Máiquez López",
+   "conocido": "Enrique García-Máiquez",
+   "provincia": "Cádiz",
+   "partido": "Vox",
+   "candidatura": "PP (como independiente de Vox)"
+  },
+  {
+   "slug": "juan-carlos-ruiz-boix",
+   "nombre": "Juan Carlos Ruiz Boix",
+   "provincia": "Cádiz",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "luis-venancio-martinez-abad",
+   "nombre": "Luis Venancio Martínez Abad",
+   "provincia": "Cantabria",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "gema-igual-ortiz",
+   "nombre": "Gema Igual Ortiz",
+   "provincia": "Cantabria",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-carmen-bedoya-morton",
+   "nombre": "María Carmen Bedoya Morton",
+   "provincia": "Cantabria",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "paz-mercedes-de-la-cuesta-aguado",
+   "nombre": "Paz Mercedes de la Cuesta Aguado",
+   "provincia": "Cantabria",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "alberto-fabra-part",
+   "nombre": "Alberto Fabra Part",
+   "provincia": "Castellón",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-nieves-martinez-tarazona",
+   "nombre": "María Nieves Martínez Tarazona",
+   "provincia": "Castellón",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "miguel-rovira",
+   "nombre": "Miguel Rovira de la Fuente",
+   "conocido": "Miguel Rovira",
+   "provincia": "Castellón",
+   "partido": "Vox",
+   "candidatura": "PP (como independiente de Vox)"
+  },
+  {
+   "slug": "eva-maria-redondo-gamero",
+   "nombre": "Eva María Redondo Gamero",
+   "provincia": "Castellón",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "cristina-diaz-moreno",
+   "nombre": "Cristina Díaz Moreno",
+   "provincia": "Ceuta",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "abdelhakim-abdeselam-al-lal",
+   "nombre": "Abdelhakim Abdeselam Al-Lal",
+   "provincia": "Ceuta",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "raul-dalmacio-valero-mejia",
+   "nombre": "Raúl Dalmacio Valero Mejía",
+   "provincia": "Ciudad Real",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "rosa-maria-romero-sanchez",
+   "nombre": "Rosa María Romero Sánchez",
+   "provincia": "Ciudad Real",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "leopoldo-jeronimo-sierra-gallardo",
+   "nombre": "Leopoldo Jerónimo Sierra Gallardo",
+   "provincia": "Ciudad Real",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "rosa-melchor-quiralte",
+   "nombre": "Rosa Melchor Quiralte",
+   "provincia": "Ciudad Real",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "salvador-fuentes-lopera",
+   "nombre": "Salvador Fuentes Lopera",
+   "provincia": "Córdoba",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-dolores-blanco-lopez",
+   "nombre": "María Dolores Blanco López",
+   "provincia": "Córdoba",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "florentino-santos-porras",
+   "nombre": "Florentino Santos Porras",
+   "provincia": "Córdoba",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "rafaela-crespin-rubio",
+   "nombre": "Rafaela Crespín Rubio",
+   "provincia": "Córdoba",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "maria-jesus-bonilla-dominguez",
+   "nombre": "María Jesús Bonilla Domínguez",
+   "provincia": "Cuenca",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "daniel-perez-osma",
+   "nombre": "Daniel Pérez Osma",
+   "provincia": "Cuenca",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "alejo-joaquin-miranda-de-larra-arnaiz",
+   "nombre": "Alejo Joaquín Miranda de Larra Arnaiz",
+   "provincia": "Cuenca",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "jose-lopez-carrizo",
+   "nombre": "José López Carrizo",
+   "provincia": "Cuenca",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "maria-del-carmen-ferrer-torres",
+   "nombre": "María del Carmen Ferrer Torres",
+   "provincia": "Ibiza",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "aniceto-javier-armas-gonzalez",
+   "nombre": "Aniceto Javier Armas González",
+   "provincia": "El Hierro",
+   "partido": "AHI",
+   "candidatura": "Agrupación Herreña Independiente"
+  },
+  {
+   "slug": "neus-massanet-florit",
+   "nombre": "Neus Massanet Florit",
+   "provincia": "Formentera",
+   "partido": "PSOE y aliados",
+   "candidatura": "Formentera al Senat"
+  },
+  {
+   "slug": "maria-esther-hernandez-marrero",
+   "nombre": "María Esther Hernández Marrero",
+   "provincia": "Fuerteventura",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "sonia-jacinto-garcia",
+   "nombre": "Sonia Jacinto García",
+   "provincia": "Gipuzkoa",
+   "partido": "ERC y EH Bildu",
+   "candidatura": "EH Bildu-ERC"
+  },
+  {
+   "slug": "mario-zubiaga-garate",
+   "nombre": "Mario Zubiaga Garate",
+   "provincia": "Gipuzkoa",
+   "partido": "ERC y EH Bildu",
+   "candidatura": "EH Bildu-ERC"
+  },
+  {
+   "slug": "olaia-duarte-lopez",
+   "nombre": "Olaia Duarte López",
+   "provincia": "Gipuzkoa",
+   "partido": "ERC y EH Bildu",
+   "candidatura": "EH Bildu-ERC"
+  },
+  {
+   "slug": "alberto-albistegui-zamacola",
+   "nombre": "Alberto Albistegui Zamacola",
+   "provincia": "Gipuzkoa",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "gael-rodriguez-garrido",
+   "nombre": "Gael Rodríguez Garrido",
+   "provincia": "Girona",
+   "partido": "PSOE",
+   "candidatura": "PSC"
+  },
+  {
+   "slug": "consol-cantenys-arboli",
+   "nombre": "Consol Cantenys Arbolí",
+   "provincia": "Girona",
+   "partido": "PSOE",
+   "candidatura": "PSC"
+  },
+  {
+   "slug": "moises-tomas-alcobe",
+   "nombre": "Moisès Tomàs Alcobé",
+   "provincia": "Girona",
+   "partido": "PSOE",
+   "candidatura": "PSC"
+  },
+  {
+   "slug": "etna-estrems-fayos",
+   "nombre": "Etna Estrems Fayos",
+   "provincia": "Girona",
+   "partido": "ERC y EH Bildu",
+   "candidatura": "ERC-EH Bildu"
+  },
+  {
+   "slug": "carlos-alberto-sanchez-ojeda",
+   "nombre": "Carlos Alberto Sánchez Ojeda",
+   "provincia": "Gran Canaria",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "alba-moreno",
+   "nombre": "Alba Moreno Santa",
+   "conocido": "Alba Moreno",
+   "provincia": "Gran Canaria",
+   "partido": "Vox",
+   "candidatura": "PP (como independiente de Vox)"
+  },
+  {
+   "slug": "juan-jesus-facundo-suarez",
+   "nombre": "Juan Jesús Facundo Suárez",
+   "provincia": "Gran Canaria",
+   "partido": "PSOE",
+   "candidatura": "PSOE"
+  },
+  {
+   "slug": "maria-eva-martin-perez",
+   "nombre": "María Eva Martín Pérez",
+   "provincia": "Granada",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "carlos-rojas-garcia",
+   "nombre": "Carlos Rojas García",
+   "provincia": "Granada",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "pablo-hispan-iglesias-de-ussel",
+   "nombre": "Pablo Hispán Iglesias de Ussel",
+   "provincia": "Granada",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "pedro-fernandez-penalver",
+   "nombre": "Pedro Fernández Peñalver",
+   "provincia": "Granada",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "lucas-castillo-rodriguez",
+   "nombre": "Lucas Castillo Rodríguez",
+   "provincia": "Guadalajara",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-patricio-zafra",
+   "nombre": "María Patricio Zafra",
+   "provincia": "Guadalajara",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "antonio-roman-jasanada",
+   "nombre": "Antonio Román Jasanada",
+   "provincia": "Guadalajara",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "rafael-esteban-santamaria",
+   "nombre": "Rafael Esteban Santamaría",
+   "provincia": "Guadalajara",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "bella-verano-dominguez",
+   "nombre": "Bella Verano Domínguez",
+   "provincia": "Huelva",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "manuel-alberto-fernandez-rodriguez",
+   "nombre": "Manuel Alberto Fernández Rodríguez",
+   "provincia": "Huelva",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "juan-manuel-gonzalez-camacho",
+   "nombre": "Juan Manuel González Camacho",
+   "provincia": "Huelva",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-eugenia-limon-bayo",
+   "nombre": "María Eugenia Limón Bayo",
+   "provincia": "Huelva",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "jose-antonio-laguens-martin",
+   "nombre": "José Antonio Lagüens Martín",
+   "provincia": "Huesca",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "melania-mur-sangra",
+   "nombre": "Melania Mur Sangrá",
+   "provincia": "Huesca",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "tania-solans-raluy",
+   "nombre": "Tania Solans Raluy",
+   "provincia": "Huesca",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "ruben-cabanas-aranda",
+   "nombre": "Rubén Cabañas Aranda",
+   "provincia": "Huesca",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "juan-diego-requena-ruiz",
+   "nombre": "Juan Diego Requena Ruiz",
+   "provincia": "Jaén",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "encarnacion-bienvenida-castro-cano",
+   "nombre": "Encarnación Bienvenida Castro Cano",
+   "provincia": "Jaén",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "francisco-javier-marquez-sanchez",
+   "nombre": "Francisco Javier Márquez Sánchez",
+   "provincia": "Jaén",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "jose-latorre-ruiz",
+   "nombre": "José Latorre Ruiz",
+   "provincia": "Jaén",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "yaiza-castilla-herrera",
+   "nombre": "Yaiza Castilla Herrera",
+   "provincia": "La Gomera",
+   "partido": "ASG",
+   "candidatura": "Agrupación Socialista Gomera"
+  },
+  {
+   "slug": "jacob-qadri-hijazo",
+   "nombre": "Jacob Qadri Hijazo",
+   "provincia": "La Palma",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "javier-merino-martinez",
+   "nombre": "Javier Merino Martínez",
+   "provincia": "La Rioja",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-del-mar-san-martin-ibarra",
+   "nombre": "María del Mar San Martín Ibarra",
+   "provincia": "La Rioja",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "carlos-yecora-roca",
+   "nombre": "Carlos Yécora Roca",
+   "provincia": "La Rioja",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "concha-andreu",
+   "nombre": "Concepción Andreu Rodríguez",
+   "conocido": "Concha Andreu",
+   "provincia": "La Rioja",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "jose-francisco-hernandez-garcia",
+   "nombre": "José Francisco Hernández García",
+   "provincia": "Lanzarote",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "silvia-franco-gonzalez",
+   "nombre": "Silvia Franco González",
+   "provincia": "León",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "antonio-silvan-rodriguez",
+   "nombre": "Antonio Silván Rodríguez",
+   "provincia": "León",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-asuncion-mayo-fernandez",
+   "nombre": "María Asunción Mayo Fernández",
+   "provincia": "León",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "salvador-vidal-varela",
+   "nombre": "Salvador Vidal Varela",
+   "provincia": "León",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "jan-pomes-lopez",
+   "nombre": "Jan Pomés López",
+   "provincia": "Lleida",
+   "partido": "PSOE",
+   "candidatura": "PSC"
+  },
+  {
+   "slug": "pasion-gador-romero-garcia",
+   "nombre": "Pasión Gador Romero García",
+   "provincia": "Lleida",
+   "partido": "PSOE",
+   "candidatura": "PSC"
+  },
+  {
+   "slug": "carlos-trinidad-ortega",
+   "nombre": "Carlos Trinidad Ortega",
+   "provincia": "Lleida",
+   "partido": "PSOE",
+   "candidatura": "PSC"
+  },
+  {
+   "slug": "silvia-martinez-i-fuentes",
+   "nombre": "Sílvia Martínez i Fuentes",
+   "provincia": "Lleida",
+   "partido": "ERC y EH Bildu",
+   "candidatura": "ERC-EH Bildu"
+  },
+  {
+   "slug": "jose-manuel-barreiro",
+   "nombre": "José Manuel Barreiro Fernández",
+   "conocido": "José Manuel Barreiro",
+   "provincia": "Lugo",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "dolores-castro-ochoa",
+   "nombre": "Dolores Castro Ochoa",
+   "provincia": "Lugo",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "juan-carlos-serrano-lopez",
+   "nombre": "Juan Carlos Serrano López",
+   "provincia": "Lugo",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "cesar-alejandro-mogo-zaro",
+   "nombre": "César Alejandro Mogo Zaro",
+   "provincia": "Lugo",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "pedro-rollan",
+   "nombre": "Pedro Rollán Ojeda",
+   "conocido": "Pedro Rollán",
+   "provincia": "Madrid",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-inmaculada-sanz-otero",
+   "nombre": "María Inmaculada Sanz Otero",
+   "provincia": "Madrid",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "carlos-garcia-adanero",
+   "nombre": "Carlos García Adanero",
+   "provincia": "Madrid",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "antonio-hernando-vera",
+   "nombre": "Antonio Hernando Vera",
+   "provincia": "Madrid",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "jose-francisco-salado-escano",
+   "nombre": "José Francisco Salado Escaño",
+   "provincia": "Málaga",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "margarita-del-carmen-del-cid-munoz",
+   "nombre": "Margarita del Carmen del Cid Muñoz",
+   "provincia": "Málaga",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "mario-cortes-carballo",
+   "nombre": "Mario Cortés Carballo",
+   "provincia": "Málaga",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "francisco-javier-garcia-leon",
+   "nombre": "Francisco Javier García León",
+   "provincia": "Málaga",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "sebastia-sagreras-ballester",
+   "nombre": "Sebastià Sagreras Ballester",
+   "provincia": "Mallorca",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-belen-bordils-girona",
+   "nombre": "María Belén Bordils Girona",
+   "provincia": "Mallorca",
+   "partido": "Vox",
+   "candidatura": "PP (como independiente de Vox)"
+  },
+  {
+   "slug": "catalina-cladera-crespi",
+   "nombre": "Catalina Cladera Crespí",
+   "provincia": "Mallorca",
+   "partido": "PSOE y aliados",
+   "candidatura": "Acord de Progrés per Mallorca"
+  },
+  {
+   "slug": "lucia-rubio-cruz",
+   "nombre": "Lucía Rubio Cruz",
+   "provincia": "Melilla",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "manuel-garcia-alonso",
+   "nombre": "Manuel García Alonso",
+   "provincia": "Melilla",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "ramon-sintes-villalonga",
+   "nombre": "Ramón Sintes Villalonga",
+   "provincia": "Menorca",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "francisco-martin-bernabe-perez",
+   "nombre": "Francisco Martín Bernabé Pérez",
+   "provincia": "Murcia",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-hernandez-benitez",
+   "nombre": "María Hernández Benítez",
+   "provincia": "Murcia",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "antonio-luengo-zapata",
+   "nombre": "Antonio Luengo Zapata",
+   "provincia": "Murcia",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "irene-jodar-perez",
+   "nombre": "Irene Jódar Pérez",
+   "provincia": "Murcia",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "ane-maria-sanchez-jimenez",
+   "nombre": "Ane María Sánchez Jiménez",
+   "provincia": "Navarra",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "jose-javier-esparza-abaurrea",
+   "nombre": "José Javier Esparza Abaurrea",
+   "provincia": "Navarra",
+   "partido": "UPN-PP",
+   "candidatura": "UPN-PP"
+  },
+  {
+   "slug": "maria-isabel-garcia-malo",
+   "nombre": "María Isabel García Malo",
+   "provincia": "Navarra",
+   "partido": "UPN-PP",
+   "candidatura": "UPN-PP"
+  },
+  {
+   "slug": "antonio-angel-moleon-segura",
+   "nombre": "Antonio Ángel Moleón Segura",
+   "provincia": "Navarra",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "miguel-angel-santalices-vieira",
+   "nombre": "Miguel Ángel Santalices Vieira",
+   "provincia": "Ourense",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "rosa-maria-sanchez-gandara",
+   "nombre": "Rosa María Sánchez Gándara",
+   "provincia": "Ourense",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "jose-antonio-cerdeira-perez",
+   "nombre": "José Antonio Cerdeira Pérez",
+   "provincia": "Ourense",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-fernandez-ojea",
+   "nombre": "María Fernández Ojea",
+   "provincia": "Ourense",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "roberto-martin-casado",
+   "nombre": "Roberto Martín Casado",
+   "provincia": "Palencia",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "cristina-sandino-vallejo",
+   "nombre": "Cristina Sandino Vallejo",
+   "provincia": "Palencia",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "jorge-domingo-martinez-antolin",
+   "nombre": "Jorge Domingo Martínez Antolín",
+   "provincia": "Palencia",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "rosa-maria-aldea-gomez",
+   "nombre": "Rosa María Aldea Gómez",
+   "provincia": "Palencia",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "nidia-maria-arevalo-gomez",
+   "nombre": "Nidia María Arévalo Gómez",
+   "provincia": "Pontevedra",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "jose-crespo-iglesias",
+   "nombre": "José Crespo Iglesias",
+   "provincia": "Pontevedra",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "monica-dominguez-estevez",
+   "nombre": "Mónica Domínguez Estévez",
+   "provincia": "Pontevedra",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "carmela-silva",
+   "nombre": "María del Carmen Silva Rego",
+   "conocido": "Carmela Silva",
+   "provincia": "Pontevedra",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "bienvenido-de-arriba-sanchez",
+   "nombre": "Bienvenido de Arriba Sánchez",
+   "provincia": "Salamanca",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "marta-labrador-gutierrez",
+   "nombre": "Marta Labrador Gutiérrez",
+   "provincia": "Salamanca",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "pedro-samuel-martin-garcia",
+   "nombre": "Pedro Samuel Martín García",
+   "provincia": "Salamanca",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "carlos-fernandez-chanca",
+   "nombre": "Carlos Fernández Chanca",
+   "provincia": "Salamanca",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "juan-jose-sanz-vitorio",
+   "nombre": "Juan José Sanz Vitorio",
+   "provincia": "Segovia",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-angeles-garcia-herrero",
+   "nombre": "María Ángeles García Herrero",
+   "provincia": "Segovia",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "jose-maria-bravo-gozalo",
+   "nombre": "José María Bravo Gozalo",
+   "provincia": "Segovia",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-del-lirio-martin-garcia",
+   "nombre": "María del Lirio Martín García",
+   "provincia": "Segovia",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "juan-manuel-avila-gutierrez",
+   "nombre": "Juan Manuel Ávila Gutiérrez",
+   "provincia": "Sevilla",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-teresa-astolfi-gonzalez-mogena",
+   "nombre": "María Teresa Astolfi González-Mogena",
+   "provincia": "Sevilla",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "rosario-andujar-torrejon",
+   "nombre": "Rosario Andújar Torrejón",
+   "provincia": "Sevilla",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "antonio-gutierrez-limones",
+   "nombre": "Antonio Gutiérrez Limones",
+   "provincia": "Sevilla",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "benito-serrano-mata",
+   "nombre": "Benito Serrano Mata",
+   "provincia": "Soria",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-yolanda-de-gregorio-pachon",
+   "nombre": "María Yolanda de Gregorio Pachón",
+   "provincia": "Soria",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "javier-jimenez-santamaria",
+   "nombre": "Javier Jiménez Santamaría",
+   "provincia": "Soria",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "ana-alegre-martinez",
+   "nombre": "Ana Alegre Martínez",
+   "provincia": "Soria",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "manel-de-la-vega-carrera",
+   "nombre": "Manel de la Vega Carrera",
+   "provincia": "Tarragona",
+   "partido": "PSOE",
+   "candidatura": "PSC"
+  },
+  {
+   "slug": "montse-garcia-biosca",
+   "nombre": "Montse García Biosca",
+   "provincia": "Tarragona",
+   "partido": "PSOE",
+   "candidatura": "PSC"
+  },
+  {
+   "slug": "xavier-lorenzo-torres",
+   "nombre": "Xavier Lorenzo Torres",
+   "provincia": "Tarragona",
+   "partido": "PSOE",
+   "candidatura": "PSC"
+  },
+  {
+   "slug": "noemi-llaurado-sans",
+   "nombre": "Noemí Llauradó Sans",
+   "provincia": "Tarragona",
+   "partido": "ERC y EH Bildu",
+   "candidatura": "ERC-EH Bildu"
+  },
+  {
+   "slug": "maria-ines-vera-goya",
+   "nombre": "María Inés Vera Goya",
+   "provincia": "Tenerife",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "francisco-jose-garcia-paramio",
+   "nombre": "Francisco José García Paramio",
+   "provincia": "Tenerife",
+   "partido": "Vox",
+   "candidatura": "PP (como independiente de Vox)"
+  },
+  {
+   "slug": "pedro-martin-dominguez",
+   "nombre": "Pedro Martín Domínguez",
+   "provincia": "Tenerife",
+   "partido": "PSOE",
+   "candidatura": "PSOE"
+  },
+  {
+   "slug": "emma-buj-sanchez",
+   "nombre": "Emma Buj Sánchez",
+   "provincia": "Teruel",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "carlos-bone-amela",
+   "nombre": "Carlos Boné Amela",
+   "provincia": "Teruel",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "celia-durban-solaz",
+   "nombre": "Celia Durbán Solaz",
+   "provincia": "Teruel",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-jose-villalba-chavarria",
+   "nombre": "María José Villalba Chavarría",
+   "provincia": "Teruel",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "agustin-conde-bajen",
+   "nombre": "Agustín Conde Bajén",
+   "provincia": "Toledo",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "maria-pilar-alia-aguado",
+   "nombre": "María Pilar Alía Aguado",
+   "provincia": "Toledo",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "vicente-tirado-ochoa",
+   "nombre": "Vicente Tirado Ochoa",
+   "provincia": "Toledo",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "jose-manuel-tofino-perez",
+   "nombre": "José Manuel Tofiño Pérez",
+   "provincia": "Toledo",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "susana-camarero-benitez",
+   "nombre": "Susana Camarero Benítez",
+   "provincia": "Valencia",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "jose-luis-aguirre-larrauri",
+   "nombre": "José Luis Aguirre Larrauri",
+   "provincia": "Valencia",
+   "partido": "Vox",
+   "candidatura": "PP (como independiente de Vox)"
+  },
+  {
+   "slug": "rut-sanchez-ferriz",
+   "nombre": "Rut Sánchez Férriz",
+   "provincia": "Valencia",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "juan-antonio-sagredo-marco",
+   "nombre": "Juan Antonio Sagredo Marco",
+   "provincia": "Valencia",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "maria-mercedes-cantalapiedra-alvarez",
+   "nombre": "María Mercedes Cantalapiedra Álvarez",
+   "provincia": "Valladolid",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "jesus-julio-carnero-garcia",
+   "nombre": "Jesús Julio Carnero García",
+   "provincia": "Valladolid",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "jose-angel-alonso-perez",
+   "nombre": "José Ángel Alonso Pérez",
+   "provincia": "Valladolid",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "sara-maria-galvan-lobato",
+   "nombre": "Sara María Galván Lobato",
+   "provincia": "Valladolid",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "jose-maria-barrios-tejero",
+   "nombre": "José María Barrios Tejero",
+   "provincia": "Zamora",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "elvira-velasco-morillo",
+   "nombre": "Elvira Velasco Morillo",
+   "provincia": "Zamora",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "oscar-ramajo-prada",
+   "nombre": "Óscar Ramajo Prada",
+   "provincia": "Zamora",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "jose-fernandez-blanco",
+   "nombre": "José Fernández Blanco",
+   "provincia": "Zamora",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "maria-elena-bondia-pinos",
+   "nombre": "María Elena Bondía Pinós",
+   "provincia": "Zaragoza",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "luis-maria-beamonte-mesa",
+   "nombre": "Luis María Beamonte Mesa",
+   "provincia": "Zaragoza",
+   "partido": "PP",
+   "candidatura": "PP"
+  },
+  {
+   "slug": "miguel-dalmau-blanco",
+   "nombre": "Miguel Dalmau Blanco",
+   "provincia": "Zaragoza",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "ruth-pina-jimenez",
+   "nombre": "Ruth Pina Jiménez",
+   "provincia": "Zaragoza",
+   "partido": "PSOE y aliados",
+   "candidatura": "Senado de Progreso"
+  },
+  {
+   "slug": "jesus-ramon-aguirre-munoz",
+   "nombre": "Jesús Ramón Aguirre Muñoz",
+   "provincia": "Andalucía",
+   "partido": "PP",
+   "designadoPor": "Parlamento de Andalucía"
+  },
+  {
+   "slug": "javier-arenas",
+   "nombre": "Francisco Javier Arenas Bocanegra",
+   "conocido": "Javier Arenas",
+   "provincia": "Andalucía",
+   "partido": "PP",
+   "designadoPor": "Parlamento de Andalucía"
+  },
+  {
+   "slug": "susana-diaz",
+   "nombre": "Susana Díaz Pacheco",
+   "conocido": "Susana Díaz",
+   "provincia": "Andalucía",
+   "partido": "PSOE",
+   "designadoPor": "Parlamento de Andalucía"
+  },
+  {
+   "slug": "juan-espadas",
+   "nombre": "Juan Espadas Cejas",
+   "conocido": "Juan Espadas",
+   "provincia": "Andalucía",
+   "partido": "PSOE",
+   "designadoPor": "Parlamento de Andalucía"
+  },
+  {
+   "slug": "maria-jesus-montero",
+   "nombre": "María Jesús Montero Cuadrado",
+   "conocido": "María Jesús Montero",
+   "provincia": "Andalucía",
+   "partido": "PSOE",
+   "designadoPor": "Parlamento de Andalucía"
+  },
+  {
+   "slug": "francisco-javier-oblare-torres",
+   "nombre": "Francisco Javier Oblaré Torres",
+   "provincia": "Andalucía",
+   "partido": "PP",
+   "designadoPor": "Parlamento de Andalucía"
+  },
+  {
+   "slug": "maria-auxiliadora-pastor-perez-angulo",
+   "nombre": "María Auxiliadora Pastor Pérez-Angulo",
+   "provincia": "Andalucía",
+   "partido": "Vox",
+   "designadoPor": "Parlamento de Andalucía"
+  },
+  {
+   "slug": "virginia-perez-galindo",
+   "nombre": "Virginia Pérez Galindo",
+   "provincia": "Andalucía",
+   "partido": "PP",
+   "designadoPor": "Parlamento de Andalucía"
+  },
+  {
+   "slug": "alvaro-zancajo-fenoll",
+   "nombre": "Álvaro Zancajo Fenoll",
+   "provincia": "Andalucía",
+   "partido": "Vox",
+   "designadoPor": "Parlamento de Andalucía"
+  },
+  {
+   "slug": "javier-valentin-alonso-coronel",
+   "nombre": "Javier Valentín Alonso Coronel",
+   "provincia": "Aragón",
+   "partido": "Vox",
+   "designadoPor": "Cortes de Aragón"
+  },
+  {
+   "slug": "rafael-guia-marques",
+   "nombre": "Rafael Guía Marqués",
+   "provincia": "Aragón",
+   "partido": "PSOE",
+   "designadoPor": "Cortes de Aragón"
+  },
+  {
+   "slug": "maria-jesus-alvarez-gonzalez",
+   "nombre": "María Jesús Álvarez González",
+   "provincia": "Asturias",
+   "partido": "PSOE",
+   "designadoPor": "Junta General del Principado de Asturias"
+  },
+  {
+   "slug": "jose-manuel-rodriguez-gonzalez",
+   "nombre": "José Manuel Rodríguez González",
+   "provincia": "Asturias",
+   "partido": "PP",
+   "designadoPor": "Junta General del Principado de Asturias"
+  },
+  {
+   "slug": "pedro-san-gines",
+   "nombre": "Pedro Manuel Sanginés Gutiérrez",
+   "conocido": "Pedro San Ginés",
+   "provincia": "Canarias",
+   "partido": "CC",
+   "designadoPor": "Parlamento de Canarias"
+  },
+  {
+   "slug": "angel-victor-torres",
+   "nombre": "Ángel Víctor Torres Pérez",
+   "conocido": "Ángel Víctor Torres",
+   "provincia": "Canarias",
+   "partido": "PSOE",
+   "designadoPor": "Parlamento de Canarias"
+  },
+  {
+   "slug": "rosa-faustina-viera-fernandez",
+   "nombre": "Rosa Faustina Viera Fernández",
+   "provincia": "Canarias",
+   "partido": "PP",
+   "designadoPor": "Parlamento de Canarias"
+  },
+  {
+   "slug": "inigo-fernandez-garcia",
+   "nombre": "Íñigo Fernández García",
+   "provincia": "Cantabria",
+   "partido": "PP",
+   "designadoPor": "Parlamento de Cantabria"
+  },
+  {
+   "slug": "juan-ramon-amores-garcia",
+   "nombre": "Juan Ramón Amores García",
+   "provincia": "Castilla-La Mancha",
+   "partido": "PSOE",
+   "designadoPor": "Cortes de Castilla-La Mancha"
+  },
+  {
+   "slug": "miguel-angel-de-la-rosa-martin",
+   "nombre": "Miguel Ángel de la Rosa Martín",
+   "provincia": "Castilla-La Mancha",
+   "partido": "PP",
+   "designadoPor": "Cortes de Castilla-La Mancha"
+  },
+  {
+   "slug": "maria-del-pilar-zamora-bastante",
+   "nombre": "María del Pilar Zamora Bastante",
+   "provincia": "Castilla-La Mancha",
+   "partido": "PSOE",
+   "designadoPor": "Cortes de Castilla-La Mancha"
+  },
+  {
+   "slug": "francisco-javier-iglesias-garcia",
+   "nombre": "Francisco Javier Iglesias García",
+   "provincia": "Castilla y León",
+   "partido": "PP",
+   "designadoPor": "Cortes de Castilla y León"
+  },
+  {
+   "slug": "javier-maroto",
+   "nombre": "Javier Ignacio Maroto Aranzábal",
+   "conocido": "Javier Maroto",
+   "provincia": "Castilla y León",
+   "partido": "PP",
+   "designadoPor": "Cortes de Castilla y León"
+  },
+  {
+   "slug": "clara-maria-martin-garcia",
+   "nombre": "Clara María Martín García",
+   "provincia": "Castilla y León",
+   "partido": "PSOE",
+   "designadoPor": "Cortes de Castilla y León"
+  },
+  {
+   "slug": "alfonso-garcia-rodriguez",
+   "nombre": "Alfonso García Rodríguez",
+   "provincia": "Cataluña",
+   "partido": "PSOE",
+   "designadoPor": "Parlament de Catalunya"
+  },
+  {
+   "slug": "abigail-garrido-tinta",
+   "nombre": "Abigail Garrido Tinta",
+   "provincia": "Cataluña",
+   "partido": "PSOE",
+   "designadoPor": "Parlament de Catalunya"
+  },
+  {
+   "slug": "daniel-serrano",
+   "nombre": "Daniel Serrano",
+   "provincia": "Cataluña",
+   "partido": "PP",
+   "designadoPor": "Parlament de Catalunya"
+  },
+  {
+   "slug": "maria-teresa-pallares-pique",
+   "nombre": "Maria Teresa Pallarès Piqué",
+   "provincia": "Cataluña",
+   "partido": "Junts",
+   "designadoPor": "Parlament de Catalunya"
+  },
+  {
+   "slug": "eduard-pujol-bonell",
+   "nombre": "Eduard Pujol Bonell",
+   "provincia": "Cataluña",
+   "partido": "Junts",
+   "designadoPor": "Parlament de Catalunya"
+  },
+  {
+   "slug": "josep-maria-reniu-vilamala",
+   "nombre": "Josep Maria Reniu Vilamala",
+   "provincia": "Cataluña",
+   "partido": "ERC",
+   "designadoPor": "Parlament de Catalunya"
+  },
+  {
+   "slug": "francesc-xavier-ten-costa",
+   "nombre": "Francesc Xavier Ten Costa",
+   "provincia": "Cataluña",
+   "partido": "Junts",
+   "designadoPor": "Parlament de Catalunya"
+  },
+  {
+   "slug": "julia-boada",
+   "nombre": "Júlia Boada",
+   "provincia": "Cataluña",
+   "partido": "Comuns",
+   "designadoPor": "Parlament de Catalunya"
+  },
+  {
+   "slug": "teresa-maria-belmonte-sanchez",
+   "nombre": "Teresa María Belmonte Sánchez",
+   "provincia": "Comunitat Valenciana",
+   "partido": "PP",
+   "designadoPor": "Corts Valencianes"
+  },
+  {
+   "slug": "rocio-briones-morales",
+   "nombre": "Rocío Briones Morales",
+   "provincia": "Comunitat Valenciana",
+   "partido": "PSOE",
+   "designadoPor": "Corts Valencianes"
+  },
+  {
+   "slug": "gerardo-camps-devesa",
+   "nombre": "Gerardo Camps Devesa",
+   "provincia": "Comunitat Valenciana",
+   "partido": "PP",
+   "designadoPor": "Corts Valencianes"
+  },
+  {
+   "slug": "fernando-carbonell-tatay",
+   "nombre": "Fernando Carbonell Tatay",
+   "provincia": "Comunitat Valenciana",
+   "partido": "Vox",
+   "designadoPor": "Corts Valencianes"
+  },
+  {
+   "slug": "enric-xavier-morera-catala",
+   "nombre": "Enric Xavier Morera Català",
+   "provincia": "Comunitat Valenciana",
+   "partido": "Compromís",
+   "designadoPor": "Corts Valencianes"
+  },
+  {
+   "slug": "manuel-borrego-rodriguez",
+   "nombre": "Manuel Borrego Rodríguez",
+   "provincia": "Extremadura",
+   "partido": "PSOE",
+   "designadoPor": "Asamblea de Extremadura"
+  },
+  {
+   "slug": "angel-pelayo-gordillo",
+   "nombre": "Ángel Pelayo Gordillo Moreno",
+   "conocido": "Ángel Pelayo Gordillo",
+   "provincia": "Extremadura",
+   "partido": "Vox",
+   "designadoPor": "Asamblea de Extremadura"
+  },
+  {
+   "slug": "jose-manuel-baltar-blanco",
+   "nombre": "José Manuel Baltar Blanco",
+   "provincia": "Galicia",
+   "partido": "PP",
+   "designadoPor": "Parlamento de Galicia"
+  },
+  {
+   "slug": "jose-manuel-balseiro",
+   "nombre": "José Manuel Balseiro",
+   "provincia": "Galicia",
+   "partido": "PP",
+   "designadoPor": "Parlamento de Galicia"
+  },
+  {
+   "slug": "bieito-lobeira",
+   "nombre": "Bieito Lobeira",
+   "provincia": "Galicia",
+   "partido": "BNG",
+   "designadoPor": "Parlamento de Galicia"
+  },
+  {
+   "slug": "jose-francisco-hila-vargas",
+   "nombre": "José Francisco Hila Vargas",
+   "provincia": "Illes Balears",
+   "partido": "PSOE",
+   "designadoPor": "Parlament de les Illes Balears"
+  },
+  {
+   "slug": "miguel-angel-jerez-juan",
+   "nombre": "Miguel Ángel Jerez Juan",
+   "provincia": "Illes Balears",
+   "partido": "PP",
+   "designadoPor": "Parlament de les Illes Balears"
+  },
+  {
+   "slug": "mar-cotelo-balmaseda",
+   "nombre": "Mar Cotelo Balmaseda",
+   "provincia": "La Rioja",
+   "partido": "PP",
+   "designadoPor": "Parlamento de La Rioja"
+  },
+  {
+   "slug": "maria-mar-blanco-garrido",
+   "nombre": "María Mar Blanco Garrido",
+   "provincia": "Comunidad de Madrid",
+   "partido": "PP",
+   "designadoPor": "Asamblea de Madrid"
+  },
+  {
+   "slug": "miriam-bravo-sanchez",
+   "nombre": "Miriam Bravo Sánchez",
+   "provincia": "Comunidad de Madrid",
+   "partido": "PP",
+   "designadoPor": "Asamblea de Madrid"
+  },
+  {
+   "slug": "carla-delgado-gomez",
+   "nombre": "Carla Delgado Gómez",
+   "provincia": "Comunidad de Madrid",
+   "partido": "Más Madrid",
+   "designadoPor": "Asamblea de Madrid"
+  },
+  {
+   "slug": "maria-yolanda-ibarrola-de-la-fuente",
+   "nombre": "María Yolanda Ibarrola de la Fuente",
+   "provincia": "Comunidad de Madrid",
+   "partido": "PP",
+   "designadoPor": "Asamblea de Madrid"
+  },
+  {
+   "slug": "juan-lobato-gandarias",
+   "nombre": "Juan Lobato Gandarias",
+   "provincia": "Comunidad de Madrid",
+   "partido": "PSOE",
+   "designadoPor": "Asamblea de Madrid"
+  },
+  {
+   "slug": "enrique-ruiz-escudero",
+   "nombre": "Enrique Ruiz Escudero",
+   "provincia": "Comunidad de Madrid",
+   "partido": "PP",
+   "designadoPor": "Asamblea de Madrid"
+  },
+  {
+   "slug": "alfonso-serrano",
+   "nombre": "Alfonso Carlos Serrano Sánchez-Capuchino",
+   "conocido": "Alfonso Serrano",
+   "provincia": "Comunidad de Madrid",
+   "partido": "PP",
+   "designadoPor": "Asamblea de Madrid"
+  },
+  {
+   "slug": "jose-ramon-diez-de-revenga-albacete",
+   "nombre": "José Ramón Díez de Revenga Albacete",
+   "provincia": "Región de Murcia",
+   "partido": "PP",
+   "designadoPor": "Asamblea Regional de Murcia"
+  },
+  {
+   "slug": "maria-dolores-flores-garcia",
+   "nombre": "María Dolores Flores García",
+   "provincia": "Región de Murcia",
+   "partido": "PSOE",
+   "designadoPor": "Asamblea Regional de Murcia"
+  },
+  {
+   "slug": "uxue-barkos",
+   "nombre": "Miren Uxue Barcos Berruezo",
+   "conocido": "Uxue Barkos",
+   "provincia": "Comunidad Foral de Navarra",
+   "partido": "Geroa Bai",
+   "designadoPor": "Parlamento de Navarra"
+  },
+  {
+   "slug": "beatriz-artolazabal-albeniz",
+   "nombre": "Beatriz Artolazabal Albeniz",
+   "provincia": "País Vasco",
+   "partido": "PNV",
+   "designadoPor": "Parlamento Vasco"
+  },
+  {
+   "slug": "alfonso-gil-invernon",
+   "nombre": "Alfonso Gil Invernón",
+   "provincia": "País Vasco",
+   "partido": "PSOE",
+   "designadoPor": "Parlamento Vasco"
+  }
+ ]
+}

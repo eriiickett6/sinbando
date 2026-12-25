@@ -3317,3 +3317,8 @@ body { overflow-x: clip; }
 .datos-diputado dd { margin: 0; font-weight: 600; }
 .votos-xv { list-style: none; margin: 0.8rem 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1.8rem; }
 .votos-xv b { font: 750 1.3rem var(--serif); }
+.compara-sueldos { list-style: none; margin: 0 0 1.2rem; padding: 0; display: grid; gap: 0.9rem; max-width: 52rem; }
+.compara-sueldos li { display: grid; grid-template-columns: 1fr auto; gap: 0.2rem 1rem; align-items: baseline; }
+.compara-sueldos b { font-variant-numeric: tabular-nums; }
+.compara-sueldos svg { grid-column: 1 / -1; width: 100%; height: 0.55rem; border-radius: 0.3rem; }
+.compara-sueldos small { grid-column: 1 / -1; color: var(--tinta-suave); }
