@@ -135,6 +135,10 @@ export function sueldoDe(d: Diputado) {
   const g = ministroDiputado(d.slug);
   return g ? sueldoMinistro(mesGobierno(g.rango), gastosDe(d.provincia)) : sueldoMensual(d.provincia, CARGOS[d.slug]?.clave);
 }
+// Mientras la Mesa no apruebe los grupos (plazo hasta el 4 de enero) se enseña el previsto
+export const FUENTE_GRUPOS = { titulo: "Diez grupos parlamentarios y un Mixto con dos formaciones (Demócrata, 23 de diciembre de 2026)", url: "https://www.democrata.es/politica/congreso-y-senado/resuelto-el-puzle-del-congreso-diez-grupos-parlamentarios-y-un-mixto-reducido-a-dos-formaciones/" };
+const GRUPO_PREVISTO: Record<string, string> = { PP: "Popular", PSOE: "Socialista", Vox: "Vox", ERC: "Republicano (ERC)", "Frente Amplio": "Frente Amplio", "EH Bildu": "EH Bildu", Junts: "Junts", PNV: "PNV y Coalición Canaria", CC: "PNV y Coalición Canaria", "Adelante Andalucía": "Adelante Andalucía-BNG", BNG: "Adelante Andalucía-BNG", Compromís: "Mixto" };
+export const grupoPrevisto = (d: Diputado) => (d.slug === "leticia-san-martin-rodriguez" ? "Mixto" : d.partido === "UPN-PP" ? undefined : GRUPO_PREVISTO[d.partido]);
 export const cargoVisible = (d: Diputado) => { const g = ministroDiputado(d.slug); return g ? `${g.cargo}, en funciones` : CARGOS[d.slug]?.titulo; };
 export const iniciales = (d: ConNombre) => {
   const p = nombreCorto(d).split(/\s+/).filter((x) => /^\p{Lu}/u.test(x));

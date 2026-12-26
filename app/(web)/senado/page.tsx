@@ -150,7 +150,7 @@ export default async function Senado({ searchParams }: { searchParams: Busqueda 
       <p className="nota-datos">
         {oficial
           ? `Composición según los datos abiertos del Senado, actualizada el ${fechaLarga(revisado)}.`
-          : `Lista de ${lista.length} senadores, revisada el ${fechaLarga(revisado)}. El Senado se constituyó con ${total}: faltan por identificar los relevos de Eva Redondo en las Corts Valencianes y de Idurre Bideguren en el Parlamento Vasco, que ahora ocupan un escaño elegido en las urnas.`}{" "}
+          : `Los ${total} senadores que constituyeron la Cámara, según el Senado y los parlamentos autonómicos. Lista revisada el ${fechaLarga(revisado)}.`}{" "}
         ¿Ves un error? <Link href="/rectificar">Dínoslo</Link>.
       </p>
       <JsonLd datos={migas([["Portada", "/"], ["Senadores", "/senado"]])} />

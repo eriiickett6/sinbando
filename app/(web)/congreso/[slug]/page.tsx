@@ -7,7 +7,7 @@ import { BarraVoto } from "@/components/Graficos";
 import { JsonLd, migas } from "@/components/JsonLd";
 import { FUENTES_GOBIERNO, ministroDiputado } from "@/lib/data/gobierno-central";
 import { PARTIDOS } from "@/lib/data/partidos";
-import { CARGOS, cargoVisible, clavePartido, diputado, diputados, FUENTE_ELECTOS, FUENTE_RENUNCIA, nombreCorto, PARTIDOS_XVI, sueldoDe } from "@/lib/diputados";
+import { CARGOS, cargoVisible, clavePartido, diputado, diputados, FUENTE_ELECTOS, FUENTE_GRUPOS, grupoPrevisto, FUENTE_RENUNCIA, nombreCorto, PARTIDOS_XVI, sueldoDe } from "@/lib/diputados";
 import { fechaLarga } from "@/lib/formato";
 import { SITE } from "@/lib/site";
 import { anualSinCargo, euros, eurosRedondos, FUENTES_SUELDO, sueldoMensual } from "@/lib/sueldos";
@@ -35,7 +35,7 @@ export default async function FichaDiputado({ params }: { params: Params }) {
   const vecinos = lista.filter((x) => x.provincia === d.provincia && x.slug !== d.slug);
   const xv = d.xv;
   const totalXV = xv ? xv.si + xv.no + xv.abst + xv.novota : 0;
-  const fuentes = [...FUENTES_SUELDO, FUENTE_ELECTOS, ...(ministro ? FUENTES_GOBIERNO : []), ...(cargo ? [cargo.fuente] : []), ...(d.sustituyeA && FUENTE_RENUNCIA[d.slug] ? [FUENTE_RENUNCIA[d.slug]] : [])];
+  const fuentes = [...FUENTES_SUELDO, FUENTE_ELECTOS, ...(ministro ? FUENTES_GOBIERNO : []), ...(!d.grupo && grupoPrevisto(d) ? [FUENTE_GRUPOS] : []), ...(cargo ? [cargo.fuente] : []), ...(d.sustituyeA && FUENTE_RENUNCIA[d.slug] ? [FUENTE_RENUNCIA[d.slug]] : [])];
   const num = (n: number) => n.toLocaleString("es-ES", { useGrouping: "always" as never });
 
   return (
@@ -77,7 +77,7 @@ export default async function FichaDiputado({ params }: { params: Params }) {
             <div><dt>Partido</dt><dd>{PARTIDOS.some((p) => p.slug === clave) ? <Link href={`/partidos/${clave}`}>{PARTIDOS_XVI[d.partido]?.nombre ?? d.partido}</Link> : (PARTIDOS_XVI[d.partido]?.nombre ?? d.partido)}</dd></div>
             <div><dt>Candidatura</dt><dd>{d.candidatura}{d.puesto ? `, número ${d.puesto} de la lista` : ""}</dd></div>
             <div><dt>Circunscripción</dt><dd>{d.provincia}</dd></div>
-            {d.grupo && <div><dt>Grupo</dt><dd>{d.grupo}</dd></div>}
+            {d.grupo ? <div><dt>Grupo</dt><dd>{d.grupo}</dd></div> : grupoPrevisto(d) && <div><dt>Grupo previsto</dt><dd>{grupoPrevisto(d)}</dd></div>}
             {d.sustituyeA && <div><dt>Entra en lugar de</dt><dd>{d.sustituyeA}, que renunció al escaño</dd></div>}
             <div><dt>Legislatura anterior</dt><dd>{xv ? "Votó en el Congreso en la XV Legislatura" : "No votó en el Congreso en la XV Legislatura"}</dd></div>
           </dl>

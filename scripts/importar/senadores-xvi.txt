@@ -1,4 +1,4 @@
-# Senadores de la XVI. Electos: https://pactometro.es/29n/ (resultados del Ministerio del Interior). Designados: senado.es a 22 de diciembre de 2026, más los relevos de Cataluña, Galicia y Canarias.
+# Senadores de la XVI. Electos: https://pactometro.es/29n/ (resultados del Ministerio del Interior). Designados: senado.es a 22 de diciembre de 2026, más los relevos de Cataluña, Galicia, Canarias, Comunitat Valenciana y País Vasco.
 # lugar | nombre (como se le conoce) = partido; ...
 A Coruña | José Manuel Rey Varela=PP; Marta González Vázquez=PP; Adrián Pardo López=PP; Gumersindo Guinarte Cabada=SDP
 Alicante | Eva Ortiz Vilella=PP; Agustín Almodóbar Barceló=PP; María Francisca Sempere Ripoll=PP; Inmaculada Orozco Ripoll=SDP
@@ -68,7 +68,7 @@ Zaragoza | María Elena Bondía Pinós=PP; Luis María Beamonte Mesa=PP; Miguel 
 * Cortes de Castilla-La Mancha | Juan Ramón Amores García=PSOE; Miguel Ángel de la Rosa Martín=PP; María del Pilar Zamora Bastante=PSOE
 * Cortes de Castilla y León | Francisco Javier Iglesias García=PP; Javier Ignacio Maroto Aranzábal (Javier Maroto)=PP; Clara María Martín García=PSOE
 * Parlament de Catalunya | Alfonso García Rodríguez=PSC; Abigail Garrido Tinta=PSC; Daniel Serrano=PP; Maria Teresa Pallarès Piqué=Junts; Eduard Pujol Bonell=Junts; Josep Maria Reniu Vilamala=ERC; Francesc Xavier Ten Costa=Junts; Júlia Boada=Comuns
-* Corts Valencianes | Teresa María Belmonte Sánchez=PP; Rocío Briones Morales=PSOE; Gerardo Camps Devesa=PP; Fernando Carbonell Tatay=Vox; Enric Xavier Morera Català=Compromís
+* Corts Valencianes | Teresa María Belmonte Sánchez=PP; Alfred Boix=PSOE; Rocío Briones Morales=PSOE; Gerardo Camps Devesa=PP; Fernando Carbonell Tatay=Vox; Enric Xavier Morera Català=Compromís
 * Asamblea de Extremadura | Manuel Borrego Rodríguez=PSOE; Ángel Pelayo Gordillo Moreno (Ángel Pelayo Gordillo)=Vox
 * Parlamento de Galicia | José Manuel Baltar Blanco=PP; José Manuel Balseiro=PP; Bieito Lobeira=BNG
 * Parlament de les Illes Balears | José Francisco Hila Vargas=PSOE; Miguel Ángel Jerez Juan=PP
@@ -76,4 +76,4 @@ Zaragoza | María Elena Bondía Pinós=PP; Luis María Beamonte Mesa=PP; Miguel 
 * Asamblea de Madrid | María Mar Blanco Garrido=PP; Miriam Bravo Sánchez=PP; Carla Delgado Gómez=Más Madrid; María Yolanda Ibarrola de la Fuente=PP; Juan Lobato Gandarias=PSOE; Enrique Ruiz Escudero=PP; Alfonso Carlos Serrano Sánchez-Capuchino (Alfonso Serrano)=PP
 * Asamblea Regional de Murcia | José Ramón Díez de Revenga Albacete=PP; María Dolores Flores García=PSOE
 * Parlamento de Navarra | Miren Uxue Barcos Berruezo (Uxue Barkos)=Geroa Bai
-* Parlamento Vasco | Beatriz Artolazabal Albeniz=PNV; Alfonso Gil Invernón=PSOE
+* Parlamento Vasco | Jasone Agirre Garitaonandia=EH Bildu; Beatriz Artolazabal Albeniz=PNV; Alfonso Gil Invernón=PSOE

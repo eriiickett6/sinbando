@@ -1,32 +1,95 @@
 [
  {
-  "tipo": "oficial",
+  "tipo": "prensa",
   "estado": "publicada",
   "modelo": "claude-opus-5-6",
-  "slug": "2026-12-23-absuelto-ignacio-gonzalez-golf-canal",
-  "titulo": "La Audiencia Nacional absuelve a Ignacio González por el campo de golf del Canal de Isabel II",
-  "entradilla": "El tribunal absuelve también a los otros cuatro acusados: cree que las pruebas dejan dudas y no certezas.",
+  "slug": "2026-12-26-pp-y-vox-sin-programa-cerrado",
+  "titulo": "PP y Vox siguen sin cerrar su programa a dos días de las consultas del rey",
+  "entradilla": "Vox garantiza sus votos para investir a Feijóo en enero, pero no dice si entrará en el Gobierno.",
   "parrafos": [
-   "La Audiencia Nacional ha absuelto al expresidente de la Comunidad de Madrid Ignacio González en la pieza 2 del caso Lezo, sobre dos contratos de 2006 ligados a un campo de golf en terrenos del Canal de Isabel II. La sentencia se conoció el 23 de diciembre.",
-   "La Fiscalía Anticorrupción pedía 5 años de cárcel por cohecho y la Comunidad de Madrid, 16 para González. Los magistrados no ven probado ningún soborno ni que él se beneficiara.",
-   "El tribunal sí describe maniobras para ocultar al Canal quién estaba detrás de una de las empresas, pero concluye que no se acreditó el delito del que se acusaba. La absolución se puede recurrir ante la Sala de Apelación de la Audiencia Nacional."
+   "Feijóo quería tener el acuerdo antes del 23 de diciembre. No ha sido posible, y los dos partidos dicen ahora que no hay un calendario fijo.",
+   "Santiago Abascal asegura que decidirán si entran en el Gobierno según la fuerza y el alcance del programa. Vox prevé anunciarlo en la primera quincena de enero. Feijóo prefiere una coalición.",
+   "Los puntos que más cuestan son la «remigración», la «prioridad nacional» y la política exterior. El rey recibe a los partidos el 28 y el 29 de diciembre."
   ],
   "partidos": [
-   "pp"
+   "pp",
+   "vox"
   ],
-  "creada": "2026-12-23T12:00:00Z",
-  "publicada": "2026-12-23T12:00:00Z",
+  "creada": "2026-12-26T10:00:00Z",
+  "publicada": "2026-12-26T10:00:00Z",
   "importancia": 5,
   "fuentes": [
    {
-    "medio": "CGPJ",
-    "titulo": "La Audiencia Nacional absuelve a los acusados por el campo de golf del Canal",
-    "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-absuelve-a-los-acusados-por-las-adjudicaciones-de-las-obras-de-un-campo-de-golf-en-terrenos-del-Canal-de-Isabel-II-en-Madrid"
+    "medio": "Infobae",
+    "titulo": "PP y Vox alargan los plazos para su pacto",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/26/pp-y-vox-alargan-los-plazos-para-su-pacto-programatico-mientras-abascal-mantiene-la-incognita-de-si-gobernara-con-feijoo/"
    },
    {
     "medio": "Estrella Digital",
-    "titulo": "La Audiencia Nacional absuelve a Ignacio González en el caso Lezo",
-    "url": "https://estrelladigital.es/espana/tribunales/audiencia-nacional-absuelve-ignacio-gonzalez-caso-lezo-campo-golf-canal-isabel-ii/20261224061500455629.html"
+    "titulo": "Abascal no aclara si Vox entrará en el Gobierno",
+    "url": "https://www.estrelladigital.es/espana/vox-entrara-gobierno-feijoo-abascal-coalicion-apoyo-externo/20261226121000455708.html"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-12-25-archivada-la-causa-contra-barrabes",
+  "titulo": "El juez archiva la causa contra el empresario Juan Carlos Barrabés",
+  "entradilla": "Estaba separada del caso de Begoña Gómez, que sigue pendiente de juicio con jurado.",
+  "parrafos": [
+   "El juez Carlos Valle, que sustituye a Juan Carlos Peinado, ha archivado la investigación a Juan Carlos Barrabés por tráfico de influencias y corrupción en los negocios. El auto es del 5 de noviembre, pero se ha conocido ahora.",
+   "El juez no ve motivos para seguir con un proceso penal por los contratos públicos de sus empresas. Si hubo irregularidades administrativas, dice, no le toca a un juzgado penal.",
+   "La Fiscalía Europea sigue investigando el uso de fondos europeos en esas adjudicaciones. La causa contra Begoña Gómez no cambia."
+  ],
+  "partidos": [
+   "psoe"
+  ],
+  "creada": "2026-12-25T10:00:00Z",
+  "publicada": "2026-12-25T10:00:00Z",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "El Español",
+    "titulo": "El juez archiva la causa contra Barrabés",
+    "url": "https://www.elespanol.com/espana/tribunales/20261225/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-anos-investigado/1003744507553_0.html"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-12-25-reacciones-mensaje-de-navidad-del-rey",
+  "titulo": "PP y PSOE respaldan el mensaje de Navidad del rey; ERC, BNG, PNV y Frente Amplio lo critican",
+  "entradilla": "Felipe VI pidió superar el enfrentamiento entre partidos a pocos días de las consultas.",
+  "parrafos": [
+   "Felipe VI dio su mensaje el 24 de diciembre desde el Palacio Real, por primera vez de pie y caminando. Pidió superar la división política.",
+   "Alberto Núñez Feijóo lo calificó de «lúcido y reconfortante». Juan Espadas, portavoz del PSOE en el Senado, también lo valoró bien.",
+   "ERC, BNG, PNV y Frente Amplio lo criticaron. EH Bildu decidió no valorarlo."
+  ],
+  "partidos": [
+   "pp",
+   "psoe",
+   "erc",
+   "bng",
+   "pnv",
+   "bildu"
+  ],
+  "creada": "2026-12-25T09:00:00Z",
+  "publicada": "2026-12-25T09:00:00Z",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "La Región",
+    "titulo": "Las reacciones al mensaje de Navidad",
+    "url": "https://www.laregion.es/espana/respaldo-pp-psoe-criticas-bng_1_20261225-4543306.html"
+   },
+   {
+    "medio": "Demócrata",
+    "titulo": "Todas las reacciones al discurso del rey",
+    "url": "https://www.democrata.es/politica/reacciones-discurso-rey-navidad-2026/"
    }
   ]
  },
@@ -67,33 +130,212 @@
  {
   "tipo": "prensa",
   "estado": "publicada",
-  "slug": "2026-12-15-condena-kitchen-fernandez-diaz",
-  "titulo": "La Audiencia Nacional condena a 12 años y 3 meses al exministro Fernández Díaz por la Operación Kitchen",
-  "entradilla": "El tribunal da por probado que la cúpula de Interior del Gobierno de Rajoy espió a Luis Bárcenas con fondos reservados. La sentencia se puede recurrir.",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-12-23-psoe-pide-prision-condenados-kitchen",
+  "titulo": "El PSOE pide prisión provisional para Fernández Díaz y otros cuatro condenados por Kitchen",
+  "entradilla": "La sentencia no es firme y los condenados han anunciado que la recurrirán.",
   "parrafos": [
-   "La Sección Cuarta de la Sala de lo Penal condenó el 15 de diciembre al exministro del Interior Jorge Fernández Díaz y a su número dos, el ex secretario de Estado de Seguridad Francisco Martínez, a 12 años y 3 meses de cárcel cada uno.",
-   "Los comisarios Eugenio Pino, José Manuel Villarejo y Andrés Gómez Gordo reciben 11 años y 11 meses, y el exchófer de Bárcenas, Sergio Ríos, algo más de 9 años. Los delitos son revelación de secretos, encubrimiento y malversación de 57.943 euros de fondos reservados.",
-   "El tribunal descarta la organización criminal y el resto de delitos que pedían las acusaciones, absuelve a cuatro mandos policiales y rechaza que el PP responda como partícipe a título lucrativo. Los condenados pueden recurrir."
+   "El PSOE, que ejerce la acusación, pidió el 23 de diciembre a la Audiencia Nacional que envíe ya a prisión al exministro Jorge Fernández Díaz, a Francisco Martínez, Eugenio Pino, José Manuel Villarejo y Andrés Gómez Gordo. Alega riesgo de fuga.",
+   "El tribunal tiene que decidirlo. Los condenados pueden recurrir ante la Sala de Apelación de la Audiencia Nacional y, después, ante el Supremo."
+  ],
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "creada": "2026-12-23T17:00:00Z",
+  "publicada": "2026-12-23T17:00:00Z",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Estrella Digital",
+    "titulo": "El PSOE pide prisión para Fernández Díaz y Villarejo",
+    "url": "https://www.estrelladigital.es/espana/tribunales/psoe-pide-prision-fernandez-diaz-villarejo-riesgo-fuga-kitchen-audiencia-nacional/20261223163600455596.html"
+   },
+   {
+    "medio": "El Progreso",
+    "titulo": "El PSOE pide el ingreso en prisión",
+    "url": "https://elprogreso.es/espana/psoe-pide-ingreso-provisional-prision-fernandez-diaz-otros-condenados-caso-kitchen/202612231337562022843.html"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-12-23-caso-montoro-se-queda-en-tarragona",
+  "titulo": "El caso Montoro se queda en Tarragona",
+  "entradilla": "La Audiencia rechaza llevar la causa a Madrid. El juez podrá citar a declarar al exministro.",
+  "parrafos": [
+   "La Audiencia de Tarragona ha rechazado las peticiones de las defensas y confirma que un juzgado de la ciudad seguirá con la investigación a Cristóbal Montoro y al despacho Equipo Económico.",
+   "El juez investiga si el despacho cobraba a empresas a cambio de cambios en las leyes. Montoro todavía no ha declarado y no hay juicio a la vista. Equipo Económico niega los hechos."
   ],
   "partidos": [
    "pp"
   ],
-  "creada": "2026-12-15T13:00:00Z",
-  "publicada": "2026-12-15T13:00:00Z",
+  "creada": "2026-12-23T13:00:00Z",
+  "publicada": "2026-12-23T13:00:00Z",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "elDiario.es",
+    "titulo": "El caso Montoro se queda en Tarragona",
+    "url": "https://www.eldiario.es/catalunya/audiencia-confirma-caso-montoro-queda-tarragona-rechaza-investigue-madrid_1_13735473.html"
+   },
+   {
+    "medio": "Infobae, con EFE",
+    "titulo": "Seguirá en manos de un juez de Tarragona",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/23/la-investigacion-del-caso-montoro-seguira-en-manos-de-un-juez-de-tarragona/"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-12-23-absuelto-ignacio-gonzalez-golf-canal",
+  "titulo": "La Audiencia Nacional absuelve a Ignacio González por el campo de golf del Canal de Isabel II",
+  "entradilla": "El tribunal absuelve también a los otros cuatro acusados: cree que las pruebas dejan dudas y no certezas.",
+  "parrafos": [
+   "La Audiencia Nacional ha absuelto al expresidente de la Comunidad de Madrid Ignacio González en la pieza 2 del caso Lezo, sobre dos contratos de 2006 ligados a un campo de golf en terrenos del Canal de Isabel II. La sentencia se conoció el 23 de diciembre.",
+   "La Fiscalía Anticorrupción pedía 5 años de cárcel por cohecho y la Comunidad de Madrid, 16 para González. Los magistrados no ven probado ningún soborno ni que él se beneficiara.",
+   "El tribunal sí describe maniobras para ocultar al Canal quién estaba detrás de una de las empresas, pero concluye que no se acreditó el delito del que se acusaba. La absolución se puede recurrir ante la Sala de Apelación de la Audiencia Nacional."
+  ],
+  "partidos": [
+   "pp"
+  ],
+  "creada": "2026-12-23T12:00:00Z",
+  "publicada": "2026-12-23T12:00:00Z",
   "importancia": 5,
   "fuentes": [
    {
-    "medio": "Moncloa.com",
-    "titulo": "La Audiencia Nacional condena a 12 años y 3 meses al exministro Fernández Díaz y a Martínez por la Operación Kitchen",
-    "url": "https://www.moncloa.com/2026/12/15/audiencia-nacional-condena-kitchen-fernandez-diaz-3487624"
+    "medio": "CGPJ",
+    "titulo": "La Audiencia Nacional absuelve a los acusados por el campo de golf del Canal",
+    "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-absuelve-a-los-acusados-por-las-adjudicaciones-de-las-obras-de-un-campo-de-golf-en-terrenos-del-Canal-de-Isabel-II-en-Madrid"
    },
    {
-    "medio": "El Constitucional",
-    "titulo": "El caso Kitchen ya tiene sentencia",
-    "url": "https://www.elconstitucional.es/es/nacional/tribunales/caso-kitchen-ya-tiene-sentencia-12-anos-3-meses-carcel-fernandez-diaz-francisco-martinez-cupula-interior-gobierno-rajoy_12357_102.html"
+    "medio": "Estrella Digital",
+    "titulo": "La Audiencia Nacional absuelve a Ignacio González en el caso Lezo",
+    "url": "https://estrelladigital.es/espana/tribunales/audiencia-nacional-absuelve-ignacio-gonzalez-caso-lezo-campo-golf-canal-isabel-ii/20261224061500455629.html"
    }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-12-22-diez-grupos-en-el-congreso",
+  "titulo": "El nuevo Congreso tendrá diez grupos parlamentarios",
+  "entradilla": "PNV y Coalición Canaria irán juntos, y Adelante Andalucía compartirá grupo con el BNG.",
+  "parrafos": [
+   "El nuevo Congreso tendrá un grupo más que el anterior. Serán PP, PSOE, Vox, ERC, Frente Amplio, EH Bildu, Junts, PNV con Coalición Canaria, Adelante Andalucía con BNG y el Mixto.",
+   "En el Mixto estarán Compromís y UPN. La Mesa del Congreso tiene que dar el visto bueno a todos."
   ],
-  "modelo": "claude-opus-5-5"
+  "partidos": [
+   "pnv",
+   "cc",
+   "bng",
+   "compromis",
+   "upn"
+  ],
+  "creada": "2026-12-22T10:00:00Z",
+  "publicada": "2026-12-22T10:00:00Z",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "Demócrata",
+    "titulo": "Diez grupos parlamentarios y un Mixto reducido",
+    "url": "https://www.democrata.es/politica/congreso-y-senado/resuelto-el-puzle-del-congreso-diez-grupos-parlamentarios-y-un-mixto-reducido-a-dos-formaciones/"
+   },
+   {
+    "medio": "Infobae, con EFE",
+    "titulo": "El nuevo Congreso tendrá diez grupos",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/22/el-nuevo-congreso-tendra-diez-grupos-parlamentarios-uno-mas-que-la-pasada-legislatura-e-igualando-el-record-de-2019/"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-12-21-supremo-decidira-sobre-melilla-antes-de-reyes",
+  "titulo": "El Supremo decidirá antes de Reyes si anula las elecciones en Melilla",
+  "entradilla": "Vox pide repetirlas. La Junta Electoral Central ya rechazó sus quejas y las del PP.",
+  "parrafos": [
+   "Vox recurrió el 15 de diciembre el resultado del 29 de noviembre en Melilla, donde el PSOE ganó el escaño del Congreso. Pide que se vuelva a votar.",
+   "La Junta Electoral Central había rechazado por unanimidad los recursos de PP y Vox el 11 de diciembre. Ni el PP ni el PSOE se han personado en el Supremo."
+  ],
+  "partidos": [
+   "vox",
+   "pp",
+   "psoe"
+  ],
+  "creada": "2026-12-21T10:00:00Z",
+  "publicada": "2026-12-21T10:00:00Z",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "El Debate",
+    "titulo": "El Supremo deberá resolver antes de Reyes",
+    "url": "https://www.eldebate.com/espana/20261221/supremo-da-cuatro-dias-fiscalia-debera-resolver-antes-reyes-anula-elecciones-melilla_493983.html"
+   },
+   {
+    "medio": "Infobae",
+    "titulo": "Vox lleva al Supremo las elecciones en Melilla",
+    "url": "https://www.infobae.com/espana/2026/12/15/vox-lleva-al-tribunal-supremo-su-impugnacion-de-las-elecciones-en-melilla-tras-el-rechazo-de-la-junta-electoral-central/"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-12-20-psoe-sin-fecha-para-su-congreso",
+  "titulo": "El PSOE sigue sin fecha para elegir a su nuevo líder",
+  "entradilla": "La gestora quería fijarla antes de Navidad, pero no hay acuerdo interno.",
+  "parrafos": [
+   "La gestora que preside Francina Armengol quería poner fecha antes de Navidad al congreso que elegirá al sucesor de Pedro Sánchez.",
+   "Según The Objective, la mayoría de los líderes regionales prefiere esperar a que pasen las elecciones autonómicas y municipales de mayo."
+  ],
+  "partidos": [
+   "psoe"
+  ],
+  "creada": "2026-12-20T10:00:00Z",
+  "publicada": "2026-12-20T10:00:00Z",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "The Objective",
+    "titulo": "Armengol aplaza la decisión sobre las primarias",
+    "url": "https://theobjective.com/espana/politica/2026-12-20/guerra-psoe-armengol-primarias-sucesion-sanchez/"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-12-18-anticorrupcion-pide-penas-caso-azud",
+  "titulo": "Anticorrupción pide hasta 43 años de cárcel en el caso Azud",
+  "entradilla": "Hay acusados del PP y del PSPV. El juicio no tiene fecha.",
+  "parrafos": [
+   "La Fiscalía Anticorrupción pide 43 años de prisión para el abogado José María Corbín, cuñado de Rita Barberá, y 20 para Alfonso Grau, exvicealcalde de Valencia por el PP.",
+   "Para Rafael Rubio, exsubdelegado del Gobierno y antiguo portavoz socialista en el Ayuntamiento, pide 12 años. Para el empresario Jaime Febrer, 25.",
+   "Falta que se abra juicio oral. Todos mantienen la presunción de inocencia."
+  ],
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "creada": "2026-12-18T10:00:00Z",
+  "publicada": "2026-12-18T10:00:00Z",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Demócrata",
+    "titulo": "Anticorrupción pide 43 años para el cuñado de Barberá",
+    "url": "https://www.democrata.es/tribunales/caso-azud-anticorrupcion-cunado-rita-barbera-alfonso-grau/"
+   }
+  ]
  },
  {
   "tipo": "prensa",
@@ -122,6 +364,37 @@
     "medio": "Estrella Digital",
     "titulo": "La Audiencia de Madrid tumba el recurso de la asesora de Begoña Gómez",
     "url": "https://www.estrelladigital.es/espana/tribunales/audiencia-madrid-rechaza-recurso-asesora-begona-gomez-juicio-jurado/20261215171619455208.html"
+   }
+  ],
+  "modelo": "claude-opus-5-5"
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "slug": "2026-12-15-condena-kitchen-fernandez-diaz",
+  "titulo": "La Audiencia Nacional condena a 12 años y 3 meses al exministro Fernández Díaz por la Operación Kitchen",
+  "entradilla": "El tribunal da por probado que la cúpula de Interior del Gobierno de Rajoy espió a Luis Bárcenas con fondos reservados. La sentencia se puede recurrir.",
+  "parrafos": [
+   "La Sección Cuarta de la Sala de lo Penal condenó el 15 de diciembre al exministro del Interior Jorge Fernández Díaz y a su número dos, el ex secretario de Estado de Seguridad Francisco Martínez, a 12 años y 3 meses de cárcel cada uno.",
+   "Los comisarios Eugenio Pino, José Manuel Villarejo y Andrés Gómez Gordo reciben 11 años y 11 meses, y el exchófer de Bárcenas, Sergio Ríos, algo más de 9 años. Los delitos son revelación de secretos, encubrimiento y malversación de 57.943 euros de fondos reservados.",
+   "El tribunal descarta la organización criminal y el resto de delitos que pedían las acusaciones, absuelve a cuatro mandos policiales y rechaza que el PP responda como partícipe a título lucrativo. Los condenados pueden recurrir."
+  ],
+  "partidos": [
+   "pp"
+  ],
+  "creada": "2026-12-15T13:00:00Z",
+  "publicada": "2026-12-15T13:00:00Z",
+  "importancia": 5,
+  "fuentes": [
+   {
+    "medio": "Moncloa.com",
+    "titulo": "La Audiencia Nacional condena a 12 años y 3 meses al exministro Fernández Díaz y a Martínez por la Operación Kitchen",
+    "url": "https://www.moncloa.com/2026/12/15/audiencia-nacional-condena-kitchen-fernandez-diaz-3487624"
+   },
+   {
+    "medio": "El Constitucional",
+    "titulo": "El caso Kitchen ya tiene sentencia",
+    "url": "https://www.elconstitucional.es/es/nacional/tribunales/caso-kitchen-ya-tiene-sentencia-12-anos-3-meses-carcel-fernandez-diaz-francisco-martinez-cupula-interior-gobierno-rajoy_12357_102.html"
    }
   ],
   "modelo": "claude-opus-5-5"
@@ -202,35 +475,6 @@
   "modelo": "claude-opus-5-5"
  },
  {
-  "slug": "2026-12-05-el-voto-exterior-da-un-escano-mas-al-psoe-en-a-coruna",
-  "titulo": "El voto exterior da un escaño más al PSOE en A Coruña",
-  "entradilla": "Tras contar el voto de los residentes en el extranjero, el PSOE pasa de 116 a 117 diputados y el BNG baja de 3 a 2.",
-  "parrafos": [
-   "El último escaño de A Coruña, que la noche electoral fue para el BNG, pasa al PSOE después del recuento del voto exterior, según el escrutinio publicado el 5 de diciembre.",
-   "El reparto queda así: PP 132, PSOE 117, Vox 52, ERC 11, Frente Amplio 10, EH Bildu 7, Junts 5, Adelante Andalucía 4, Compromís 3, PNV 3, BNG 2, Coalición Canaria 2 y UPN-PP 2.",
-   "PP, Vox y UPN siguen sumando 186 diputados, por encima de la mayoría absoluta de 176. Falta la proclamación oficial de los electos."
-  ],
-  "partidos": [
-   "psoe",
-   "bng",
-   "pp",
-   "vox"
-  ],
-  "tipo": "prensa",
-  "estado": "publicada",
-  "creada": "2026-12-05T12:00:00Z",
-  "publicada": "2026-12-05T12:00:00Z",
-  "importancia": 3,
-  "fuentes": [
-   {
-    "medio": "Demócrata",
-    "titulo": "El nuevo resultado del 29N tras el voto CERA",
-    "url": "https://www.democrata.es/elecciones-generales-espana/nuevo-resultado-elecciones-29n-voto-cera/"
-   }
-  ],
-  "modelo": "claude-opus-5-5"
- },
- {
   "slug": "2026-12-05-francina-armengol-presidira-la-gestora-del-psoe",
   "titulo": "Francina Armengol presidirá la gestora del PSOE",
   "entradilla": "El Comité Federal aprobó por unanimidad una dirección provisional de 22 miembros tras la dimisión de Pedro Sánchez.",
@@ -256,6 +500,35 @@
     "medio": "Qué!",
     "titulo": "Sánchez dimite al frente del PSOE: una gestora pilotará el partido hasta mayo",
     "url": "https://www.que.es/2026/11/30/sanchez-dimite-psoe-gestora/"
+   }
+  ],
+  "modelo": "claude-opus-5-5"
+ },
+ {
+  "slug": "2026-12-05-el-voto-exterior-da-un-escano-mas-al-psoe-en-a-coruna",
+  "titulo": "El voto exterior da un escaño más al PSOE en A Coruña",
+  "entradilla": "Tras contar el voto de los residentes en el extranjero, el PSOE pasa de 116 a 117 diputados y el BNG baja de 3 a 2.",
+  "parrafos": [
+   "El último escaño de A Coruña, que la noche electoral fue para el BNG, pasa al PSOE después del recuento del voto exterior, según el escrutinio publicado el 5 de diciembre.",
+   "El reparto queda así: PP 132, PSOE 117, Vox 52, ERC 11, Frente Amplio 10, EH Bildu 7, Junts 5, Adelante Andalucía 4, Compromís 3, PNV 3, BNG 2, Coalición Canaria 2 y UPN-PP 2.",
+   "PP, Vox y UPN siguen sumando 186 diputados, por encima de la mayoría absoluta de 176. Falta la proclamación oficial de los electos."
+  ],
+  "partidos": [
+   "psoe",
+   "bng",
+   "pp",
+   "vox"
+  ],
+  "tipo": "prensa",
+  "estado": "publicada",
+  "creada": "2026-12-05T12:00:00Z",
+  "publicada": "2026-12-05T12:00:00Z",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "Demócrata",
+    "titulo": "El nuevo resultado del 29N tras el voto CERA",
+    "url": "https://www.democrata.es/elecciones-generales-espana/nuevo-resultado-elecciones-29n-voto-cera/"
    }
   ],
   "modelo": "claude-opus-5-5"

@@ -38,5 +38,5 @@ const electos = lista.filter((s) => !s.designadoPor);
 if (electos.length !== 209) throw new Error(`Hay ${electos.length} electos`);
 if (new Set(lista.map((s) => s.slug)).size !== lista.length) throw new Error("Hay direcciones repetidas");
 mkdirSync(CARPETA, { recursive: true });
-writeFileSync(path.join(CARPETA, "senadores-xvi.json"), JSON.stringify({ revisado: "2026-12-25", total: 267, senadores: lista }, null, 1) + "\n");
+writeFileSync(path.join(CARPETA, "senadores-xvi.json"), JSON.stringify({ revisado: "2026-12-26", total: 267, senadores: lista }, null, 1) + "\n");
 console.log(lista.length, "senadores:", electos.length, "elegidos y", lista.length - electos.length, "designados");

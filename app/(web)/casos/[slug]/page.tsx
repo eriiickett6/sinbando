@@ -163,7 +163,7 @@ export default async function FichaCaso({ params }: { params: Params }) {
 
           <section aria-labelledby="t-personas">
             <h2 id="t-personas">Personas y su situación</h2>
-            <div className="tabla-scroll">
+            {caso.personas.length === 0 ? <p>Por ahora no hay ninguna persona acusada ni imputada de la que se tenga constancia pública.</p> : <div className="tabla-scroll">
               <table>
                 <caption className="sr">Situación judicial de cada persona en el caso {caso.titulo}</caption>
                 <thead>
@@ -186,7 +186,7 @@ export default async function FichaCaso({ params }: { params: Params }) {
                   ))}
                 </tbody>
               </table>
-            </div>
+            </div>}
           </section>
 
           <section aria-labelledby="t-cronologia">

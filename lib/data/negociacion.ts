@@ -3,10 +3,10 @@
 export type Fuente = { titulo: string; url: string };
 
 export const NEGOCIACION = {
-  revisado: "2026-12-25",
+  revisado: "2026-12-26",
   escanos: { pp: 132, upn: 2, vox: 52, mayoria: 176 },
   resumen:
-    "El PP ganó las elecciones del 29 de noviembre y, con Vox y UPN, suma 186 de 350 diputados: más que la mayoría absoluta. Feijóo necesita a Vox para ser investido. Los dos partidos negocian primero un programa común y después decidirán si Vox entra en el Gobierno.",
+    "El PP ganó las elecciones del 29 de noviembre y, con Vox y UPN, suma 186 de 350 diputados: más que la mayoría absoluta. Feijóo necesita a Vox para ser investido. Vox ya ha garantizado sus votos. El programa común sigue sin cerrar y Vox no ha decidido si entrará en el Gobierno.",
 
   confirmado: [
     {
@@ -50,6 +50,16 @@ export const NEGOCIACION = {
       fuente: { titulo: "Vox intentará cerrar un acuerdo programático antes del 23 de diciembre (El Diario de Madrid)", url: "https://www.eldiariodemadrid.es/politica/vox-pp-acuerdo-programatico-antes-23-diciembre/20261208112633149027.html" },
     },
     {
+      fecha: "2026-12-11",
+      texto: "La Junta Electoral Central rechaza por unanimidad los recursos de PP y Vox sobre Melilla. El escaño sigue siendo del PSOE.",
+      fuente: { titulo: "La JEC rechaza los recursos sobre Melilla (Polling Forecast)", url: "https://www.pollingforecast.com/es/news/1462/la-jec-rechaza-los-recursos-del-pp-y-vox-sobre-melilla?lang=es" },
+    },
+    {
+      fecha: "2026-12-15",
+      texto: "Vox recurre al Tribunal Supremo y pide repetir las elecciones en Melilla. El PP no se ha sumado. El Supremo tiene que decidir antes de Reyes.",
+      fuente: { titulo: "El Supremo deberá resolver antes de Reyes (El Debate)", url: "https://www.eldebate.com/espana/20261221/supremo-da-cuatro-dias-fiscalia-debera-resolver-antes-reyes-anula-elecciones-melilla_493983.html" },
+    },
+    {
       fecha: "2026-12-23",
       texto: "Se constituyen las Cortes. Cayetana Álvarez de Toledo (PP) sale elegida presidenta del Congreso con 186 votos, los de PP, Vox y UPN. Francina Armengol (PSOE) recibe 157. Pepa Millán (Vox) ocupa la vicepresidencia primera. En el Senado repite Pedro Rollán (PP).",
       fuente: { titulo: "Álvarez de Toledo preside el Congreso tras pactar PP y Vox (La Noción)", url: "https://www.lanocion.es/espanya/20261223/cayetana-alvarez-de-toledo-preside-el-congreso-tra-a3z15.html" },
@@ -59,9 +69,18 @@ export const NEGOCIACION = {
       texto: "La Casa del Rey convoca la ronda de consultas para el 28 y el 29 de diciembre. Vox anuncia que apoyará la investidura de Feijóo, aunque todavía no hay acuerdo de programa cerrado.",
       fuente: { titulo: "Felipe VI convoca la ronda de consultas (elDiario.es)", url: "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html" },
     },
+    {
+      fecha: "2026-12-26",
+      texto: "Pasa el plazo que se había puesto Feijóo sin acuerdo de programa. Los dos partidos dicen que ya no hay calendario fijo. Abascal garantiza los votos de Vox para la investidura, pero no si su partido entrará en el Gobierno.",
+      fuente: { titulo: "PP y Vox alargan los plazos (Infobae, con agencias)", url: "https://www.infobae.com/espana/agencias/2026/12/26/pp-y-vox-alargan-los-plazos-para-su-pacto-programatico-mientras-abascal-mantiene-la-incognita-de-si-gobernara-con-feijoo/" },
+    },
   ],
 
   segunPrensa: [
+    {
+      texto: "Los puntos que más cuestan son tres: la «remigración», la «prioridad nacional» y la política exterior. El programa incluiría aprobar los Presupuestos cada año. Vox prevé decir en la primera quincena de enero si entra en el Gobierno.",
+      fuente: { titulo: "PP y Vox alargan los plazos (Infobae, con agencias)", url: "https://www.infobae.com/espana/agencias/2026/12/26/pp-y-vox-alargan-los-plazos-para-su-pacto-programatico-mientras-abascal-mantiene-la-incognita-de-si-gobernara-con-feijoo/" },
+    },
     {
       texto: "Los dos partidos ya han nombrado a sus equipos negociadores, aunque no se han hecho públicos los nombres. Abascal estaría dispuesto a votar a Feijóo incluso sin un acuerdo de coalición previo.",
       fuente: { titulo: "PP y Vox abren la negociación de investidura (Moncloa.com, citando a El Mundo)", url: "https://www.moncloa.com/2026/12/06/investidura-feijoo-vox-negociacion-abascal-3482056" },
@@ -83,13 +102,13 @@ export const NEGOCIACION = {
   posiciones: [
     {
       partido: "Vox",
-      texto: "Llega con tres reivindicaciones de su campaña: «prioridad nacional», «remigración» y desregulación. Insiste en cerrar primero el programa y después hablar de cargos.",
-      fuente: { titulo: "El Plural", url: "https://www.elplural.com/politica/espana/todo-sabe-negociacion-entre-pp-vox-calendario-ministerios-lineas-rojas_806436102" },
+      texto: "Llega con tres reivindicaciones de su campaña: «prioridad nacional», «remigración» y desregulación. Dice que decidirá si entra en el Gobierno según la fuerza y el alcance del programa.",
+      fuente: { titulo: "Infobae, con agencias", url: "https://www.infobae.com/espana/agencias/2026/12/26/pp-y-vox-alargan-los-plazos-para-su-pacto-programatico-mientras-abascal-mantiene-la-incognita-de-si-gobernara-con-feijoo/" },
     },
     {
       partido: "PP",
-      texto: "Defiende un Gobierno de coalición con Vox «con garantías» y quiere el acuerdo de programa antes del 23 de diciembre. Feijóo se ha comprometido a ser transparente con el acuerdo.",
-      fuente: { titulo: "Demócrata", url: "https://www.democrata.es/elecciones-generales-espana/pp-vox-quieren-cerrar-su-acuerdo-programatico-antes-23-diciembre-negociar-gobierno-coalicion/" },
+      texto: "Feijóo prefiere una coalición «bien acordada» porque cree que da estabilidad. Sobre inmigración, el PP habla de expulsar a extranjeros que cometan delitos. Liga la «prioridad nacional» al arraigo y a la ley actual.",
+      fuente: { titulo: "Infobae, con agencias", url: "https://www.infobae.com/espana/agencias/2026/12/26/pp-y-vox-alargan-los-plazos-para-su-pacto-programatico-mientras-abascal-mantiene-la-incognita-de-si-gobernara-con-feijoo/" },
     },
   ],
 
@@ -98,11 +117,13 @@ export const NEGOCIACION = {
     "Qué medidas concretas tendrá el programa común.",
     "Cuántos ministerios tendrá cada partido y quién los ocupará.",
     "La fecha del debate de investidura.",
+    "Qué decide el Supremo sobre las elecciones en Melilla.",
   ],
 
   calendario: [
-    { fecha: "2026-12-28", texto: "Primer día de la ronda de consultas del rey con los partidos." },
-    { fecha: "2026-12-29", texto: "Segundo día de consultas. Feijóo la cierra." },
+    { fecha: "2026-12-28", texto: "Primer día de consultas del rey: recibe a los partidos con menos diputados." },
+    { fecha: "2026-12-29", texto: "Segundo día de consultas: Vox, PSOE y PP." },
+    { fecha: "2027-01-05", texto: "El Supremo tiene que haber decidido sobre Melilla antes de Reyes." },
     { fecha: "2027-01", texto: "Investidura de Feijóo, que el PP sitúa en la semana del 11 de enero. No hay fecha oficial." },
   ],
 };

@@ -41,6 +41,8 @@ export const FUENTES_ORIGEN = {
 const RELEVO: Record<string, { titulo: string; url: string }> = {
   Canarias: { titulo: "El Parlamento canario designa a Torres (Infobae, con EFE)", url: "https://www.infobae.com/espana/agencias/2026/12/21/el-parlamento-canario-designa-a-torres-como-nuevo-senador-autonomico/" },
   Galicia: { titulo: "Galicia designa a Baltar, Balseiro y Lobeira (Demócrata)", url: "https://www.democrata.es/galicia/el-parlamento-de-galicia-designa-senadores-a-baltar-balseiro-y-lobeira-en-votacion-en-urna/" },
+  "Comunitat Valenciana": { titulo: "Les Corts designan a Alfred Boix (Demócrata)", url: "https://www.democrata.es/comunitat-valenciana/les-corts-designan-a-alfred-boix-senador-territorial-tras-la-renuncia-de-eva-redondo/" },
+  "País Vasco": { titulo: "Jasone Agirre, elegida senadora autonómica (Naiz)", url: "https://www.naiz.eus/info/noticia/20261217/jasone-agirre-de-eh-bildu-elegida-senadora-autonomica-por-el-parlamento-de-gasteiz" },
   Cataluña: { titulo: "Los 24 senadores catalanes (El Liberal)", url: "https://www.elliberal.cat/2026/12/18/quienes-son-y-a-que-partido-pertenecen-los-24-senadores-catalanes/" },
 };
 export function fuentesDe(s: SenadorXVI) {

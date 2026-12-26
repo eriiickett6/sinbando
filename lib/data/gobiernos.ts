@@ -6,19 +6,21 @@ export const GOBIERNO_CENTRAL = {
   familia: "psoe",
   formula: "Gobierno de coalición PSOE y Sumar, en funciones desde las elecciones generales del 29 de noviembre de 2026. Sánchez dimitió como líder del PSOE el 30 de noviembre; una gestora presidida por Francina Armengol dirige el partido.",
   siguiente:
-    "Las nuevas Cortes se constituyen el 23 de diciembre de 2026. Después, el rey abre la ronda de consultas y propone un candidato. PP y Vox negocian desde el 2 de diciembre un programa común para investir a Alberto Núñez Feijóo.",
+    "Las nuevas Cortes se constituyeron el 23 de diciembre de 2026. El rey recibe a los partidos el 28 y el 29 y después propone candidato. Vox ha garantizado sus votos para investir a Alberto Núñez Feijóo en enero, aunque el programa común no está cerrado.",
   fuentes: [
+    { titulo: "PP y Vox alargan los plazos (Infobae, con agencias)", url: "https://www.infobae.com/espana/agencias/2026/12/26/pp-y-vox-alargan-los-plazos-para-su-pacto-programatico-mientras-abascal-mantiene-la-incognita-de-si-gobernara-con-feijoo/" },
     { titulo: "Cuándo dejará Sánchez La Moncloa (Moncloa.com)", url: "https://www.moncloa.com/2026/12/02/sanchez-moncloa-gobierno-3478196/" },
     { titulo: "Cuándo se forma el nuevo Gobierno (Artículo 14)", url: "https://www.articulo14.es/politica/elecciones-generales/cuando-se-forma-el-nuevo-gobierno-tras-las-elecciones-generales-20261130.html" },
     { titulo: "Sánchez dimite al frente del PSOE (Qué!)", url: "https://www.que.es/2026/11/30/sanchez-dimite-psoe-gestora/" },
     { titulo: "PSOE designa a Francina Armengol (Telesur)", url: "https://www.telesurtv.net/psoe-francina-armengol-lider-sanchez/" },
   ],
-  revisado: "2026-12-09",
+  revisado: "2026-12-26",
 };
 
 export const PROXIMAS_CITAS = [
   { fecha: "2026-12-28", texto: "El rey recibe a los partidos, el 28 y el 29, antes de proponer candidato a la presidencia." },
   { fecha: "2027-01", texto: "Debate y votación de investidura. El PP la quiere en la semana del 11 de enero. Sin fecha oficial todavía." },
+  { fecha: "2027-02-08", texto: "Empieza el juicio principal del caso 3% en la Audiencia Nacional, según el calendario previsto." },
   { fecha: "2027-05-23", texto: "Elecciones municipales y autonómicas en la mayoría de comunidades." },
 ];
 

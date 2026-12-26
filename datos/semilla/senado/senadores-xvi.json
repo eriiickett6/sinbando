@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-25",
+ "revisado": "2026-12-26",
  "total": 267,
  "senadores": [
   {
@@ -1707,6 +1707,13 @@
    "designadoPor": "Corts Valencianes"
   },
   {
+   "slug": "alfred-boix",
+   "nombre": "Alfred Boix",
+   "provincia": "Comunitat Valenciana",
+   "partido": "PSOE",
+   "designadoPor": "Corts Valencianes"
+  },
+  {
    "slug": "rocio-briones-morales",
    "nombre": "Rocío Briones Morales",
    "provincia": "Comunitat Valenciana",
@@ -1862,6 +1869,13 @@
    "provincia": "Comunidad Foral de Navarra",
    "partido": "Geroa Bai",
    "designadoPor": "Parlamento de Navarra"
+  },
+  {
+   "slug": "jasone-agirre-garitaonandia",
+   "nombre": "Jasone Agirre Garitaonandia",
+   "provincia": "País Vasco",
+   "partido": "EH Bildu",
+   "designadoPor": "Parlamento Vasco"
   },
   {
    "slug": "beatriz-artolazabal-albeniz",
