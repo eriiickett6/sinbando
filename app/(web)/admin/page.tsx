@@ -52,6 +52,7 @@ export default async function PaginaAdmin() {
           Gasto de IA este mes: <strong>{gasto ? `${gasto.usd.toFixed(2)} $` : "0 $"}</strong>
           {gasto ? ` en ${gasto.llamadas} llamadas` : ""} (límite {process.env.NOTICIAS_GASTO_MAX_MES ?? 20} $).
         </p>
+        <p><Link className="boton" href="/admin/fotos">Fotos y logos</Link></p>
         <form action={salirAdmin}>
           <button className="boton boton-fantasma" type="submit">Salir</button>
         </form>

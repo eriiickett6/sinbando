@@ -1,6 +1,19 @@
 import Link from "next/link";
 import { cargoVisible, clavePartido, fotoDe, iniciales, logoDe, nombreCorto, sueldoDe, type Diputado } from "@/lib/diputados";
+import { LICENCIAS } from "@/lib/licencias";
 import { euros } from "@/lib/sueldos";
+
+export function CreditoFoto({ slug }: { slug: string }) {
+  const c = fotoDe(slug)?.credito;
+  if (!c) return null;
+  const l = LICENCIAS[c.licencia];
+  return (
+    <p className="credito-foto">
+      Foto: {c.url ? <a href={c.url} rel="noopener nofollow">{c.autor}</a> : c.autor}
+      {l && <>, {l.url ? <a href={l.url} rel="license noopener">{l.nombre}</a> : l.nombre.toLowerCase()}. Recortada</>}.
+    </p>
+  );
+}
 
 type Persona = { slug: string; nombre: string; conocido?: string; partido: string };
 

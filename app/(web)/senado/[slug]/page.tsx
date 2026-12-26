@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Anuncio } from "@/components/Anuncio";
-import { Retrato, Siglas, TarjetaCargo } from "@/components/Diputado";
+import { CreditoFoto, Retrato, Siglas, TarjetaCargo } from "@/components/Diputado";
 import { JsonLd, migas } from "@/components/JsonLd";
 import { FUENTES_GOBIERNO, ministroSenador } from "@/lib/data/gobierno-central";
-import { clavePartido, fotoDe, nombreCorto, PARTIDOS_XVI } from "@/lib/diputados";
+import { clavePartido, nombreCorto, PARTIDOS_XVI } from "@/lib/diputados";
 import { fechaLarga } from "@/lib/formato";
 import { cargoSenador, CARGOS_SENADO, fuentesDe, porMadrid, senador, senadoXVI, sueldoSenador } from "@/lib/senadores";
 import { SITE } from "@/lib/site";
@@ -30,7 +30,6 @@ export default async function FichaSenador({ params }: { params: Params }) {
   const ministro = ministroSenador(s.slug);
   const visible = cargoSenador(s);
   const { partes, total } = sueldoSenador(s);
-  const foto = fotoDe(s.slug);
   const vecinos = lista.filter((x) => x.provincia === s.provincia && x.slug !== s.slug);
   const fuentes = [...FUENTES_SENADO, ...(ministro ? FUENTES_GOBIERNO : []), ...(cargo ? [cargo.fuente] : []), ...fuentesDe(s)];
   return (
@@ -42,7 +41,7 @@ export default async function FichaSenador({ params }: { params: Params }) {
           <h1>{nombreCorto(s)}</h1>
           <p>{visible ? `${visible}. ` : ""}Escaño en el Senado por {s.provincia}.</p>
           <p><Siglas partido={s.partido} /></p>
-          {foto && <p className="credito-foto">Foto: {foto.credito}</p>}
+          <CreditoFoto slug={s.slug} />
         </div>
       </header>
       <div className="dos-columnas-diputado">

@@ -1,5 +1,5 @@
 import "server-only";
-import { existsSync } from "node:fs";
+import { existsSync, statSync } from "node:fs";
 import path from "node:path";
 import { COLOR_PARTIDO } from "@/lib/colores-partido";
 import { diputadosCongreso, leerDatos } from "@/lib/datos";
@@ -148,8 +148,19 @@ export function rutaImagen(tipo: string, slug: string) {
   if (!["fotos", "logos"].includes(tipo) || !/^[a-z0-9-]{1,120}$/.test(slug)) return undefined;
   return EXT.map((e) => path.join(CARPETA, tipo, `${slug}.${e}`)).find((r) => existsSync(r));
 }
+export interface Credito { autor: string; licencia: string; url?: string }
+export const creditos = () => leerDatos<Record<string, Credito | string>>("imagenes/creditos.json")?.datos ?? {};
+// La fecha del archivo va en la dirección para que al cambiar una foto no se vea la antigua
+const conVersion = (tipo: string, slug: string) => { const r = rutaImagen(tipo, slug); return r && `/imagen/${tipo}/${slug}?v=${Math.floor(statSync(r).mtimeMs / 1000)}`; };
 export function fotoDe(slug: string) {
-  const credito = leerDatos<Record<string, string>>("imagenes/creditos.json")?.datos[slug];
-  return credito && rutaImagen("fotos", slug) ? { src: `/imagen/fotos/${slug}`, credito } : undefined;
+  const c = creditos()[slug];
+  const src = c && conVersion("fotos", slug);
+  if (!c || !src) return undefined;
+  return { src, credito: typeof c === "string" ? { autor: c, licencia: "" } : c };
 }
-export const logoDe = (partido: string) => (rutaImagen("logos", clavePartido(partido)) ? `/imagen/logos/${clavePartido(partido)}` : undefined);
+// Una coalición o un aliado comparte color con otro partido, pero no debe llevar su logo
+export function logoDe(partido: string) {
+  const clave = clavePartido(partido);
+  const titular = Object.entries(PARTIDOS_XVI).find(([, p]) => p.clave === clave)?.[0];
+  return titular === partido ? conVersion("logos", clave) : undefined;
+}

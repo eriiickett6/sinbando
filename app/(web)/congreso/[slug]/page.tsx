@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Anuncio } from "@/components/Anuncio";
-import { Retrato, Siglas, TarjetaDiputado } from "@/components/Diputado";
+import { CreditoFoto, Retrato, Siglas, TarjetaDiputado } from "@/components/Diputado";
 import { BarraVoto } from "@/components/Graficos";
 import { JsonLd, migas } from "@/components/JsonLd";
 import { FUENTES_GOBIERNO, ministroDiputado } from "@/lib/data/gobierno-central";
 import { PARTIDOS } from "@/lib/data/partidos";
-import { CARGOS, cargoVisible, clavePartido, diputado, diputados, fotoDe, FUENTE_ELECTOS, FUENTE_RENUNCIA, nombreCorto, PARTIDOS_XVI, sueldoDe } from "@/lib/diputados";
+import { CARGOS, cargoVisible, clavePartido, diputado, diputados, FUENTE_ELECTOS, FUENTE_RENUNCIA, nombreCorto, PARTIDOS_XVI, sueldoDe } from "@/lib/diputados";
 import { fechaLarga } from "@/lib/formato";
 import { SITE } from "@/lib/site";
 import { anualSinCargo, euros, eurosRedondos, FUENTES_SUELDO, sueldoMensual } from "@/lib/sueldos";
@@ -31,7 +31,6 @@ export default async function FichaDiputado({ params }: { params: Params }) {
   const ministro = ministroDiputado(d.slug);
   const visible = cargoVisible(d);
   const { partes, total } = sueldoDe(d);
-  const foto = fotoDe(d.slug);
   const clave = clavePartido(d.partido);
   const vecinos = lista.filter((x) => x.provincia === d.provincia && x.slug !== d.slug);
   const xv = d.xv;
@@ -48,7 +47,7 @@ export default async function FichaDiputado({ params }: { params: Params }) {
           <h1>{nombreCorto(d)}</h1>
           <p>{visible ? `${visible}. ` : ""}Escaño por {d.provincia}.</p>
           <p><Siglas partido={d.partido} /></p>
-          {foto && <p className="credito-foto">Foto: {foto.credito}</p>}
+          <CreditoFoto slug={d.slug} />
         </div>
       </header>
 

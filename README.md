@@ -161,7 +161,7 @@ Los gobiernos autonómicos y el Gobierno central están en `lib/data/gobiernos.t
 
 ## Diputados: fotos y logos
 
-La web enseña iniciales y siglas mientras no haya imágenes. Para añadirlas en el servidor, sin recompilar:
+Lo normal es subirlas desde `/admin/fotos`, que recorta la imagen y pide autor y licencia. La web enseña iniciales y siglas mientras no haya imágenes. También se pueden copiar a mano en el servidor, sin recompilar:
 
 - Fotos: `datos/vivos/imagenes/fotos/<slug>.jpg` (o .webp, .png). El slug es el final de la dirección de su ficha, por ejemplo `pepa-millan`.
 - Crédito obligatorio en `datos/vivos/imagenes/creditos.json`: `{"pepa-millan": "Nombre del autor, CC BY 4.0"}`. Sin crédito, la foto no se muestra.
