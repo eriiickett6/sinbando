@@ -15,8 +15,8 @@ interface Paso {
 export const PASOS: Paso[] = [
   { titulo: "Votas en tu provincia", dato: "52 circunscripciones", texto: "En las generales eliges diputados y senadores, no presidente. Cada provincia es una circunscripción, y también Ceuta y Melilla." },
   { titulo: "Salen 350 diputados", dato: "350 escaños", texto: "Los escaños se reparten provincia a provincia. Así quedó el Congreso el 29 de noviembre de 2026, ya con el voto exterior." },
-  { titulo: "El rey consulta y propone", dato: "28 y 29 de diciembre", texto: "El rey recibe a los partidos con escaño y propone un candidato a través de la presidenta del Congreso. Propone, pero no decide." },
-  { titulo: "Primera votación", dato: "176 síes", texto: "El candidato expone su programa y pide la confianza. Para ganar a la primera necesita mayoría absoluta: más de la mitad de los 350.", aviso: "Los síes de la imagen están repartidos al azar, solo como ejemplo." },
+  { titulo: "El rey consulta y propone", dato: "28 y 29 de diciembre", texto: "El rey recibe a los partidos con escaño y propone un candidato a través de la presidenta del Congreso. El 29 de diciembre propuso a Feijóo. Propone, pero no decide." },
+  { titulo: "Primera votación", dato: "176 síes", texto: "Será el 13 de enero. El candidato expone su programa y pide la confianza. Para ganar a la primera necesita mayoría absoluta: más de la mitad de los 350.", aviso: "Los síes de la imagen están repartidos al azar, solo como ejemplo." },
   { titulo: "Segunda votación", dato: "48 horas después", texto: "Si no llega a 176, se vota otra vez a las 48 horas. Ahora basta la mayoría simple: más síes que noes. Las abstenciones no suman a ningún lado.", aviso: "Ejemplo inventado: 170 síes, 165 noes y 15 abstenciones. Saldría elegido." },
   { titulo: "Si nadie lo consigue", dato: "2 meses", texto: "El rey puede proponer otros candidatos. Si pasan dos meses desde la primera votación y nadie gana, las Cortes se disuelven y hay elecciones." },
 ];

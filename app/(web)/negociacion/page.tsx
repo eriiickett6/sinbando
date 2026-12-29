@@ -78,7 +78,7 @@ export default function Negociacion() {
       </section>
 
       <section className="bloque" aria-labelledby="t-pos">
-        <h2 id="t-pos">Qué pide cada uno</h2>
+        <h2 id="t-pos">Qué dice cada partido</h2>
         <div className="posiciones">
           {N.posiciones.map((p) => (
             <article key={p.partido}>

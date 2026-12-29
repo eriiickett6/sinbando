@@ -3,6 +3,145 @@
   "tipo": "prensa",
   "estado": "publicada",
   "modelo": "claude-opus-5-6",
+  "slug": "2026-12-29-investidura-feijoo-12-y-13-de-enero",
+  "titulo": "El rey propone a Feijóo y la investidura será el 12 y el 13 de enero",
+  "entradilla": "PP, UPN y Vox suman 186 votos, diez más de los que hacen falta en la primera votación.",
+  "parrafos": [
+   "Felipe VI ha propuesto a Alberto Núñez Feijóo después de dos días de reuniones con los partidos. La presidenta del Congreso, Cayetana Álvarez de Toledo, ha puesto la fecha esa misma tarde.",
+   "El martes 12 a las 12:00 Feijóo presentará su programa. La primera votación se espera el miércoles 13 hacia el mediodía y necesita 176 síes. Si no llega, habría otra el día 15 y bastaría con más síes que noes.",
+   "PSOE, PNV, Frente Amplio y Compromís están en contra. Coalición Canaria y Primero Canarias no lo han decidido."
+  ],
+  "partidos": [
+   "pp",
+   "vox",
+   "psoe",
+   "pnv",
+   "cc"
+  ],
+  "creada": "2026-12-29T18:30:00Z",
+  "publicada": "2026-12-29T18:30:00Z",
+  "importancia": 5,
+  "fuentes": [
+   {
+    "medio": "Demócrata",
+    "titulo": "Investidura el 12 y 13 de enero",
+    "url": "https://www.democrata.es/politica/ampliacion-alvarez-de-toledo-fija-para-el-12-y-13-de-enero-la-investidura-de-feijoo-en-el-congreso/"
+   },
+   {
+    "medio": "Infobae",
+    "titulo": "El rey propone a Feijóo",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/29/el-rey-propone-a-feijoo-que-se-someta-al-debate-de-investidura-para-ser-designado-presidente-del-gobierno/"
+   },
+   {
+    "medio": "Mundiario",
+    "titulo": "El rechazo de Frente Amplio, Compromís y PNV",
+    "url": "https://www.mundiario.com/politica/feijoo-afronta-investidura-unico-upn-rechazo-frente-amplio-compromis-pnv/20261229101801461149.html"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-12-29-supremo-valida-elecciones-melilla",
+  "titulo": "El Supremo rechaza repetir las elecciones en Melilla",
+  "entradilla": "Da por válidos los resultados del 29 de noviembre y el escaño sigue siendo del PSOE.",
+  "parrafos": [
+   "Vox pedía repetir la votación en un plazo de tres meses. El Supremo ha rechazado su recurso y confirma a los diputados y senadores elegidos en la ciudad.",
+   "Contra la sentencia no cabe recurso. Vox todavía puede pedir amparo al Tribunal Constitucional."
+  ],
+  "partidos": [
+   "vox",
+   "psoe"
+  ],
+  "creada": "2026-12-29T13:30:00Z",
+  "publicada": "2026-12-29T13:30:00Z",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Infobae",
+    "titulo": "El Supremo aprueba los resultados del 29-N en Melilla",
+    "url": "https://www.infobae.com/espana/2026/12/29/el-supremo-aprueba-los-resultados-del-29-n-en-melilla-y-rechaza-el-recurso-de-vox-que-reclamaba-la-repeticion-electoral/"
+   },
+   {
+    "medio": "Euronews",
+    "titulo": "El Supremo desestima el recurso de Vox",
+    "url": "https://es.euronews.com/2026/12/29/supremo-desestima-recurso-vox-pp-ratifica-victoria-psoe-melilla-elecciones"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-12-29-abascal-no-aclara-si-entra-en-el-gobierno",
+  "titulo": "Abascal votará a Feijóo, pero no aclara si Vox entrará en el Gobierno",
+  "entradilla": "Dice que las posiciones con el PP todavía son «muy distantes» en varios temas.",
+  "parrafos": [
+   "El líder de Vox confirmó al rey los votos de sus 52 diputados. Deja abiertas todas las opciones, desde entrar en el Gobierno hasta apoyarlo desde fuera ley a ley.",
+   "Citó la política exterior como uno de los desacuerdos. No hay fecha límite para el programa común, aunque le gustaría tenerlo antes del debate. Feijóo repite que prefiere una coalición."
+  ],
+  "partidos": [
+   "vox",
+   "pp"
+  ],
+  "creada": "2026-12-29T12:30:00Z",
+  "publicada": "2026-12-29T12:30:00Z",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Infobae, con EFE",
+    "titulo": "Abascal confirma al rey su apoyo a Feijóo",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/29/abascal-confirma-al-rey-su-apoyo-a-feijoo-aunque-sus-posiciones-aun-son-muy-distantes/"
+   },
+   {
+    "medio": "La Portada de Extremadura",
+    "titulo": "Feijóo quiere un Gobierno de coalición con Vox",
+    "url": "https://www.laportadadeextremadura.com/actualidad/nacional/feijoo-se-sometera-a-la-investidura-los-dias-12-y-13-de-enero-con-la-intencion-de-formar-un-gobierno-de-coalicion-con-vox_10759_102.html"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-12-29-citas-judiciales-principio-2027",
+  "titulo": "Las citas judiciales que vienen en enero y febrero",
+  "entradilla": "Declaran los investigados del caso Leire Díez y, más tarde, Zapatero.",
+  "parrafos": [
+   "En el caso Leire Díez están citados Javier Pérez Dolset el 13 de enero, Leire Díez el 18 y Santos Cerdán el 20. Después el juez decidirá si pide al Supremo que investigue a Pedro Sánchez, que no está imputado.",
+   "El 8 de febrero está previsto que empiece el juicio principal del caso 3%, sobre Convergència. El 26 de febrero José Luis Rodríguez Zapatero vuelve a declarar en el caso Plus Ultra. Él niega los hechos.",
+   "En el caso Kitchen, la Audiencia Nacional todavía tiene que decidir si cinco condenados entran en prisión provisional, como pide el PSOE. La sentencia no es firme."
+  ],
+  "partidos": [
+   "psoe",
+   "pp"
+  ],
+  "creada": "2026-12-29T10:00:00Z",
+  "publicada": "2026-12-29T10:00:00Z",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "Infobae",
+    "titulo": "Las citas judiciales de 2027",
+    "url": "https://www.infobae.com/espana/2026/12/29/el-psoe-encara-un-2027-decisivo-en-los-tribunales-las-causas-que-amenazan-a-pedro-sanchez-el-juicio-de-begona-gomez-y-las-nuevas-explicaciones-de-zapatero/"
+   },
+   {
+    "medio": "El Independiente",
+    "titulo": "Calama podría dejar el caso Plus Ultra",
+    "url": "https://www.elindependiente.com/espana/2026/12/24/calama-podria-pasar-caso-plus-ultra-otro-juez-dos-meses-zapatero-vuelva-declarar/"
+   },
+   {
+    "medio": "Estrella Digital",
+    "titulo": "Qué debe decidir la Audiencia Nacional en Kitchen",
+    "url": "https://www.estrelladigital.es/espana/tribunales/psoe-pide-prision-fernandez-diaz-villarejo-riesgo-fuga-kitchen-audiencia-nacional/20261223163600455596.html"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
   "slug": "2026-12-26-pp-y-vox-sin-programa-cerrado",
   "titulo": "PP y Vox siguen sin cerrar su programa a dos días de las consultas del rey",
   "entradilla": "Vox garantiza sus votos para investir a Feijóo en enero, pero no dice si entrará en el Gobierno.",

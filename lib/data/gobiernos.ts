@@ -6,21 +6,25 @@ export const GOBIERNO_CENTRAL = {
   familia: "psoe",
   formula: "Gobierno de coalición PSOE y Sumar, en funciones desde las elecciones generales del 29 de noviembre de 2026. Sánchez dimitió como líder del PSOE el 30 de noviembre; una gestora presidida por Francina Armengol dirige el partido.",
   siguiente:
-    "Las nuevas Cortes se constituyeron el 23 de diciembre de 2026. El rey recibe a los partidos el 28 y el 29 y después propone candidato. Vox ha garantizado sus votos para investir a Alberto Núñez Feijóo en enero, aunque el programa común no está cerrado.",
+    "El rey propuso el 29 de diciembre de 2026 a Alberto Núñez Feijóo como candidato a presidente. El debate de investidura es el 12 y el 13 de enero de 2027. PP, UPN y Vox suman 186 votos. No se sabe todavía si Vox entrará en el Gobierno.",
   fuentes: [
+    { titulo: "Investidura el 12 y 13 de enero (Demócrata)", url: "https://www.democrata.es/politica/ampliacion-alvarez-de-toledo-fija-para-el-12-y-13-de-enero-la-investidura-de-feijoo-en-el-congreso/" },
+    { titulo: "El rey propone a Feijóo (Infobae, con agencias)", url: "https://www.infobae.com/espana/agencias/2026/12/29/el-rey-propone-a-feijoo-que-se-someta-al-debate-de-investidura-para-ser-designado-presidente-del-gobierno/" },
     { titulo: "PP y Vox alargan los plazos (Infobae, con agencias)", url: "https://www.infobae.com/espana/agencias/2026/12/26/pp-y-vox-alargan-los-plazos-para-su-pacto-programatico-mientras-abascal-mantiene-la-incognita-de-si-gobernara-con-feijoo/" },
     { titulo: "Cuándo dejará Sánchez La Moncloa (Moncloa.com)", url: "https://www.moncloa.com/2026/12/02/sanchez-moncloa-gobierno-3478196/" },
     { titulo: "Cuándo se forma el nuevo Gobierno (Artículo 14)", url: "https://www.articulo14.es/politica/elecciones-generales/cuando-se-forma-el-nuevo-gobierno-tras-las-elecciones-generales-20261130.html" },
     { titulo: "Sánchez dimite al frente del PSOE (Qué!)", url: "https://www.que.es/2026/11/30/sanchez-dimite-psoe-gestora/" },
     { titulo: "PSOE designa a Francina Armengol (Telesur)", url: "https://www.telesurtv.net/psoe-francina-armengol-lider-sanchez/" },
   ],
-  revisado: "2026-12-26",
+  revisado: "2026-12-29",
 };
 
 export const PROXIMAS_CITAS = [
-  { fecha: "2026-12-28", texto: "El rey recibe a los partidos, el 28 y el 29, antes de proponer candidato a la presidencia." },
-  { fecha: "2027-01", texto: "Debate y votación de investidura. El PP la quiere en la semana del 11 de enero. Sin fecha oficial todavía." },
+  { fecha: "2027-01-12", texto: "Empieza el debate de investidura de Feijóo en el Congreso, a las 12:00." },
+  { fecha: "2027-01-13", texto: "Primera votación de investidura, prevista hacia el mediodía. Hacen falta 176 síes." },
+  { fecha: "2027-01-20", texto: "Santos Cerdán declara en el caso Leire Díez. Javier Pérez Dolset va el 13 y Leire Díez, el 18." },
   { fecha: "2027-02-08", texto: "Empieza el juicio principal del caso 3% en la Audiencia Nacional, según el calendario previsto." },
+  { fecha: "2027-02-26", texto: "Zapatero vuelve a declarar como investigado en el caso Plus Ultra." },
   { fecha: "2027-05-23", texto: "Elecciones municipales y autonómicas en la mayoría de comunidades." },
 ];
 
