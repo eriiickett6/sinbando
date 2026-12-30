@@ -28,7 +28,7 @@ export default function SueldoDiputados() {
       </header>
       <section className="bloque" aria-labelledby="t-base">
         <h2 id="t-base">Lo que cobran todos</h2>
-        <div className="tabla-scroll">
+        <div className="tabla-scroll" role="group" aria-label="Tabla" tabIndex={0}>
           <table>
             <thead><tr><th scope="col">Al mes</th><th scope="col">Elegido por Madrid</th><th scope="col">Por otra provincia</th></tr></thead>
             <tbody>
@@ -44,7 +44,7 @@ export default function SueldoDiputados() {
       <Anuncio hueco="horizontal" />
       <section className="bloque" aria-labelledby="t-cargos">
         <h2 id="t-cargos">Lo que suma cada cargo</h2>
-        <div className="tabla-scroll">
+        <div className="tabla-scroll" role="group" aria-label="Tabla" tabIndex={0}>
           <table>
             <thead><tr><th scope="col">Cargo</th><th scope="col">Complemento al mes</th><th scope="col">Total, si viene de Madrid</th><th scope="col">Total, si viene de otra provincia</th></tr></thead>
             <tbody>

@@ -67,7 +67,7 @@ export default function Investidura() {
       <section className="bloque" aria-labelledby="t-votos">
         <h2 id="t-votos">Qué votará cada partido</h2>
         <p>{suma("Sí")} diputados a favor, {suma("No")} en contra y {suma("Sin confirmar")} de partidos que no hemos podido confirmar.</p>
-        <div className="tabla-scroll">
+        <div className="tabla-scroll" role="group" aria-label="Tabla" tabIndex={0}>
           <table className="tabla">
             <thead><tr><th scope="col">Partido</th><th scope="col">Diputados</th><th scope="col">Voto anunciado</th></tr></thead>
             <tbody>

@@ -8,7 +8,7 @@ import { documentalDeCaso } from "@/lib/videos";
 
 export const metadata: Metadata = {
   title: "Documentales",
-  description: "Los casos de corrupción explicados a fondo en vídeos horizontales con narración, documentos y cronología.",
+  description: "Los casos de corrupción explicados por capítulos en vídeos horizontales con narración, documentos y cronología.",
 };
 
 export default function Documentales() {
@@ -21,7 +21,7 @@ export default function Documentales() {
       <header className="pagina-cabeza">
         <h1>Documentales</h1>
         <p>
-          Cada caso explicado a fondo y por capítulos, para verlo con calma. Los documentos que aparecen son recreaciones; los
+          Cada caso, por capítulos y con más detalle que en los vídeos cortos. Los documentos que aparecen son recreaciones; los
           originales están en la ficha de cada caso.
         </p>
       </header>

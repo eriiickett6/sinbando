@@ -13,7 +13,7 @@ const GRUPOS = [
     { h: "/pactometro", t: "Pactómetro en 3D", d: "Elige qué vota cada partido y mira si sale presidente." },
     { h: "/test", t: "¿Con qué grupo coincides?", d: "Vota 15 votaciones reales del Congreso y compara." },
     { h: "/programas", t: "Qué te da y qué te quita cada partido", d: "Compara programas según tu situación: autónomo, alquiler, familia numerosa." },
-    { h: "/municipios", t: "Busca tu ayuntamiento", d: "Los 8.132 municipios, con sus contratos cuando los hay." },
+    { h: "/municipios", t: "Busca tu ayuntamiento", d: "Los 8132 municipios, con sus contratos cuando los hay." },
   ] },
   { t: "Paso a paso", g: [
     { h: "/como-se-elige-presidente", t: "Cómo se elige al presidente", d: "Seis pasos dentro de un Congreso en 3D." },
@@ -29,7 +29,7 @@ export default function Guias() {
     <div className="contenedor pagina">
       <header className="pagina-cabeza">
         <h1>Guías</h1>
-        <p>Para entender lo que sale en las noticias, tocarlo y comprobarlo.</p>
+        <p>Herramientas y explicaciones para entender lo que sale en las noticias.</p>
       </header>
       {GRUPOS.map((g, i) => (
         <section key={g.t} className="bloque" aria-labelledby={`g-${i}`}>

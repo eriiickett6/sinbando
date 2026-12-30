@@ -78,7 +78,7 @@ export default async function PaginaDistrito({ params }: { params: Params }) {
               </section>
               <section className="bloque" aria-labelledby="t-pleno">
                 <h2 id="t-pleno">Último pleno: {fechaLarga(det.pleno.fecha)}</h2>
-                <div className="tabla-scroll">
+                <div className="tabla-scroll" role="group" aria-label="Tabla" tabIndex={0}>
                   <table className="tabla">
                     <thead>
                       <tr>

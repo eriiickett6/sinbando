@@ -71,7 +71,7 @@ export default function Sueldos() {
       </section>
       <section className="bloque" aria-labelledby="t-sen">
         <h2 id="t-sen">Lo que suma cada cargo en el Senado</h2>
-        <div className="tabla-scroll">
+        <div className="tabla-scroll" role="group" aria-label="Tabla" tabIndex={0}>
           <table>
             <thead><tr><th scope="col">Cargo</th><th scope="col">Total al mes, de Madrid</th><th scope="col">Total al mes, de fuera</th></tr></thead>
             <tbody>

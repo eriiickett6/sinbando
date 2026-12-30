@@ -100,7 +100,7 @@ export default function Gobiernos() {
           etiqueta="Presidencias autonómicas por partido"
           partes={[...porFamiliaCcaa.entries()].sort((a, b) => b[1] - a[1]).map(([id, n]) => ({ nombre: familia(id).nombre, valor: n, color: familia(id).color }))}
         />
-        <div className="tabla-scroll">
+        <div className="tabla-scroll" role="group" aria-label="Tabla" tabIndex={0}>
           <table className="tabla">
             <thead>
               <tr>

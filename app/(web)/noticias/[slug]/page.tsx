@@ -12,11 +12,21 @@ import { SITE } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
 
+/** La entradilla sola suele quedar corta en el buscador: se completa con las primeras frases de la noticia. */
+function resumen(n: { entradilla: string; parrafos: string[] }) {
+  let t = n.entradilla;
+  for (const f of (n.parrafos[0] ?? "").split(/(?<=[.?!])\s+(?=[A-ZÁÉÍÓÚÑ«])/)) {
+    if (t.length >= 110 || t.length + f.length > 159) break;
+    t += ` ${f}`;
+  }
+  return t;
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const n = noticia(slug);
   if (!n || n.estado !== "publicada") return { title: "Noticia no encontrada" };
-  return { title: n.titulo, description: n.entradilla, openGraph: { type: "article", title: n.titulo, description: n.entradilla } };
+  return { title: n.titulo, description: resumen(n), openGraph: { type: "article", title: n.titulo, description: n.entradilla } };
 }
 
 export default async function PaginaNoticia({ params }: Props) {

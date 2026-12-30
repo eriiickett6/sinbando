@@ -5,7 +5,7 @@ import { Opinion } from "@/components/Opinion";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BarraVoto, Punto } from "@/components/Graficos";
-import { votacionCongreso } from "@/lib/datos";
+import { votacionCongreso, votacionesCongreso } from "@/lib/datos";
 import { familiaDeGrupo, nombreGrupo } from "@/lib/familias";
 import { fechaLarga } from "@/lib/formato";
 import { nombreCorto, paraBuscadores, posicion, resultadoDe } from "@/lib/votaciones";
@@ -17,9 +17,14 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   if (!v) return { title: "Votación no encontrada" };
   const r = v.resumen;
   const t = r.totales;
+  const nombre = nombreCorto(r);
+  // Una misma ley puede votarse varias veces: la fecha evita títulos repetidos
+  const repetida = paraBuscadores(r) && votacionesCongreso()?.votaciones.some((x) => x.id !== r.id && paraBuscadores(x) && nombreCorto(x) === nombre);
+  const [a, m, d] = r.fecha.split("-");
+  const corto = nombreCorto(r, 60);
   return {
-    title: { absolute: `${nombreCorto(r)}: qué votó cada partido` },
-    description: `${resultadoDe(r)} en el Congreso el ${fechaLarga(r.fecha)}: ${t.si} a favor, ${t.no} en contra y ${t.abst} abstenciones. Mira qué votó cada partido y cada diputado.`,
+    title: { absolute: `${nombre}: qué votó cada partido${repetida ? ` (${d}/${m}/${a})` : ""}` },
+    description: `${corto}${corto.endsWith("…") ? "" : "."} ${resultadoDe(r)} el ${fechaLarga(r.fecha)}: ${t.si} a favor, ${t.no} en contra y ${t.abst} ${t.abst === 1 ? "abstención" : "abstenciones"}.`,
     ...(paraBuscadores(r) ? {} : { robots: { index: false, follow: true } }),
   };
 }
@@ -69,7 +74,7 @@ export default async function Votacion({ params }: { params: Params }) {
       {grupos.length > 0 && (
         <section aria-labelledby="t-grupos" className="bloque">
           <h2 id="t-grupos">Qué votó cada grupo</h2>
-          <div className="tabla-scroll">
+          <div className="tabla-scroll" role="group" aria-label="Tabla" tabIndex={0}>
             <table className="tabla">
               <thead>
                 <tr>

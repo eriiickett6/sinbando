@@ -104,7 +104,7 @@ export default async function Municipio({ params }: { params: Params }) {
 
       <section className="bloque" aria-labelledby="t-concejales">
         <h2 id="t-concejales">Concejales</h2>
-        <div className="tabla-scroll">
+        <div className="tabla-scroll" role="group" aria-label="Tabla" tabIndex={0}>
           <table className="tabla">
             <thead>
               <tr>

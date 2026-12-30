@@ -117,6 +117,7 @@ export function ListaCasos({
         </div>
       </div>
 
+      <h2 className="sr">Lista de casos</h2>
       <p className="contador-resultados" aria-live="polite">
         {visibles.length === 1 ? "1 caso" : `${visibles.length} casos`}
       </p>

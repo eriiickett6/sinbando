@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   if (!s) return {};
   return {
     title: `${nombreCorto(s)}: sueldo y cargo en el Senado`,
-    description: `Cuánto cobra ${nombreCorto(s)} (${s.partido}) como senador: ${euros(sueldoSenador(s).total)} brutos al mes. ${cargoSenador(s) ?? "Escaño"} por ${s.provincia}, con el desglose y las fuentes.`,
+    description: `Cuánto cobra ${nombreCorto(s)} (${s.partido}) como senador: ${euros(sueldoSenador(s).total)} brutos al mes. ${cargoSenador(s) ?? "Escaño"} por ${s.provincia}.`,
   };
 }
 

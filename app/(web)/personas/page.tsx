@@ -20,7 +20,7 @@ export default function Personas() {
           haber condenados, absueltos e investigados.
         </p>
       </header>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" role="group" aria-label="Tabla" tabIndex={0}>
         <table>
           <caption className="sr">Personas y su situación judicial en cada caso</caption>
           <thead>

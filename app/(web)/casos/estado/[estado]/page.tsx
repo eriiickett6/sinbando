@@ -49,6 +49,7 @@ export default async function CasosPorEstado({ params }: { params: Params }) {
           <li key={r.estado}><Link className="chip" aria-current={r.estado === e ? "true" : undefined} href={`/casos/estado/${r.estado.replace(/_/g, "-")}`}>{ESTADOS[r.estado].etiqueta} ({r.total})</Link></li>
         ))}
       </ul>
+      <h2 className="sr">Lista de casos</h2>
       <ul className="casos">{casos.map((c) => <TarjetaCaso key={c.slug} caso={c} />)}</ul>
       <Anuncio hueco="horizontal" />
       <JsonLd datos={[

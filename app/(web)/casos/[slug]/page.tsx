@@ -92,7 +92,7 @@ export default async function FichaCaso({ params }: { params: Params }) {
             <header className="ficha-cabeza">
               <h1>{caso.titulo}</h1>
               <Sello estado={caso.estado} grande />
-              <p className="estado-explicado">{ESTADOS[caso.estado].explicacion}</p>
+              <p className="estado-explicado">{caso.personas.some((p) => p.estado.startsWith("condena")) ? ESTADOS[caso.estado].explicacion.replace("Nadie está condenado.", "Ya hay condenas en otra pieza del mismo caso.") : ESTADOS[caso.estado].explicacion}</p>
               <p className="entradilla">{caso.entradilla}</p>
               <dl className="ficha-datos">
                 <div>
@@ -181,7 +181,7 @@ export default async function FichaCaso({ params }: { params: Params }) {
 
           <section aria-labelledby="t-personas">
             <h2 id="t-personas">Personas y su situación</h2>
-            {caso.personas.length === 0 ? <p>Por ahora no hay ninguna persona acusada ni imputada de la que se tenga constancia pública.</p> : <div className="tabla-scroll">
+            {caso.personas.length === 0 ? <p>Por ahora no hay ninguna persona acusada ni imputada de la que se tenga constancia pública.</p> : <div className="tabla-scroll" role="group" aria-label="Tabla" tabIndex={0}>
               <table>
                 <caption className="sr">Situación judicial de cada persona en el caso {caso.titulo}</caption>
                 <thead>

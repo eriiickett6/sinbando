@@ -54,8 +54,11 @@ export function todasLasPersonas(): PersonaEnCaso[] {
   ).sort((a, b) => ESTADOS[a.estado].orden - ESTADOS[b.estado].orden || a.nombre.localeCompare(b.nombre, "es"));
 }
 
+/** Lo que ya ha pasado: los juicios y citas futuros no cuentan como novedad. */
 export function ultimosMovimientos(n = 8) {
+  const hoy = new Date().toISOString().slice(0, 10);
   return CASOS.flatMap((c) => c.hitos.map((h) => ({ ...h, caso: { slug: c.slug, titulo: c.titulo }, estado: c.estado })))
+    .filter((m) => m.fecha <= hoy)
     .sort((a, b) => b.fecha.localeCompare(a.fecha))
     .slice(0, n);
 }

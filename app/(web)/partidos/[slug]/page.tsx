@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const n = todosLosCasos({ partido: p.slug }).length;
   return {
     title: `Casos judiciales y de corrupción ${de} ${p.siglas}`,
-    description: `${n} ${n === 1 ? "caso documentado" : "casos documentados"} ${de} ${p.nombre}: cuáles acabaron en condena, cuáles siguen abiertos y cuáles se archivaron, con fuentes. Y cómo vota y dónde gobierna.`,
+    description: `${n} ${n === 1 ? "caso documentado" : "casos documentados"} ${de} ${p.nombre}: ${n === 1 ? "en qué punto está, qué dijeron los tribunales y qué dice la defensa" : "condenas, causas abiertas y archivos"}, con sus fuentes.`,
   };
 }
 

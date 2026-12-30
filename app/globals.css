@@ -2831,11 +2831,11 @@ svg.punto { background: none; }
 /* ---------- Colores de los partidos ---------- */
 [data-partido="pp"] { --partido: #1f5fbf; }
 [data-partido="psoe"] { --partido: #d2232a; }
-[data-partido="vox"] { --partido: #4c9a2a; }
+[data-partido="vox"] { --partido: #3d7f21; }
 [data-partido="sumar"] { --partido: #d6336c; }
 [data-partido="frente-amplio"] { --partido: #c2185b; }
 [data-partido="podemos"] { --partido: #6b2e68; }
-[data-partido="junts"] { --partido: #1aa6a0; }
+[data-partido="junts"] { --partido: #127c78; }
 [data-partido="cdc"] { --partido: #e07b00; }
 [data-partido="udc"] { --partido: #2d4f9e; }
 [data-partido="erc"] { --partido: #f2b200; }
@@ -3339,3 +3339,9 @@ body { overflow-x: clip; }
 .ficha-cabeza { flex: 1 1 auto; }
 .ficha-cabeza h1 { overflow-wrap: anywhere; }
 @media (max-width: 700px) { .ficha-datos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Contraste y foco (auditoría 30-12-2026) */
+.seccion-noche .aviso { color: var(--sobre-noche-suave); border-color: rgb(255 255 255 / 0.16); }
+.seccion-noche .aviso a { color: inherit; }
+.cabecera-oscura .buscar-boton { color: #fff; }
+.tabla-scroll:focus-visible { outline: 3px solid var(--foco); outline-offset: 2px; }

@@ -15,7 +15,7 @@ type Params = Promise<{ slug: string }>;
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const { slug } = await params;
   const p = PARLAMENTOS.find((x) => x.comunidad === slug);
-  return p ? { title: `${p.nombre}: diputados`, description: `Escaños de cada partido y diputados de ${p.nombre}.` } : { title: "Parlamento no encontrado" };
+  return p ? { title: `${p.nombre}: diputados`, description: `Cuántos escaños tiene cada partido en ${/^(Parlament|Parlamento) /.test(p.nombre) ? "el" : /^Cortes|^Corts/.test(p.nombre) ? "las" : "la"} ${p.nombre}, quién gobierna, con qué apoyos y cuándo fueron las últimas elecciones.` } : { title: "Parlamento no encontrado" };
 }
 
 export default async function Parlamento({ params }: { params: Params }) {
@@ -65,7 +65,7 @@ export default async function Parlamento({ params }: { params: Params }) {
           La mayoría absoluta está en {mayoria} escaños. {primero[0]} es la primera fuerza con {primero[1]}
           {primero[1] >= mayoria ? ", así que gobierna sin necesitar a nadie." : `: le faltan ${mayoria - primero[1]} para la mayoría absoluta.`}
         </p>
-        <div className="tabla-scroll">
+        <div className="tabla-scroll" role="group" aria-label="Tabla" tabIndex={0}>
           <table className="tabla tabla-escanos">
             <thead>
               <tr>

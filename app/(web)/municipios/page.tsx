@@ -10,7 +10,7 @@ import { MUNICIPALES_2023 } from "@/lib/data/instituciones";
 
 export const metadata: Metadata = {
   title: "Quién es el alcalde de mi pueblo: buscador de ayuntamientos",
-  description: "Busca cualquiera de los 8.132 ayuntamientos de España: alcalde, partido, concejales y contratos, según los datos que hay de cada uno.",
+  description: "Busca cualquiera de los 8132 ayuntamientos de España: alcalde, partido, concejales y contratos, según los datos que hay de cada uno.",
 };
 
 const norma = (t: string) =>

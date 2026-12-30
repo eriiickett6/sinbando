@@ -54,7 +54,7 @@ export default function Mocion() {
       </div>
       <section className="bloque" aria-labelledby="t-historia">
         <h2 id="t-historia">Las seis que se han votado en el Congreso</h2>
-        <div className="tabla-scroll">
+        <div className="tabla-scroll" role="group" aria-label="Tabla" tabIndex={0}>
           <table className="tabla">
             <thead><tr><th scope="col">Año</th><th scope="col">Candidato</th><th scope="col">Contra</th><th scope="col">Sí</th><th scope="col">No</th><th scope="col">Resultado</th></tr></thead>
             <tbody>{HISTORIA.map((f) => <tr key={f[0]}><th scope="row">{f[0]}</th>{f.slice(1).map((c, i) => <td key={i}>{c}</td>)}</tr>)}</tbody>

@@ -46,7 +46,7 @@ export function ContratosMunicipio({ contratos, nombre, actualizado }: { contrat
           </li>
         ))}
       </ul>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" role="group" aria-label="Tabla" tabIndex={0}>
         <table className="tabla">
           <thead>
             <tr>

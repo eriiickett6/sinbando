@@ -58,7 +58,7 @@ export default function ComoFunciona() {
 
       <section className="seccion" aria-labelledby="t-sellos">
         <h2 id="t-sellos">Qué significa cada sello</h2>
-        <div className="tabla-scroll">
+        <div className="tabla-scroll" role="group" aria-label="Tabla" tabIndex={0}>
           <table>
             <thead>
               <tr>

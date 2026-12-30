@@ -23,7 +23,7 @@ export default function Videos() {
       <header className="pagina-cabeza">
         <h1>Casos de corrupción explicados en vídeo</h1>
         <p>
-          Cada caso explicado en un minuto, en vertical como en las redes. Si quieres verlo a fondo, mira los{" "}
+          Cada caso explicado en un minuto, en vertical como en las redes. Si quieres más detalle, mira los{" "}
           <Link href="/documentales">documentales</Link>.
         </p>
       </header>

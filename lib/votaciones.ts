@@ -16,7 +16,8 @@ export type TipoVotacion = (typeof TIPOS)[number]["id"];
 
 export function tipoDe(v: VotacionResumen): TipoVotacion {
   const t = norma(`${v.encabezado} ${v.titulo}`);
-  if (/real(es)? decreto/.test(t)) return "decretos";
+  // Muchas proposiciones citan un «real decreto legislativo» en el título: solo cuenta la votación del propio decreto ley
+  if (/real(es)? decretos?[- ]?ley/.test(t) && !/proposicion|mocion|proyecto de ley (organica )?(de|por|para)/.test(norma(v.titulo || v.encabezado))) return "decretos";
   if (/no de ley|mocion/.test(t)) return "pnl";
   if (/proyecto de ley|proposicion de ley|ley organica|enmiendas del senado|dictamen|totalidad|reforma del estatuto/.test(t)) return "leyes";
   return "otras";

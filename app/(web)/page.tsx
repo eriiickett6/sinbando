@@ -319,7 +319,7 @@ export default function Portada() {
             )}
             <li>
               <h3>Tu municipio</h3>
-              <p>Los 8.132 ayuntamientos, sus contratos y sus distritos. <Link href="/municipios">Busca el tuyo</Link>.</p>
+              <p>Los 8132 ayuntamientos, sus contratos y sus distritos. <Link href="/municipios">Busca el tuyo</Link>.</p>
             </li>
           </ul>
         </div>

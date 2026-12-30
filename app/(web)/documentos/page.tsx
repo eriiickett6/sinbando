@@ -26,9 +26,9 @@ export default function Documentos() {
         </p>
       </header>
 
-      {organismos.map((o) => (
-        <section key={o} className="seccion-docs" aria-labelledby={`org-${o}`}>
-          <h2 id={`org-${o}`}>{o}</h2>
+      {organismos.map((o, i) => (
+        <section key={o} className="seccion-docs" aria-labelledby={`org-${i}`}>
+          <h2 id={`org-${i}`}>{o}</h2>
           <ul className="documentos">
             {docs
               .filter((d) => d.organismo === o)

@@ -39,7 +39,7 @@ export default function Leyes() {
         <ol className="citas">
           {PROXIMAS_CITAS.map((c) => (
             <li key={c.fecha + c.texto}>
-              <time>{fechaCita(c.fecha)}</time>
+              <time dateTime={c.fecha}>{fechaCita(c.fecha)}</time>
               <span>{c.texto}</span>
             </li>
           ))}

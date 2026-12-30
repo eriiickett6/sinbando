@@ -32,7 +32,7 @@ export default function Pactos() {
             <a href={CONGRESO_2026.fuente.url} rel="noopener noreferrer nofollow">
               {CONGRESO_2026.fuente.titulo}
             </a>
-            . Falta la proclamación oficial de la Junta Electoral Central.
+            . Con ese reparto se constituyeron las Cortes el 23 de diciembre.
           </p>
         </div>
       </section>

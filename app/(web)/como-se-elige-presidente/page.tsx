@@ -47,7 +47,7 @@ export default function ComoSeElige() {
           <Anuncio hueco="articulo" />
           <section className="bloque" aria-labelledby="t-tipos">
             <h2 id="t-tipos">Absoluta, simple y reforzada</h2>
-            <div className="tabla-scroll">
+            <div className="tabla-scroll" role="group" aria-label="Tabla" tabIndex={0}>
               <table className="tabla">
                 <thead><tr><th scope="col">Mayoría</th><th scope="col">Qué hace falta</th><th scope="col">Para qué se usa</th></tr></thead>
                 <tbody>

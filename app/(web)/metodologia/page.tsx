@@ -16,13 +16,14 @@ export default function Metodologia() {
       <h1>Cómo trabajamos</h1>
       <p>
         Contamos lo que dicen los documentos: sentencias, autos, el BOE, el Tribunal de Cuentas y el Banco de España.
-        Usamos la prensa para el contexto, nunca como única prueba de una condena.
+        Usamos la prensa para el contexto, y para lo que los tribunales no publican. Si una condena
+        solo la hemos podido enlazar en prensa, lo verás en las fuentes de su ficha.
       </p>
 
       <h2>Qué casos publicamos</h2>
       <p>
-        Publicamos un caso cuando afecta a un cargo público o a un partido y lo lleva la Audiencia Nacional, el Tribunal
-        Supremo, un Tribunal Superior de Justicia o el Tribunal de Cuentas. El criterio es el mismo para todos los
+        Publicamos un caso cuando afecta a un cargo público o a un partido y hay un tribunal o el Tribunal de Cuentas de por
+        medio: una condena, un juicio, una investigación abierta o un archivo. El criterio es el mismo para todos los
         partidos.
       </p>
 
@@ -30,7 +31,7 @@ export default function Metodologia() {
       <p>
         Hay una explicación más completa en <Link href="/como-funciona">Cómo funciona la justicia</Link>.
       </p>
-      <div className="tabla-scroll">
+      <div className="tabla-scroll" role="group" aria-label="Tabla" tabIndex={0}>
         <table>
           <thead>
             <tr>

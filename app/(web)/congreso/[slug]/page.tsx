@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   if (!d) return {};
   return {
     title: `${nombreCorto(d)}: sueldo, cargo y partido`,
-    description: `Cuánto cobra ${nombreCorto(d)} (${d.partido}) en el Congreso: ${euros(sueldoDe(d).total)} brutos al mes. ${cargoVisible(d) ?? "Escaño"} por ${d.provincia}, con el desglose y las fuentes.`,
+    description: `Cuánto cobra ${nombreCorto(d)} (${d.partido}) en el Congreso: ${euros(sueldoDe(d).total)} brutos al mes. ${cargoVisible(d) ?? "Escaño"} por ${d.provincia}.`,
   };
 }
 

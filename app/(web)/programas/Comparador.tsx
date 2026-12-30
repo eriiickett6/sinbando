@@ -69,7 +69,7 @@ export function Comparador({
         </details>
       )}
       <a href={fuentes[m.fuente].url} target="_blank" rel="noopener nofollow" className="fuente-mini">
-        {fuentes[m.fuente].titulo}
+        {fuentes[m.fuente].titulo}{m.ref && `, ${m.ref}`}
       </a>
     </li>
   );

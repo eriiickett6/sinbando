@@ -3,6 +3,83 @@
   "tipo": "prensa",
   "estado": "publicada",
   "modelo": "claude-opus-5-6",
+  "slug": "2026-12-30-supremo-archiva-denuncia-sanchez-amnistia",
+  "titulo": "El Supremo archiva otra denuncia contra Sánchez por la amnistía",
+  "entradilla": "Manos Limpias la presentó por una entrevista de Puigdemont. El tribunal no ve indicios de delito.",
+  "parrafos": [
+   "El colectivo Manos Limpias denunció a Pedro Sánchez después de que «El Mundo» publicara el 19 de noviembre una entrevista a Carles Puigdemont sobre cómo se negoció la ley de amnistía.",
+   "El Tribunal Supremo no admite la denuncia. Recuerda que ya archivó otra parecida del mismo colectivo y dice que la entrevista no aporta hechos que haya que investigar.",
+   "La ley de amnistía se publicó en el BOE en junio de 2024 y formaba parte del acuerdo con el que Sánchez fue investido."
+  ],
+  "partidos": [
+   "psoe",
+   "junts"
+  ],
+  "creada": "2026-12-30T21:14:00Z",
+  "publicada": "2026-12-30T21:14:00Z",
+  "relacionado": [
+   {
+    "texto": "Los pactos de gobierno desde 2023",
+    "ruta": "/pactos"
+   }
+  ],
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Público",
+    "titulo": "El Supremo no ve delito de Sánchez en las revelaciones de Puigdemont sobre la amnistía",
+    "url": "https://www.publico.es/politica/tribunales/supremo-ve-delito-sanchez-revelaciones-puigdemont-sobre-amnistia.html"
+   },
+   {
+    "medio": "Libertad Digital",
+    "titulo": "El Supremo descarta imputar a Sánchez por la amnistía",
+    "url": "https://www.libertaddigital.com/espana/2026-12-30/el-supremo-descarta-imputar-a-sanchez-por-la-amnistia-a-pesar-de-puigdemont-pero-apela-a-la-responsabilidad-politica-7511340/"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-12-30-lenguas-cooficiales-en-el-congreso",
+  "titulo": "La presidenta del Congreso quiere quitar las lenguas cooficiales y el PSOE lo recurrirá",
+  "entradilla": "Para suprimirlas hay que cambiar el reglamento del Congreso. PP y Vox tienen mayoría para hacerlo.",
+  "parrafos": [
+   "Cayetana Álvarez de Toledo confirmó el martes que su propuesta de reforma del reglamento suprimirá el uso del catalán, el euskera y el gallego. Cree que es más eficaz que todos hablen en castellano.",
+   "Francina Armengol, que preside la gestora del PSOE, dijo este miércoles que usarán «todas las fórmulas políticas y jurídicas» para impedirlo. El partido ya había hablado de ir al Tribunal Constitucional.",
+   "La Mesa del Congreso no puede decidirlo sola: el cambio tiene que votarse en el Pleno. Estas lenguas se usan en los plenos desde 2023."
+  ],
+  "partidos": [
+   "pp",
+   "psoe",
+   "vox"
+  ],
+  "creada": "2026-12-30T21:14:00Z",
+  "publicada": "2026-12-30T21:14:00Z",
+  "relacionado": [
+   {
+    "texto": "Los 350 diputados del nuevo Congreso",
+    "ruta": "/congreso"
+   }
+  ],
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Infobae, con EFE",
+    "titulo": "El PSOE recurrirá a vías jurídicas para mantener las lenguas cooficiales en el Congreso",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/30/el-psoe-recurrira-a-vias-juridicas-para-mantener-las-lenguas-cooficiales-en-el-congreso/"
+   },
+   {
+    "medio": "Euronews",
+    "titulo": "El PSOE estudia recurrir al Constitucional si PP y Vox eliminan las lenguas cooficiales",
+    "url": "https://es.euronews.com/2026/12/24/el-psoe-estudia-recurrir-al-constitucional-si-pp-y-vox-eliminan-las-lenguas-cooficiales-de"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
   "slug": "2026-12-30-supremo-avala-no-imputar-a-mazon",
   "titulo": "El Supremo respalda que no se impute a Carlos Mazón por la dana",
   "entradilla": "Dice que la decisión del tribunal valenciano estaba bien razonada.",

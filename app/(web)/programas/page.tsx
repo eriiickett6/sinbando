@@ -25,7 +25,8 @@ export default function Programas() {
           <strong>Cómo leerlo.</strong> «Te da» significa que la medida te da dinero, una ayuda, una rebaja de impuestos o un derecho nuevo.
           «Te quita» significa que elimina o recorta algo que tienes hoy, o te pone un impuesto o un límite nuevo. No dice si al final te
           conviene: muchas medidas tienen efectos indirectos que los expertos discuten (por ejemplo, si topar el alquiler hace que haya más o
-          menos pisos). Son promesas de campaña, no leyes, y salen de resúmenes publicados por medios: cada una enlaza al suyo.
+          menos pisos). Son promesas de campaña, no leyes, y cada una enlaza a su fuente: el programa completo, con la página, en PP, PSOE, Vox y
+          Frente Amplio, y resúmenes publicados por medios en los demás partidos.
         </p>
       </aside>
 

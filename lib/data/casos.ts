@@ -90,6 +90,7 @@ export const CASOS: Caso[] = [
     ],
     defensa: "El PP no recurrió la condena económica. La defensa del exalcalde recurrió al Supremo, que rechazó el recurso.",
     fuentes: [
+      { titulo: "El Supremo confirma la condena al exalcalde de Boadilla (CGPJ)", url: "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/El-Tribunal-Supremo-confirma-la-condena-que-la-Audiencia-Nacional-impuso-al-exalcalde-de-Boadilla-en-el-caso-Gurtel", tipo: "oficial" },
       { titulo: "El Supremo confirma que el PP se financió con la Gürtel en Boadilla (elDiario.es)", url: "https://www.eldiario.es/1_a2f6f3", tipo: "prensa" },
       { titulo: "Las sentencias que han condenado al PP por Gürtel (Newtral)", url: "https://www.newtral.es/sentencias-pp-gurtel/20220408/", tipo: "prensa" },
     ],
@@ -141,6 +142,7 @@ export const CASOS: Caso[] = [
     defensa:
       "Fernández Díaz declaró que se enteró de la operación por la prensa. Las defensas sostienen que fue una investigación policial legal sobre el patrimonio de Bárcenas.",
     fuentes: [
+      { titulo: "La Audiencia Nacional condena al exministro y al exsecretario de Seguridad (CGPJ)", url: "https://www.poderjudicial.es/cgpj/en/Judiciary/Novelties/La-Audiencia-Nacional-condena-a-12-anos-de-carcel-al-exministro-de-Interior-y-al-exsecretario-de-Seguridad-acusados-en-la--operacion-Kitchen--", tipo: "oficial" },
       { titulo: "La Audiencia Nacional rechaza volver a imputar a Cospedal (CLM24)", url: "https://www.clm24.es/actualidad/kitchen-an-rechaza-reimputar-cospedal-audios-villarejo/20261123163649485938.html", tipo: "prensa" },
       { titulo: "El PSOE pide prisión para Fernández Díaz y Villarejo (Estrella Digital)", url: "https://www.estrelladigital.es/espana/tribunales/psoe-pide-prision-fernandez-diaz-villarejo-riesgo-fuga-kitchen-audiencia-nacional/20261223163600455596.html", tipo: "prensa" },
       { titulo: "La Audiencia Nacional condena a 12 años y 3 meses a Fernández Díaz y Martínez (Moncloa.com)", url: "https://www.moncloa.com/2026/12/15/audiencia-nacional-condena-kitchen-fernandez-diaz-3487624", tipo: "prensa" },
@@ -194,6 +196,7 @@ export const CASOS: Caso[] = [
     defensa:
       "Las defensas de Ábalos y Koldo García pidieron que les juzgara la Audiencia Nacional y no el Supremo; el tribunal lo rechazó. Un informe interno del PSOE descartó financiación ilegal del partido.",
     fuentes: [
+      { titulo: "El Supremo condena a Ábalos y a Koldo García (CGPJ)", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Notas-de-prensa/El-Tribunal-Supremo-condena-al-exministro-Jose-Luis-Abalos-y-a-su-exasesor-Koldo-Garcia-a-24-anos-y-19-anos-de-prision--respectivamente--por-delitos-de-organizacion-criminal--cohecho--malversacion-y-trafico-de-influencias", tipo: "oficial" },
       { titulo: "Ábalos y Koldo cumplen un año en prisión pendientes del Constitucional (Deia)", url: "https://www.deia.eus/politica/2026/11/27/abalos-koldo-cumplen-ano-prision-11801345.html", tipo: "prensa" },
       { titulo: "El letrado del Constitucional propone no admitir el amparo de Ábalos (OKdiario)", url: "https://okdiario.com/espana/letrado-del-constitucional-propone-no-admitir-tramite-recurso-amparo-abalos-que-pide-anular-condena-21345555", tipo: "prensa" },
       { titulo: "El Supremo condena a Ábalos a 24 años de cárcel (elDiario.es)", url: "https://www.eldiario.es/1_caf79a", tipo: "prensa" },
@@ -261,19 +264,21 @@ export const CASOS: Caso[] = [
     personas: [
       { nombre: "Félix Millet", papel: "Expresidente del Palau de la Música", estado: "condena_firme", detalle: "9 años y 8 meses según la Audiencia de Barcelona." },
       { nombre: "Jordi Montull", papel: "Exdirector administrativo del Palau", estado: "condena_firme", detalle: "7 años y 6 meses según la Audiencia de Barcelona." },
-      { nombre: "Daniel Osàcar", papel: "Extesorero de CDC", estado: "condena_firme", detalle: "Condenado. Pena en la sentencia." },
+      { nombre: "Daniel Osàcar", papel: "Extesorero de CDC", estado: "condena_firme", detalle: "3 años y 6 meses de prisión. El Supremo le quitó 11 meses al absolverlo de tráfico de influencias." },
       { nombre: "Convergència Democràtica de Catalunya", papel: "Persona jurídica", estado: "condena_firme", detalle: "Comiso de 6,6 millones de euros." },
     ],
     hitos: [
       { fecha: "2009", texto: "Empieza la investigación sobre el Palau de la Música." },
       { fecha: "2018-01-15", texto: "La Audiencia de Barcelona dicta sentencia." },
+      { fecha: "2020-04-30", texto: "El Supremo confirma la mayoría de las condenas y el comiso a CDC." },
     ],
     dinero: { cifra: "6,6 millones €", explicacion: "Comiso impuesto a Convergència por las comisiones que recibió." },
     defensa: "Artur Mas, entonces líder del partido, dijo que la sentencia fue más dura de lo que esperaba. CDC recurrió el comiso y el Supremo lo rechazó.",
     fuentes: [
+      { titulo: "El Supremo ratifica las condenas del caso Palau (CGPJ)", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-ratifica-las-condenas-a-la-cupula-del--caso-Palau-", tipo: "oficial" },
       { titulo: "El Supremo confirma las condenas del caso Palau (Vozpópuli)", url: "https://www.vozpopuli.com/espana/supremo-corrupcion-convergencia-caso-palau_0_1234977124.html", tipo: "prensa" },
     ],
-    actualizado: "2026-12-05",
+    actualizado: "2026-12-30",
   },
   {
     slug: "tres-por-ciento",
@@ -386,6 +391,7 @@ export const CASOS: Caso[] = [
     ],
     defensa: "El lehendakari Iñigo Urkullu expresó su rechazo a los hechos. El PNV considera que su actitud fue irreprochable y que el partido no tuvo responsabilidad.",
     fuentes: [
+      { titulo: "El Supremo confirma las principales condenas a integrantes del PNV en Álava (CGPJ)", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-confirma-las-principales-condenas-por-corrupcion-impuestas-a-integrantes-del-Partido-Nacionalista-Vasco-en-Alava", tipo: "oficial" },
       { titulo: "El Supremo ratifica las penas del caso De Miguel (El Salto)", url: "https://www.elsaltodiario.com/pnv/supremo-ratifica-principales-penas-corrupcion-tres-miembros-caso-miguel", tipo: "prensa" },
       { titulo: "El Supremo confirma las condenas a integrantes del PNV (Economist & Jurist)", url: "https://www.economistjurist.es/tribunal-supremo/el-supremo-confirma-las-principales-condenas-por-corrupcion-impuestas-a-integrantes-del-pnv-en-alava", tipo: "prensa" },
     ],
@@ -603,33 +609,39 @@ export const CASOS: Caso[] = [
     slug: "mediador",
     titulo: "Caso Mediador",
     partidos: ["psoe"],
-    relacionPartido: "El principal acusado era diputado del PSOE y dejó el escaño al estallar el caso. El partido no está acusado.",
+    relacionPartido: "El principal acusado de la pieza central era diputado del PSOE y dejó el escaño al estallar el caso. El partido no está acusado.",
     estado: "pendiente_juicio",
     tribunal: "Juzgado de Santa Cruz de Tenerife",
     periodo: "Hasta 2023",
     entradilla:
-      "Presunta red de cobros a empresarios a cambio de favores ante la administración en Canarias. La jueza ha enviado a juicio al exdiputado socialista Juan Bernardo Fuentes Curbelo y a otras 13 personas.",
+      "Presunta red de cobros a empresarios a cambio de favores ante la administración en Canarias. El exdiputado socialista Juan Bernardo Fuentes Curbelo irá a juicio con otras 13 personas. En una primera pieza, sin él, ya hay tres condenados.",
     resumen: [
       "El caso estalló en febrero de 2023 y obligó a Fuentes Curbelo, conocido como Tito Berni, a renunciar a su escaño en el Congreso.",
       "Según la investigación, la trama cobraba a empresarios a cambio de agilizar ayudas y trámites. Entre los acusados hay un general de la Guardia Civil.",
+      "La primera pieza, sobre contratos de placas solares, se juzgó con jurado en enero de 2026. La Audiencia de Santa Cruz de Tenerife condenó en febrero por cohecho al general retirado Francisco Espinosa y al empresario Antonio Bautista (nueve meses de cárcel) y al intermediario Marco Antonio Navarro (cuatro meses y medio). Fuentes Curbelo no estaba en ese juicio.",
       "En septiembre de 2026 la jueza abrió juicio oral en la pieza principal. La Fiscalía pide penas de hasta 13 años. Son acusaciones pendientes de juicio.",
     ],
-    probado: [],
+    probado: ["En la primera pieza, cohecho continuado por los pagos para intentar conseguir contratos de placas solares. Esa sentencia se podía recurrir."],
     pendiente: ["La fecha del juicio y su resultado."],
     personas: [
       { nombre: "Juan Bernardo Fuentes Curbelo", papel: "Exdiputado del PSOE", estado: "pendiente_juicio", detalle: "Acusado en la pieza principal." },
-      { nombre: "Francisco Espinosa Navas", papel: "General de la Guardia Civil", estado: "pendiente_juicio", detalle: "Acusado en la pieza principal." },
-      { nombre: "Marco Antonio Navarro Tacoronte", papel: "El 'mediador'", estado: "pendiente_juicio", detalle: "Acusado. Su testimonio originó el caso." },
+      { nombre: "Francisco Espinosa Navas", papel: "General de la Guardia Civil", estado: "condena_recurrible", detalle: "9 meses de prisión por cohecho en la primera pieza, con la pena suspendida dos años. Sigue acusado en la principal." },
+      { nombre: "Antonio Bautista", papel: "Empresario de energía solar", estado: "condena_recurrible", detalle: "9 meses de prisión por cohecho en la primera pieza, con la pena suspendida dos años." },
+      { nombre: "Marco Antonio Navarro Tacoronte", papel: "El «mediador»", estado: "condena_recurrible", detalle: "4 meses y medio de prisión en la primera pieza. Sigue acusado en la principal. Su testimonio originó el caso." },
     ],
     hitos: [
       { fecha: "2023-02", texto: "Estalla el caso y Fuentes Curbelo deja su escaño." },
+      { fecha: "2026-02-25", texto: "Primera sentencia: tres condenados por cohecho en la pieza de las placas solares." },
       { fecha: "2026-09", texto: "La jueza abre juicio oral contra 14 personas." },
     ],
     defensa: "Las defensas sostienen que el caso se basa en el relato de un acusado que busca reducir su propia pena.",
     fuentes: [
+      { titulo: "Condenados el general Espinosa, Bautista y Navarro (Infobae, con agencias)", url: "https://www.infobae.com/espana/agencias/2026/02/25/condenan-a-penas-de-carcel-al-general-espinosa-bautista-y-navarro-por-la-primera-pieza-del-caso-mediador/", tipo: "prensa" },
+      { titulo: "Las penas y su suspensión (Telemadrid)", url: "https://www.telemadrid.es/programas/telenoticias-2/Condenas-de-menos-de-un-ano-para-los-tres-encausados-en-la-primera-pieza-del-caso-Mediador-2-2865333515--20260225090011.html", tipo: "prensa" },
+      { titulo: "Abren juicio oral a Fuentes Curbelo y más de una decena de personas (RTVC)", url: "https://rtvc.es/abren-juicio-oral-a-tito-berni-su-sobrino-y-mas-de-doce-personas-25-septiembre-2026/", tipo: "prensa" },
       { titulo: "Juicio oral en el caso Mediador (ESdiario)", url: "https://www.esdiario.com/nacional/260924/198633/tito-berni-reaparece-peor-momento-psoe-hay-fecha-juicio-turbio-caso-empezo-todo_amp.html", tipo: "prensa" },
     ],
-    actualizado: "2026-12-05",
+    actualizado: "2026-12-30",
   },
   {
     slug: "leire-diez",
@@ -642,7 +654,7 @@ export const CASOS: Caso[] = [
     entradilla:
       "Investigación sobre una presunta trama para conseguir información contra jueces y agentes de la UCO, y sobre presuntos amaños en empresas públicas. Leire Díez fue detenida en diciembre de 2025.",
     resumen: [
-      "Leire Díez, exmilitante socialista, saltó a los medios en 2025 como la supuesta 'fontanera' del PSOE. Ella se presenta como periodista de investigación y niega haber cometido delitos.",
+      "Leire Díez, exmilitante socialista, saltó a los medios en 2025 como la supuesta «fontanera» del PSOE. Ella se presenta como periodista de investigación y niega haber cometido delitos.",
       "Un juzgado de Madrid investiga si intentó obtener información contra investigadores de la Guardia Civil. La Audiencia Nacional, con el juez Santiago Pedraz, abrió en diciembre de 2025 otra causa por presuntos amaños de contratos en empresas públicas.",
       "Según la UCO, el PSOE pagó dinero que acabó en Díez a través de una empresa intermedia. Todos los investigados mantienen la presunción de inocencia.",
     ],
@@ -654,7 +666,7 @@ export const CASOS: Caso[] = [
       { nombre: "Santos Cerdán", papel: "Ex secretario de Organización del PSOE", estado: "investigado", detalle: "Citado a declarar el 20 de enero de 2027." },
     ],
     hitos: [
-      { fecha: "2025-05", texto: "Se conocen las primeras grabaciones y el apodo de 'fontanera'." },
+      { fecha: "2025-05", texto: "Se conocen las primeras grabaciones y el apodo de «fontanera»." },
       { fecha: "2025-12-10", texto: "La UCO detiene a Leire Díez en una causa de la Audiencia Nacional." },
       { fecha: "2026-06", texto: "El juez Pedraz levanta parte del secreto del sumario." },
       { fecha: "2026-12-04", texto: "Anticorrupción pide citar a Santos Cerdán, Leire Díez y Javier Pérez Dolset antes de decidir si pide investigar a Pedro Sánchez." },
@@ -701,6 +713,7 @@ export const CASOS: Caso[] = [
     dinero: { cifra: "1.072.000 €", explicacion: "Pagados en negro por la reforma de la sede, según la sentencia." },
     defensa: "El PP ha negado siempre la existencia de una caja B y atribuye esas cuentas a Bárcenas. La Audiencia Nacional lo absolvió del delito fiscal.",
     fuentes: [
+      { titulo: "El Supremo confirma el delito fiscal en los papeles de Bárcenas y reduce las penas (CGPJ)", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Archivo-de-notas-de-prensa/El-Tribunal-Supremo-confirma-el-delito-de-defraudacion-tributaria-en-el-caso--Papeles-de-Barcenas--y-reduce-las-penas-al-apreciar-dilaciones-indebidas", tipo: "oficial" },
       { titulo: "El Supremo confirma que el PP reformó su sede con dinero negro (elDiario.es)", url: "https://www.eldiario.es/1_ae3326", tipo: "prensa" },
       { titulo: "El TS reduce las condenas y confirma al PP como responsable civil (Infobae / EFE)", url: "https://www.infobae.com/espana/agencias/2024/11/15/el-ts-reduce-las-condenas-de-los-papeles-de-barcenas-y-confirma-al-pp-responsable-civil/", tipo: "prensa" },
     ],
@@ -750,7 +763,7 @@ export const CASOS: Caso[] = [
     entradilla:
       "Macrocausa sobre la Diputación y el Ayuntamiento de Valencia en la etapa del PP. Tiene varias piezas: algunas con condenas firmes y otras con absoluciones.",
     resumen: [
-      "La investigación empezó en 2015 a partir de las grabaciones de Marcos Benavent, exgerente de la empresa pública Imelsa, que se llamó a sí mismo el 'yonqui del dinero'.",
+      "La investigación empezó en 2015 a partir de las grabaciones de Marcos Benavent, exgerente de la empresa pública Imelsa, que se llamó a sí mismo el «yonqui del dinero».",
       "En la primera sentencia, Benavent fue condenado a casi 8 años y el PP quedó absuelto como responsable civil. El Supremo ratificó esa condena en 2026 y Benavent entró en prisión en julio.",
       "En junio de 2026 la Audiencia de Valencia absolvió a los cinco acusados de la pieza sobre contratos de Cultura. Otras piezas, como la del presunto blanqueo en el grupo municipal del PP, siguen su curso.",
     ],
@@ -768,7 +781,7 @@ export const CASOS: Caso[] = [
     defensa: "El PP sostiene que no se benefició de las prácticas investigadas y ha salido absuelto o archivado en dos piezas. Benavent ha reconocido parte de los hechos.",
     fuentes: [
       { titulo: "Primera sentencia del caso Taula (Valencia Plaza)", url: "https://valenciaplaza.com/sentencia-thematica1", tipo: "prensa" },
-      { titulo: "El 'yonqui del dinero' ingresa en prisión (elDiario.es)", url: "https://www.eldiario.es/comunitat-valenciana/yonki-dinero-ingresa-carcel-picassent-valencia-cumplir-primera-condena-caso-taula_1_13414014.html", tipo: "prensa" },
+      { titulo: "El «yonqui del dinero» ingresa en prisión (elDiario.es)", url: "https://www.eldiario.es/comunitat-valenciana/yonki-dinero-ingresa-carcel-picassent-valencia-cumplir-primera-condena-caso-taula_1_13414014.html", tipo: "prensa" },
       { titulo: "Absueltos los acusados de la pieza E (elDiario.es)", url: "https://www.eldiario.es/1_cb54c3", tipo: "prensa" },
     ],
     actualizado: "2026-12-05",
@@ -973,15 +986,15 @@ export const CASOS: Caso[] = [
     entradilla:
       "Comisiones en operaciones urbanísticas de Santa Coloma de Gramenet, Badalona y Sant Andreu de Llavaneres. Unió a cargos del PSC y a hombres de confianza de Pujol. El Supremo confirmó las condenas en 2020.",
     resumen: [
-      "La trama operó en tres ayuntamientos de Barcelona. Según la sentencia, el exdiputado del PSC Luis Andrés García, 'Luigi', influía en las decisiones urbanísticas del Ayuntamiento de Santa Coloma.",
+      "La trama operó en tres ayuntamientos de Barcelona. Según la sentencia, el exdiputado del PSC Luis Andrés García, «Luigi», influía en las decisiones urbanísticas del Ayuntamiento de Santa Coloma.",
       "La Audiencia Nacional condenó en 2018 a los 11 acusados. Los exconsellers Macià Alavedra y Lluís Prenafeta reconocieron haber cobrado comisiones y pactaron con la Fiscalía.",
-      "El Supremo confirmó en diciembre de 2020 la condena del exalcalde Bartomeu Muñoz y rebajó la de 'Luigi' y otros dos condenados.",
+      "El Supremo confirmó en diciembre de 2020 la condena del exalcalde Bartomeu Muñoz y rebajó la de «Luigi» y otros dos condenados.",
     ],
     probado: ["Tráfico de influencias, cohecho y blanqueo en operaciones urbanísticas.", "Comisiones ocultas en sociedades en paraísos fiscales."],
     pendiente: [],
     personas: [
       { nombre: "Bartomeu Muñoz", papel: "Exalcalde de Santa Coloma de Gramenet (PSC)", estado: "condena_firme", detalle: "5 años, 8 meses y 28 días de prisión. Comiso de 1,14 millones." },
-      { nombre: "Luis Andrés García, 'Luigi'", papel: "Exdiputado del PSC", estado: "condena_firme", detalle: "7 años, 1 mes y 27 días en la Audiencia Nacional; el Supremo le rebajó la pena." },
+      { nombre: "Luis Andrés García, «Luigi»", papel: "Exdiputado del PSC", estado: "condena_firme", detalle: "7 años, 1 mes y 27 días en la Audiencia Nacional; el Supremo le rebajó la pena." },
       { nombre: "Lluís Prenafeta", papel: "Ex secretario de la Presidencia de la Generalitat (CDC)", estado: "condena_firme", detalle: "1 año, 11 meses y 27 días. Comiso de 5,19 millones. No recurrió." },
       { nombre: "Macià Alavedra", papel: "Exconseller de Economía (CDC)", estado: "condena_firme", detalle: "1 año, 11 meses y 27 días. Comiso de 3,24 millones. No recurrió." },
     ],
@@ -991,7 +1004,7 @@ export const CASOS: Caso[] = [
       { fecha: "2020-12-18", texto: "El Supremo confirma la condena del exalcalde de Santa Coloma." },
     ],
     dinero: { cifra: "9,6 millones €", explicacion: "Suma de los comisos a Muñoz, Alavedra y Prenafeta fijados por la Audiencia Nacional." },
-    defensa: "Muñoz y 'Luigi' recurrieron alegando falta de pruebas. Prenafeta y Alavedra reconocieron los hechos para rebajar su pena.",
+    defensa: "Muñoz y «Luigi» recurrieron alegando falta de pruebas. Prenafeta y Alavedra reconocieron los hechos para rebajar su pena.",
     fuentes: [
       { titulo: "La Audiencia Nacional condena a los 11 acusados de Pretoria (CGPJ)", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-Nacional-condena-a-penas-de-hasta-7-anos-a-los-once-acusados-en-la--operacion-Pretoria-", tipo: "oficial" },
       { titulo: "El Supremo confirma la pena del exalcalde de Santa Coloma (CGPJ)", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-la-pena-de-cinco-anos-y-ocho-meses-de-prision-al-exalcalde-de-Santa-Coloma-de-Gramenet-por-la--operacion-Pretoria--", tipo: "oficial" },
@@ -1171,6 +1184,7 @@ export const CASOS: Caso[] = [
     defensa: "Rus negó cualquier irregularidad y recurrió alegando que las contrataciones eran legales.",
     fuentes: [
       { titulo: "El Supremo confirma cinco años de prisión a Alfonso Rus (CGPJ)", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-cinco-anos-de-prision-al-expresidente-de-la-Diputacion-de-Valencia-Alfonso-Rus-en-el-caso-de-las-contrataciones-irregulares-de-personal-en-IMELSA-y-CIEGSA", tipo: "oficial" },
+      { titulo: "Rus, condenado por los «zombis» de Imelsa (Valencia Plaza)", url: "https://valenciaplaza.com/alfonso-rus-condenado-cinco-anos-carcel-zombies-imelsa", tipo: "prensa" },
     ],
     actualizado: "2026-12-06",
   },
@@ -1237,6 +1251,7 @@ export const CASOS: Caso[] = [
     ],
     defensa: "El exconsejero negó conocer los amaños y atribuyó la responsabilidad a la funcionaria.",
     fuentes: [
+      { titulo: "La Audiencia de Asturias ordena ejecutar la sentencia firme (CGPJ)", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/La-Audiencia-de-Asturias-ordena-la-ejecucion-de-la-sentencia-firme-del--caso-Marea--", tipo: "oficial" },
       { titulo: "El Supremo impone penas de hasta nueve años en el caso Marea (CGPJ)", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Sala-de-Prensa/Notas-de-prensa/El-Tribunal-Supremo-impone-penas-de-hasta-nueve-anos-de-prision-a-los-principales-acusados-del--caso-Marea--por-delitos-de-prevaricacion--malversacion--cohecho-y-falsedad", tipo: "oficial" },
     ],
     actualizado: "2026-12-06",
@@ -1367,7 +1382,7 @@ export const CASOS: Caso[] = [
     personas: [
       { nombre: "Francisco Camps", papel: "Expresidente de la Generalitat Valenciana (PP)", estado: "absuelto", detalle: "Absuelto en 2012 (trajes) y en 2024 (contratos)." },
       { nombre: "Francisco Correa", papel: "Cabecilla de la trama Gürtel", estado: "condena_firme", detalle: "Condenado tras aceptar la pena en la pieza de los contratos." },
-      { nombre: "Álvaro Pérez, 'El Bigotes'", papel: "Responsable de la trama en Valencia", estado: "condena_firme", detalle: "Condenado tras aceptar la pena." },
+      { nombre: "Álvaro Pérez, «El Bigotes»", papel: "Responsable de la trama en Valencia", estado: "condena_firme", detalle: "Condenado tras aceptar la pena." },
     ],
     hitos: [
       { fecha: "2012-01", texto: "Un jurado absuelve a Camps en la causa de los trajes." },
@@ -1509,6 +1524,7 @@ export const CASOS: Caso[] = [
     ],
     defensa: "Bustos negó haberse aprovechado de su condición de alcalde y defendió que no dio instrucciones para retirar las multas.",
     fuentes: [
+      { titulo: "La Audiencia de Barcelona condena al exalcalde de Sabadell por las multas (CGPJ)", url: "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/La-Audiencia-de-Barcelona-condena-al-exalcalde-de-Sabadell-y-al-intendente-de-la-Policia-Local-de-la-localidad-por-delitos-de-trafico-de-influencias", tipo: "oficial" },
       { titulo: "El Supremo confirma 3 años de cárcel para Bustos (Vozpópuli)", url: "https://www.vozpopuli.com/espana/supremo-prision-sabadell.html", tipo: "prensa" },
       { titulo: "Bustos tendrá que entrar en prisión (Ara)", url: "https://es.ara.cat/politica/manuel-bustos-tendra-entrar-prision-mes-caso-mercurio_1_4214099.html", tipo: "prensa" },
     ],
@@ -1523,7 +1539,7 @@ export const CASOS: Caso[] = [
     tribunal: "Audiencia de Sevilla y Tribunal Supremo",
     periodo: "2006 a 2011",
     entradilla:
-      "La empresa de capital riesgo de la Junta repartió préstamos sin control, incluido uno de 100.000 euros para una línea de 'aceitunas eróticas'. Su expresidente acumula varias condenas.",
+      "La empresa de capital riesgo de la Junta repartió préstamos sin control, incluido uno de 100.000 euros para una línea de «aceitunas eróticas». Su expresidente acumula varias condenas.",
     resumen: [
       "La investigación sobre Invercaria empezó en 2012 y se dividió en muchas piezas, una por cada préstamo o ayuda sospechosa.",
       "En 2022 el Supremo confirmó la primera condena firme: 3 años y medio de prisión para el expresidente Tomás Pérez-Sauquillo por un préstamo arbitrario de 100.000 euros a la empresa Aceitunas Tatis.",
