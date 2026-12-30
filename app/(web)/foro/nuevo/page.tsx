@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import { redirect } from "next/navigation";
 import { CATEGORIAS_FORO } from "@/lib/foro";
-import { usuarioActual } from "@/lib/sesion";
+import { clienteServicio, usuarioActual } from "@/lib/sesion";
 import { FormularioHilo } from "./FormularioHilo";
 
 export const metadata: Metadata = { title: "Abrir un tema en el foro", robots: { index: false } };
 
 export default async function NuevoHilo({ searchParams }: { searchParams: Promise<{ categoria?: string }> }) {
+  if (!clienteServicio()) notFound();
   const usuario = await usuarioActual();
   if (!usuario) redirect("/cuenta?volver=/foro/nuevo");
   const { categoria } = await searchParams;

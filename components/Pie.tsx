@@ -1,14 +1,16 @@
 import Link from "next/link";
 import { Boletin } from "./Boletin";
+import { clienteServicio } from "@/lib/sesion";
 import { TITULAR } from "@/lib/monetizacion";
 import { SITE } from "@/lib/site";
 import { fechaLarga } from "@/lib/formato";
 import { ultimaActualizacion } from "@/lib/consultas";
 
 export function Pie() {
+  const participar = clienteServicio() !== null;
   return (
     <footer className="pie">
-      {process.env.SUPABASE_URL && process.env.SUPABASE_SERVICE_ROLE_KEY && (
+      {participar && (
         <div className="contenedor pie-boletin">
           <Boletin variante="pie" />
         </div>
@@ -61,9 +63,9 @@ export function Pie() {
             <li><Link href="/metodologia">Cómo trabajamos</Link></li>
             <li><Link href="/financiacion">Quién nos paga</Link></li>
             <li><Link href="/rectificar">Pedir una rectificación</Link></li>
-            <li><Link href="/normas">Normas de los comentarios</Link></li>
-            <li><Link href="/cuenta">Tu cuenta</Link></li>
-            <li><Link href="/foro">Foro</Link></li>
+            {participar && <li><Link href="/normas">Normas de los comentarios</Link></li>}
+            {participar && <li><Link href="/cuenta">Tu cuenta</Link></li>}
+            {participar && <li><Link href="/foro">Foro</Link></li>}
             {TITULAR && <li><Link href="/miembros">Hazte miembro</Link></li>}
             {TITULAR && <li><Link href="/anunciate">Anúnciate</Link></li>}
           </ul>

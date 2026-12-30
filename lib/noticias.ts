@@ -18,6 +18,10 @@ export interface Noticia {
   motivoRevision?: string;
   creada: string;
   publicada?: string;
+  /** Día en que pasó, si la noticia se añadió después (archivo). `publicada` es siempre la fecha real en que salió en la web. */
+  hecho?: string;
+  /** Enlaces a páginas propias relacionadas */
+  relacionado?: { texto: string; ruta: string }[];
   modelo?: string;
   /** true si una persona la aprobó desde /admin */
   revisada?: boolean;
@@ -50,6 +54,18 @@ export function todasLasNoticias(): Noticia[] {
 export function noticiasPublicadas(): Noticia[] {
   return todasLasNoticias()
     .filter((n) => n.estado === "publicada")
+    .sort((a, b) => diaNoticia(b).localeCompare(diaNoticia(a)) || (b.importancia ?? 0) - (a.importancia ?? 0) || (b.publicada ?? b.creada).localeCompare(a.publicada ?? a.creada));
+}
+
+/** Día del que trata la noticia: el del hecho si es de archivo; si no, el de publicación. */
+export function diaNoticia(n: Noticia): string {
+  return n.hecho ?? (n.publicada ?? n.creada).slice(0, 10);
+}
+
+/** Por fecha real de publicación y sin el archivo: para RSS y Google Noticias. */
+export function noticiasRecientes(): Noticia[] {
+  return noticiasPublicadas()
+    .filter((n) => !n.hecho || Date.parse(n.publicada ?? n.creada) - Date.parse(n.hecho) < 3 * 86400000)
     .sort((a, b) => (b.publicada ?? b.creada).localeCompare(a.publicada ?? a.creada));
 }
 
@@ -59,9 +75,12 @@ export function noticia(slug: string): Noticia | undefined {
 
 /** Cambia el estado de una noticia (lo usa el panel de administración). */
 export function cambiarEstado(slug: string, estado: EstadoNoticia, cambios?: Partial<Pick<Noticia, "titulo" | "entradilla">>) {
-  const lista = [...todasLasNoticias()];
-  const i = lista.findIndex((n) => n.slug === slug);
-  if (i < 0) return false;
+  // En vivos solo se guardan las del servidor y las cambiadas aquí, para que las de arranque se sigan actualizando con git
+  const original = noticia(slug);
+  if (!original) return false;
+  const lista = [...leerUna(path.join(process.cwd(), "datos", "vivos", RELATIVO))];
+  let i = lista.findIndex((n) => n.slug === slug);
+  if (i < 0) i = lista.push(original) - 1;
   lista[i] = {
     ...lista[i],
     ...cambios,

@@ -22,11 +22,13 @@ import { DEUDA_FUENTE, DEUDA_TOTAL } from "@/lib/data/deuda";
 import { CONGRESO_2026 } from "@/lib/data/pactos";
 import { PARTIDOS } from "@/lib/data/partidos";
 import { fechaLarga } from "@/lib/formato";
+import { clienteServicio } from "@/lib/sesion";
 import { votacionesCongreso } from "@/lib/datos";
 import { BarraVoto } from "@/components/Graficos";
 import { resultadoDe } from "@/lib/votaciones";
 
 export default function Portada() {
+  const participar = clienteServicio() !== null;
   const ultimasNoticias = noticiasPublicadas().slice(0, 4);
   const ultimasVotaciones = (votacionesCongreso()?.votaciones ?? []).filter((v) => v.titulo).slice(0, 4);
   const casos = todosLosCasos();
@@ -288,16 +290,32 @@ export default function Portada() {
 
       <section className="seccion seccion-participa" aria-labelledby="titulo-participa">
         <div className="contenedor">
-          <h2 id="titulo-participa">Opina, debate y vigila a tu ayuntamiento</h2>
+          <h2 id="titulo-participa">{participar ? "Opina, debate y vigila a tu ayuntamiento" : "Compara, vota y vigila a tu ayuntamiento"}</h2>
           <ul className="tarjetas-info">
-            <li>
-              <h3>Tu opinión en cada ficha</h3>
-              <p>Cada caso, votación, partido y ayuntamiento tiene su votación y su debate. Di qué habrías votado tú.</p>
-            </li>
-            <li>
-              <h3>Foro con normas</h3>
-              <p>Debate con argumentos: se critica todo, pero sin insultos. <Link href="/foro">Entrar al foro</Link>.</p>
-            </li>
+            {participar && (
+              <>
+                <li>
+                  <h3>Tu opinión en cada ficha</h3>
+                  <p>Cada caso, votación, partido y ayuntamiento tiene su votación y su debate. Di qué habrías votado tú.</p>
+                </li>
+                <li>
+                  <h3>Foro con normas</h3>
+                  <p>Debate con argumentos: se critica todo, pero sin insultos. <Link href="/foro">Entrar al foro</Link>.</p>
+                </li>
+              </>
+            )}
+            {!participar && (
+              <>
+                <li>
+                  <h3>Test de votaciones</h3>
+                  <p>Di qué habrías votado tú en el Congreso y mira con qué grupos coincides. <Link href="/test">Hacer el test</Link>.</p>
+                </li>
+                <li>
+                  <h3>Qué te da cada partido</h3>
+                  <p>Las propuestas de los programas según tu situación. <Link href="/programas">Comparar programas</Link>.</p>
+                </li>
+              </>
+            )}
             <li>
               <h3>Tu municipio</h3>
               <p>Los 8.132 ayuntamientos, sus contratos y sus distritos. <Link href="/municipios">Busca el tuyo</Link>.</p>

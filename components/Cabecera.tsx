@@ -3,10 +3,11 @@ import { CabeceraMarco } from "./CabeceraMarco";
 import { Navegacion } from "./Navegacion";
 import { todasLasPersonas, todosLosCasos } from "@/lib/consultas";
 import Link from "next/link";
-import { usuarioActual } from "@/lib/sesion";
+import { clienteServicio, usuarioActual } from "@/lib/sesion";
 
 export async function Cabecera() {
   const usuario = await usuarioActual();
+  const participar = clienteServicio() !== null;
   // Índice ligero para el buscador: solo títulos, nombres y estados
   const indice = [
     ...todosLosCasos().map((c) => ({
@@ -33,11 +34,13 @@ export async function Cabecera() {
         <Link href="/" className="marca" aria-label="Sin Bando, ir a la portada">
           <span>Sin</span>Bando
         </Link>
-        <Navegacion />
+        <Navegacion foro={participar} />
         <Buscador indice={indice} />
-        <Link href="/cuenta" className="cuenta-boton" data-dentro={usuario ? "si" : undefined}>
-          {usuario ? usuario.alias ?? "Tu cuenta" : "Entrar"}
-        </Link>
+        {participar && (
+          <Link href="/cuenta" className="cuenta-boton" data-dentro={usuario ? "si" : undefined}>
+            {usuario ? usuario.alias ?? "Tu cuenta" : "Entrar"}
+          </Link>
+        )}
       </div>
     </CabeceraMarco>
   );

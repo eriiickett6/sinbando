@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { usuarioActual } from "@/lib/sesion";
+import { notFound } from "next/navigation";
+import { clienteServicio, usuarioActual } from "@/lib/sesion";
 import { salir } from "./acciones";
 import { FormularioAlias, FormularioEntrar } from "./Formularios";
 
 export const metadata: Metadata = { title: "Tu cuenta", robots: { index: false } };
 
 export default async function PaginaCuenta({ searchParams }: { searchParams: Promise<{ volver?: string; error?: string }> }) {
+  if (!clienteServicio()) notFound();
   const { volver: v, error } = await searchParams;
   const volver = typeof v === "string" && /^\/[a-z0-9/-]*$/i.test(v) ? v : "/noticias";
   const usuario = await usuarioActual();

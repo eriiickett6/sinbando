@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { clienteServicio } from "@/lib/sesion";
 import { notFound } from "next/navigation";
 import { ListaHilos } from "@/components/ListaHilos";
 import { CATEGORIAS_FORO, categoriaForo } from "@/lib/foro";
@@ -13,6 +14,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
 }
 
 export default async function CategoriaForo({ params }: { params: Params }) {
+  if (!clienteServicio()) notFound();
   const c = categoriaForo((await params).categoria);
   if (!c) notFound();
   const hilos = await hilosForo(c.slug, 100);

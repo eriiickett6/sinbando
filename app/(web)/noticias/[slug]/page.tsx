@@ -48,7 +48,8 @@ export default async function PaginaNoticia({ params }: Props) {
       <header className="pagina-cabeza">
         <p className="noticia-meta">
           <span className="noticia-tipo" data-tipo={n.tipo}>{n.tipo === "oficial" ? "Fuente oficial" : "Resumen de prensa"}</span>
-          <time dateTime={fecha}>{fechaLarga(fecha.slice(0, 10))}</time>
+          <time dateTime={n.hecho ?? fecha}>{fechaLarga(n.hecho ?? fecha.slice(0, 10))}</time>
+          {n.hecho && <span>Publicada aquí el <time dateTime={fecha}>{fechaLarga(fecha.slice(0, 10))}</time></span>}
         </p>
         <h1>{n.titulo}</h1>
         <p className="noticia-entradilla">{n.entradilla}</p>
@@ -59,6 +60,14 @@ export default async function PaginaNoticia({ params }: Props) {
           <p key={i}>{p}</p>
         ))}
       </div>
+
+      {n.relacionado && n.relacionado.length > 0 && (
+        <ul className="lista-simple noticia-relacionado">
+          {n.relacionado.map((r) => (
+            <li key={r.ruta}><Link href={r.ruta}>{r.texto}</Link></li>
+          ))}
+        </ul>
+      )}
 
       {partidos.length > 0 && (
         <p className="nota">
@@ -89,10 +98,11 @@ export default async function PaginaNoticia({ params }: Props) {
       <aside className="aviso-ia" aria-label="Cómo se ha hecho esta noticia">
         <p>
           <strong>Noticia redactada con inteligencia artificial</strong> (Claude, de Anthropic) a partir de las fuentes enlazadas arriba.
+          {n.hecho && ` Es una noticia de archivo: cuenta algo que pasó el ${fechaLarga(n.hecho)} y la publicamos el ${fechaLarga(fecha.slice(0, 10))}.`}
           {n.revisada
             ? " Una persona de la redacción la revisó antes de publicarla."
             : n.tipo === "oficial"
-              ? " Se publica de forma automática porque procede de una fuente oficial."
+              ? " Procede de una fuente oficial."
               : " Se basa en lo publicado por los medios enlazados."}{" "}
           Puede contener errores: ante cualquier duda, manda lo que diga la fuente original.{" "}
           <Link href="/rectificar">Avísanos si ves un error</Link>.

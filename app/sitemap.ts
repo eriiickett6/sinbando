@@ -11,12 +11,13 @@ import { senadoXVI } from "@/lib/senadores";
 import { CATEGORIAS_FORO } from "@/lib/foro";
 import { hilosForo } from "@/lib/foro-datos";
 import { noticiasPublicadas } from "@/lib/noticias";
+import { clienteServicio } from "@/lib/sesion";
 import { TITULAR } from "@/lib/monetizacion";
 import { SITE } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 
-const FIJAS = ["", "/noticias", "/casos", "/guias", "/pactometro", "/como-se-elige-presidente", "/mocion-de-censura", "/diccionario", "/como-funciona", "/test", "/programas", "/partidos", "/personas", "/dinero", "/videos", "/documentales", "/negociacion", "/gobiernos", "/pactos", "/comunidades", "/congreso", "/sueldo-diputados", "/sueldos", "/senado", "/parlamentos", "/votaciones", "/leyes", "/municipios", "/documentos", "/foro", ...(TITULAR ? ["/miembros", "/anunciate"] : []), "/metodologia", "/financiacion", "/normas"];
+const FIJAS = ["", "/noticias", "/casos", "/guias", "/pactometro", "/como-se-elige-presidente", "/mocion-de-censura", "/diccionario", "/como-funciona", "/test", "/programas", "/partidos", "/personas", "/dinero", "/videos", "/documentales", "/negociacion", "/gobiernos", "/pactos", "/comunidades", "/congreso", "/sueldo-diputados", "/sueldos", "/senado", "/parlamentos", "/votaciones", "/leyes", "/municipios", "/documentos", ...(clienteServicio() ? ["/foro", "/normas"] : []), ...(TITULAR ? ["/miembros", "/anunciate"] : []), "/metodologia", "/financiacion"];
 
 // Solo entran páginas con contenido propio. Los municipios sin cargos ni contratos no se envían: a Google le parecerían páginas vacías.
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

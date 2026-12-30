@@ -8,14 +8,7 @@ type Comentario = { id: string; alias: string; texto: string; respuesta_a: strin
 
 export async function Comentarios({ hilo, ruta, titulo = "Comentarios", invitacion }: { hilo: string; ruta: string; titulo?: string; invitacion?: string }) {
   const sb = clienteServicio();
-  if (!sb) {
-    return (
-      <section className="bloque comentarios" aria-labelledby="t-comentarios">
-        <h2 id="t-comentarios">{titulo}</h2>
-        <p className="nota">Los comentarios se activarán muy pronto.</p>
-      </section>
-    );
-  }
+  if (!sb) return null;
   const [{ data }, usuario] = await Promise.all([
     sb.from("comentarios").select("id, alias, texto, respuesta_a, creado").eq("noticia", hilo).eq("estado", "visible").order("creado").limit(500),
     usuarioActual(),

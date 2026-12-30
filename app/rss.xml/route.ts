@@ -1,11 +1,11 @@
-import { noticiasPublicadas } from "@/lib/noticias";
+import { noticiasRecientes } from "@/lib/noticias";
 import { SITE } from "@/lib/site";
 import { respuestaXml, xml } from "@/lib/xml";
 
 export const dynamic = "force-dynamic";
 
 export function GET() {
-  const items = noticiasPublicadas().slice(0, 50).map((n) => {
+  const items = noticiasRecientes().slice(0, 50).map((n) => {
     const url = `${SITE.url}/noticias/${n.slug}`;
     return `<item><title>${xml(n.titulo)}</title><link>${xml(url)}</link><guid isPermaLink="true">${xml(url)}</guid><description>${xml(n.entradilla)}</description><pubDate>${new Date(n.publicada ?? n.creada).toUTCString()}</pubDate></item>`;
   });

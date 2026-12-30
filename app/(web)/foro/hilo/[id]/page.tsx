@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { clienteServicio } from "@/lib/sesion";
 import { notFound } from "next/navigation";
 import { Comentarios } from "@/components/Comentarios";
 import { Opinion } from "@/components/Opinion";
@@ -15,6 +16,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
 }
 
 export default async function HiloForo({ params }: { params: Params }) {
+  if (!clienteServicio()) notFound();
   const h = await hiloForo((await params).id);
   if (!h) notFound();
   const c = categoriaForo(h.categoria);

@@ -3,6 +3,37 @@
   "tipo": "prensa",
   "estado": "publicada",
   "modelo": "claude-opus-5-6",
+  "slug": "2026-12-30-supremo-avala-no-imputar-a-mazon",
+  "titulo": "El Supremo respalda que no se impute a Carlos Mazón por la dana",
+  "entradilla": "Dice que la decisión del tribunal valenciano estaba bien razonada.",
+  "parrafos": [
+   "Una asociación se había querellado contra los cinco jueces del Tribunal Superior de Justicia valenciano que rechazaron investigar al expresidente. El Supremo archiva esa querella.",
+   "El tribunal añade que no basta con que una conducta política sea discutible para que sea delito. La causa sigue abierta en Catarroja con dos investigados: la exconsellera Salomé Pradas y su número dos, Emilio Argüeso.",
+   "En las inundaciones del 29 de octubre de 2024 murieron 233 personas en la provincia de Valencia, según el recuento oficial."
+  ],
+  "partidos": [
+   "pp"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "importancia": 5,
+  "fuentes": [
+   {
+    "medio": "El Debate",
+    "titulo": "El Supremo avala no imputar a Carlos Mazón",
+    "url": "https://www.eldebate.com/espana/comunidad-valenciana/20261230/supremo-avala-no-imputar-carlos-mazon-dana-valencia_496638.html"
+   },
+   {
+    "medio": "Infobae",
+    "titulo": "Las víctimas de la dana bajan de 234 a 233",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/24/las-victimas-de-la-dana-bajan-de-234-a-233-al-estimar-la-audiencia-de-valencia-un-recurso-de-argueso/"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
   "slug": "2026-12-29-investidura-feijoo-12-y-13-de-enero",
   "titulo": "El rey propone a Feijóo y la investidura será el 12 y el 13 de enero",
   "entradilla": "PP, UPN y Vox suman 186 votos, diez más de los que hacen falta en la primera votación.",
@@ -185,8 +216,8 @@
   "partidos": [
    "psoe"
   ],
-  "creada": "2026-12-25T10:00:00Z",
-  "publicada": "2026-12-25T10:00:00Z",
+  "creada": "2026-12-26T12:40:46Z",
+  "publicada": "2026-12-26T12:40:46Z",
   "importancia": 4,
   "fuentes": [
    {
@@ -194,7 +225,8 @@
     "titulo": "El juez archiva la causa contra Barrabés",
     "url": "https://www.elespanol.com/espana/tribunales/20261225/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-anos-investigado/1003744507553_0.html"
    }
-  ]
+  ],
+  "hecho": "2026-12-25"
  },
  {
   "tipo": "prensa",
@@ -216,8 +248,8 @@
    "pnv",
    "bildu"
   ],
-  "creada": "2026-12-25T09:00:00Z",
-  "publicada": "2026-12-25T09:00:00Z",
+  "creada": "2026-12-26T12:40:46Z",
+  "publicada": "2026-12-26T12:40:46Z",
   "importancia": 3,
   "fuentes": [
    {
@@ -230,7 +262,8 @@
     "titulo": "Todas las reacciones al discurso del rey",
     "url": "https://www.democrata.es/politica/reacciones-discurso-rey-navidad-2026/"
    }
-  ]
+  ],
+  "hecho": "2026-12-25"
  },
  {
   "tipo": "prensa",
@@ -250,8 +283,8 @@
    "psoe",
    "upn"
   ],
-  "creada": "2026-12-23T18:00:00Z",
-  "publicada": "2026-12-23T18:00:00Z",
+  "creada": "2026-12-25T20:34:39Z",
+  "publicada": "2026-12-25T20:34:39Z",
   "importancia": 5,
   "fuentes": [
    {
@@ -264,68 +297,8 @@
     "titulo": "El Rey fija la ronda de consultas para los días 28 y 29 de diciembre",
     "url": "https://www.democrata.es/politica/el-rey-fija-la-ronda-de-consultas-para-los-dias-28-y-29-de-diciembre-y-activa-el-calendario-de-la-investidura/"
    }
-  ]
- },
- {
-  "tipo": "prensa",
-  "estado": "publicada",
-  "modelo": "claude-opus-5-6",
-  "slug": "2026-12-23-psoe-pide-prision-condenados-kitchen",
-  "titulo": "El PSOE pide prisión provisional para Fernández Díaz y otros cuatro condenados por Kitchen",
-  "entradilla": "La sentencia no es firme y los condenados han anunciado que la recurrirán.",
-  "parrafos": [
-   "El PSOE, que ejerce la acusación, pidió el 23 de diciembre a la Audiencia Nacional que envíe ya a prisión al exministro Jorge Fernández Díaz, a Francisco Martínez, Eugenio Pino, José Manuel Villarejo y Andrés Gómez Gordo. Alega riesgo de fuga.",
-   "El tribunal tiene que decidirlo. Los condenados pueden recurrir ante la Sala de Apelación de la Audiencia Nacional y, después, ante el Supremo."
   ],
-  "partidos": [
-   "pp",
-   "psoe"
-  ],
-  "creada": "2026-12-23T17:00:00Z",
-  "publicada": "2026-12-23T17:00:00Z",
-  "importancia": 4,
-  "fuentes": [
-   {
-    "medio": "Estrella Digital",
-    "titulo": "El PSOE pide prisión para Fernández Díaz y Villarejo",
-    "url": "https://www.estrelladigital.es/espana/tribunales/psoe-pide-prision-fernandez-diaz-villarejo-riesgo-fuga-kitchen-audiencia-nacional/20261223163600455596.html"
-   },
-   {
-    "medio": "El Progreso",
-    "titulo": "El PSOE pide el ingreso en prisión",
-    "url": "https://elprogreso.es/espana/psoe-pide-ingreso-provisional-prision-fernandez-diaz-otros-condenados-caso-kitchen/202612231337562022843.html"
-   }
-  ]
- },
- {
-  "tipo": "prensa",
-  "estado": "publicada",
-  "modelo": "claude-opus-5-6",
-  "slug": "2026-12-23-caso-montoro-se-queda-en-tarragona",
-  "titulo": "El caso Montoro se queda en Tarragona",
-  "entradilla": "La Audiencia rechaza llevar la causa a Madrid. El juez podrá citar a declarar al exministro.",
-  "parrafos": [
-   "La Audiencia de Tarragona ha rechazado las peticiones de las defensas y confirma que un juzgado de la ciudad seguirá con la investigación a Cristóbal Montoro y al despacho Equipo Económico.",
-   "El juez investiga si el despacho cobraba a empresas a cambio de cambios en las leyes. Montoro todavía no ha declarado y no hay juicio a la vista. Equipo Económico niega los hechos."
-  ],
-  "partidos": [
-   "pp"
-  ],
-  "creada": "2026-12-23T13:00:00Z",
-  "publicada": "2026-12-23T13:00:00Z",
-  "importancia": 4,
-  "fuentes": [
-   {
-    "medio": "elDiario.es",
-    "titulo": "El caso Montoro se queda en Tarragona",
-    "url": "https://www.eldiario.es/catalunya/audiencia-confirma-caso-montoro-queda-tarragona-rechaza-investigue-madrid_1_13735473.html"
-   },
-   {
-    "medio": "Infobae, con EFE",
-    "titulo": "Seguirá en manos de un juez de Tarragona",
-    "url": "https://www.infobae.com/espana/agencias/2026/12/23/la-investigacion-del-caso-montoro-seguira-en-manos-de-un-juez-de-tarragona/"
-   }
-  ]
+  "hecho": "2026-12-23"
  },
  {
   "tipo": "oficial",
@@ -342,8 +315,8 @@
   "partidos": [
    "pp"
   ],
-  "creada": "2026-12-23T12:00:00Z",
-  "publicada": "2026-12-23T12:00:00Z",
+  "creada": "2026-12-25T20:34:39Z",
+  "publicada": "2026-12-25T20:34:39Z",
   "importancia": 5,
   "fuentes": [
    {
@@ -356,7 +329,71 @@
     "titulo": "La Audiencia Nacional absuelve a Ignacio González en el caso Lezo",
     "url": "https://estrelladigital.es/espana/tribunales/audiencia-nacional-absuelve-ignacio-gonzalez-caso-lezo-campo-golf-canal-isabel-ii/20261224061500455629.html"
    }
-  ]
+  ],
+  "hecho": "2026-12-23"
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-12-23-psoe-pide-prision-condenados-kitchen",
+  "titulo": "El PSOE pide prisión provisional para Fernández Díaz y otros cuatro condenados por Kitchen",
+  "entradilla": "La sentencia no es firme y los condenados han anunciado que la recurrirán.",
+  "parrafos": [
+   "El PSOE, que ejerce la acusación, pidió el 23 de diciembre a la Audiencia Nacional que envíe ya a prisión al exministro Jorge Fernández Díaz, a Francisco Martínez, Eugenio Pino, José Manuel Villarejo y Andrés Gómez Gordo. Alega riesgo de fuga.",
+   "El tribunal tiene que decidirlo. Los condenados pueden recurrir ante la Sala de Apelación de la Audiencia Nacional y, después, ante el Supremo."
+  ],
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "creada": "2026-12-26T12:40:46Z",
+  "publicada": "2026-12-26T12:40:46Z",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Estrella Digital",
+    "titulo": "El PSOE pide prisión para Fernández Díaz y Villarejo",
+    "url": "https://www.estrelladigital.es/espana/tribunales/psoe-pide-prision-fernandez-diaz-villarejo-riesgo-fuga-kitchen-audiencia-nacional/20261223163600455596.html"
+   },
+   {
+    "medio": "El Progreso",
+    "titulo": "El PSOE pide el ingreso en prisión",
+    "url": "https://elprogreso.es/espana/psoe-pide-ingreso-provisional-prision-fernandez-diaz-otros-condenados-caso-kitchen/202612231337562022843.html"
+   }
+  ],
+  "hecho": "2026-12-23"
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-12-23-caso-montoro-se-queda-en-tarragona",
+  "titulo": "El caso Montoro se queda en Tarragona",
+  "entradilla": "La Audiencia rechaza llevar la causa a Madrid. El juez podrá citar a declarar al exministro.",
+  "parrafos": [
+   "La Audiencia de Tarragona ha rechazado las peticiones de las defensas y confirma que un juzgado de la ciudad seguirá con la investigación a Cristóbal Montoro y al despacho Equipo Económico.",
+   "El juez investiga si el despacho cobraba a empresas a cambio de cambios en las leyes. Montoro todavía no ha declarado y no hay juicio a la vista. Equipo Económico niega los hechos."
+  ],
+  "partidos": [
+   "pp"
+  ],
+  "creada": "2026-12-26T12:40:46Z",
+  "publicada": "2026-12-26T12:40:46Z",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "elDiario.es",
+    "titulo": "El caso Montoro se queda en Tarragona",
+    "url": "https://www.eldiario.es/catalunya/audiencia-confirma-caso-montoro-queda-tarragona-rechaza-investigue-madrid_1_13735473.html"
+   },
+   {
+    "medio": "Infobae, con EFE",
+    "titulo": "Seguirá en manos de un juez de Tarragona",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/23/la-investigacion-del-caso-montoro-seguira-en-manos-de-un-juez-de-tarragona/"
+   }
+  ],
+  "hecho": "2026-12-23"
  },
  {
   "tipo": "prensa",
@@ -376,8 +413,8 @@
    "compromis",
    "upn"
   ],
-  "creada": "2026-12-22T10:00:00Z",
-  "publicada": "2026-12-22T10:00:00Z",
+  "creada": "2026-12-26T12:40:46Z",
+  "publicada": "2026-12-26T12:40:46Z",
   "importancia": 3,
   "fuentes": [
    {
@@ -390,7 +427,8 @@
     "titulo": "El nuevo Congreso tendrá diez grupos",
     "url": "https://www.infobae.com/espana/agencias/2026/12/22/el-nuevo-congreso-tendra-diez-grupos-parlamentarios-uno-mas-que-la-pasada-legislatura-e-igualando-el-record-de-2019/"
    }
-  ]
+  ],
+  "hecho": "2026-12-22"
  },
  {
   "tipo": "prensa",
@@ -408,8 +446,8 @@
    "pp",
    "psoe"
   ],
-  "creada": "2026-12-21T10:00:00Z",
-  "publicada": "2026-12-21T10:00:00Z",
+  "creada": "2026-12-26T12:40:46Z",
+  "publicada": "2026-12-26T12:40:46Z",
   "importancia": 4,
   "fuentes": [
    {
@@ -422,7 +460,8 @@
     "titulo": "Vox lleva al Supremo las elecciones en Melilla",
     "url": "https://www.infobae.com/espana/2026/12/15/vox-lleva-al-tribunal-supremo-su-impugnacion-de-las-elecciones-en-melilla-tras-el-rechazo-de-la-junta-electoral-central/"
    }
-  ]
+  ],
+  "hecho": "2026-12-21"
  },
  {
   "tipo": "prensa",
@@ -438,8 +477,8 @@
   "partidos": [
    "psoe"
   ],
-  "creada": "2026-12-20T10:00:00Z",
-  "publicada": "2026-12-20T10:00:00Z",
+  "creada": "2026-12-26T12:40:46Z",
+  "publicada": "2026-12-26T12:40:46Z",
   "importancia": 3,
   "fuentes": [
    {
@@ -447,7 +486,8 @@
     "titulo": "Armengol aplaza la decisión sobre las primarias",
     "url": "https://theobjective.com/espana/politica/2026-12-20/guerra-psoe-armengol-primarias-sucesion-sanchez/"
    }
-  ]
+  ],
+  "hecho": "2026-12-20"
  },
  {
   "tipo": "prensa",
@@ -465,8 +505,8 @@
    "pp",
    "psoe"
   ],
-  "creada": "2026-12-18T10:00:00Z",
-  "publicada": "2026-12-18T10:00:00Z",
+  "creada": "2026-12-26T12:40:46Z",
+  "publicada": "2026-12-26T12:40:46Z",
   "importancia": 4,
   "fuentes": [
    {
@@ -474,38 +514,8 @@
     "titulo": "Anticorrupción pide 43 años para el cuñado de Barberá",
     "url": "https://www.democrata.es/tribunales/caso-azud-anticorrupcion-cunado-rita-barbera-alfonso-grau/"
    }
-  ]
- },
- {
-  "tipo": "prensa",
-  "estado": "publicada",
-  "slug": "2026-12-15-begona-gomez-juicio-jurado-2027",
-  "titulo": "El juicio con jurado a Begoña Gómez, previsto para después del verano de 2027",
-  "entradilla": "La causa ya está en la Audiencia Provincial de Madrid, que ha rechazado el recurso de su asesora Cristina Álvarez.",
-  "parrafos": [
-   "El Juzgado de Instrucción 41 envió la causa a la Audiencia Provincial de Madrid el 9 de diciembre. El magistrado Ignacio de Torres, de la Sección Segunda, presidirá el jurado de nueve ciudadanos.",
-   "Begoña Gómez está acusada de tráfico de influencias y malversación, y mantiene la presunción de inocencia. Su defensa pide la absolución.",
-   "El juicio todavía no tiene fecha. Según fuentes judiciales citadas por la prensa, se celebraría presumiblemente después del verano de 2027."
   ],
-  "partidos": [
-   "psoe"
-  ],
-  "creada": "2026-12-15T18:00:00Z",
-  "publicada": "2026-12-15T18:00:00Z",
-  "importancia": 4,
-  "fuentes": [
-   {
-    "medio": "Vozpópuli",
-    "titulo": "El jurado de Begoña Gómez arrancará la vista oral por corrupción tras el verano",
-    "url": "https://www.vozpopuli.com/tribunales/el-jurado-de-begona-gomez-arrancara-la-vista-oral-por-corrupcion-tras-el-verano.html"
-   },
-   {
-    "medio": "Estrella Digital",
-    "titulo": "La Audiencia de Madrid tumba el recurso de la asesora de Begoña Gómez",
-    "url": "https://www.estrelladigital.es/espana/tribunales/audiencia-madrid-rechaza-recurso-asesora-begona-gomez-juicio-jurado/20261215171619455208.html"
-   }
-  ],
-  "modelo": "claude-opus-5-5"
+  "hecho": "2026-12-18"
  },
  {
   "tipo": "prensa",
@@ -521,8 +531,8 @@
   "partidos": [
    "pp"
   ],
-  "creada": "2026-12-15T13:00:00Z",
-  "publicada": "2026-12-15T13:00:00Z",
+  "creada": "2026-12-16T05:35:58Z",
+  "publicada": "2026-12-16T05:35:58Z",
   "importancia": 5,
   "fuentes": [
    {
@@ -536,7 +546,40 @@
     "url": "https://www.elconstitucional.es/es/nacional/tribunales/caso-kitchen-ya-tiene-sentencia-12-anos-3-meses-carcel-fernandez-diaz-francisco-martinez-cupula-interior-gobierno-rajoy_12357_102.html"
    }
   ],
-  "modelo": "claude-opus-5-5"
+  "modelo": "claude-opus-5-5",
+  "hecho": "2026-12-15"
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "slug": "2026-12-15-begona-gomez-juicio-jurado-2027",
+  "titulo": "El juicio con jurado a Begoña Gómez, previsto para después del verano de 2027",
+  "entradilla": "La causa ya está en la Audiencia Provincial de Madrid, que ha rechazado el recurso de su asesora Cristina Álvarez.",
+  "parrafos": [
+   "El Juzgado de Instrucción 41 envió la causa a la Audiencia Provincial de Madrid el 9 de diciembre. El magistrado Ignacio de Torres, de la Sección Segunda, presidirá el jurado de nueve ciudadanos.",
+   "Begoña Gómez está acusada de tráfico de influencias y malversación, y mantiene la presunción de inocencia. Su defensa pide la absolución.",
+   "El juicio todavía no tiene fecha. Según fuentes judiciales citadas por la prensa, se celebraría presumiblemente después del verano de 2027."
+  ],
+  "partidos": [
+   "psoe"
+  ],
+  "creada": "2026-12-16T05:35:58Z",
+  "publicada": "2026-12-16T05:35:58Z",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Vozpópuli",
+    "titulo": "El jurado de Begoña Gómez arrancará la vista oral por corrupción tras el verano",
+    "url": "https://www.vozpopuli.com/tribunales/el-jurado-de-begona-gomez-arrancara-la-vista-oral-por-corrupcion-tras-el-verano.html"
+   },
+   {
+    "medio": "Estrella Digital",
+    "titulo": "La Audiencia de Madrid tumba el recurso de la asesora de Begoña Gómez",
+    "url": "https://www.estrelladigital.es/espana/tribunales/audiencia-madrid-rechaza-recurso-asesora-begona-gomez-juicio-jurado/20261215171619455208.html"
+   }
+  ],
+  "modelo": "claude-opus-5-5",
+  "hecho": "2026-12-15"
  },
  {
   "slug": "2026-12-07-pp-y-vox-pactan-recurrir-melilla-y-una-comision-sobre-el-sistema-electoral",
@@ -554,8 +597,8 @@
   ],
   "tipo": "prensa",
   "estado": "publicada",
-  "creada": "2026-12-07T12:00:00Z",
-  "publicada": "2026-12-07T12:00:00Z",
+  "creada": "2026-12-09T11:38:57Z",
+  "publicada": "2026-12-09T11:38:57Z",
   "importancia": 4,
   "fuentes": [
    {
@@ -574,7 +617,8 @@
     "url": "https://www.vozpopuli.com/espana/politica/la-junta-electoral-de-melilla-rechaza-las-quejas-de-pp-y-vox-por-supuestas-anomalias-en-las-votaciones-del-29n.html"
    }
   ],
-  "modelo": "claude-opus-5-5"
+  "modelo": "claude-opus-5-5",
+  "hecho": "2026-12-07"
  },
  {
   "slug": "2026-12-06-feijoo-quiere-cerrar-el-programa-con-vox-antes-del-23-de-diciembre",
@@ -591,8 +635,8 @@
   ],
   "tipo": "prensa",
   "estado": "publicada",
-  "creada": "2026-12-06T18:00:00Z",
-  "publicada": "2026-12-06T18:00:00Z",
+  "creada": "2026-12-09T11:38:57Z",
+  "publicada": "2026-12-09T11:38:57Z",
   "importancia": 4,
   "fuentes": [
    {
@@ -611,7 +655,8 @@
     "url": "https://www.eldiariodemadrid.es/politica/vox-pp-acuerdo-programatico-antes-23-diciembre/20261208112633149027.html"
    }
   ],
-  "modelo": "claude-opus-5-5"
+  "modelo": "claude-opus-5-5",
+  "hecho": "2026-12-06"
  },
  {
   "slug": "2026-12-05-francina-armengol-presidira-la-gestora-del-psoe",
@@ -626,8 +671,8 @@
   ],
   "tipo": "prensa",
   "estado": "publicada",
-  "creada": "2026-12-05T16:00:00Z",
-  "publicada": "2026-12-05T16:00:00Z",
+  "creada": "2026-12-09T11:38:57Z",
+  "publicada": "2026-12-09T11:38:57Z",
   "importancia": 3,
   "fuentes": [
    {
@@ -641,7 +686,8 @@
     "url": "https://www.que.es/2026/11/30/sanchez-dimite-psoe-gestora/"
    }
   ],
-  "modelo": "claude-opus-5-5"
+  "modelo": "claude-opus-5-5",
+  "hecho": "2026-12-05"
  },
  {
   "slug": "2026-12-05-el-voto-exterior-da-un-escano-mas-al-psoe-en-a-coruna",
@@ -660,8 +706,8 @@
   ],
   "tipo": "prensa",
   "estado": "publicada",
-  "creada": "2026-12-05T12:00:00Z",
-  "publicada": "2026-12-05T12:00:00Z",
+  "creada": "2026-12-09T11:38:57Z",
+  "publicada": "2026-12-09T11:38:57Z",
   "importancia": 3,
   "fuentes": [
    {
@@ -670,7 +716,40 @@
     "url": "https://www.democrata.es/elecciones-generales-espana/nuevo-resultado-elecciones-29n-voto-cera/"
    }
   ],
-  "modelo": "claude-opus-5-5"
+  "modelo": "claude-opus-5-5",
+  "hecho": "2026-12-05"
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-12-04-fiscalia-pide-citar-a-santos-cerdan",
+  "titulo": "Anticorrupción quiere escuchar a Santos Cerdán antes de decidir sobre Pedro Sánchez",
+  "entradilla": "También pide citar a Leire Díez y a Javier Pérez Dolset.",
+  "parrafos": [
+   "El caso investiga una presunta trama para conseguir información contra jueces y agentes de la Guardia Civil. Pedro Sánchez no está imputado.",
+   "Leire Díez dice que es periodista y que actuaba por su cuenta. Las declaraciones se han fijado para enero de 2027."
+  ],
+  "partidos": [
+   "psoe"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-12-04",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Qué!",
+    "titulo": "La Fiscalía quiere escuchar a Cerdán antes de decidir",
+    "url": "https://www.que.es/2026/12/04/fiscalia-sanchez-cerdan-investigacion/"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/leire-diez"
+   }
+  ]
  },
  {
   "slug": "2026-12-02-feijoo-y-abascal-abren-la-negociacion-para-formar-gobierno",
@@ -687,8 +766,8 @@
   ],
   "tipo": "prensa",
   "estado": "publicada",
-  "creada": "2026-12-03T10:00:00Z",
-  "publicada": "2026-12-03T10:00:00Z",
+  "creada": "2026-12-09T11:38:57Z",
+  "publicada": "2026-12-09T11:38:57Z",
   "importancia": 5,
   "fuentes": [
    {
@@ -702,7 +781,8 @@
     "url": "https://www.france24.com/es/europa/20261203-el-pp-y-vox-abren-las-negociaciones-para-formar-gobierno-en-espa%C3%B1a-tras-su-mayor%C3%ADa-parlamentaria"
    }
   ],
-  "modelo": "claude-opus-5-5"
+  "modelo": "claude-opus-5-5",
+  "hecho": "2026-12-03"
  },
  {
   "slug": "2026-11-30-pedro-sanchez-dimite-como-secretario-general-del-psoe",
@@ -718,8 +798,8 @@
   ],
   "tipo": "prensa",
   "estado": "publicada",
-  "creada": "2026-11-30T12:00:00Z",
-  "publicada": "2026-11-30T12:00:00Z",
+  "creada": "2026-12-09T11:38:57Z",
+  "publicada": "2026-12-09T11:38:57Z",
   "importancia": 5,
   "fuentes": [
    {
@@ -738,6 +818,1617 @@
     "url": "https://www.diaridetarragona.com/espana/277009/pedro-sanchez-dimite.html"
    }
   ],
-  "modelo": "claude-opus-5-5"
+  "modelo": "claude-opus-5-5",
+  "hecho": "2026-11-30"
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-11-30-sentencia-familia-pujol",
+  "titulo": "La Audiencia Nacional condena a dos hijos de Jordi Pujol y absuelve al resto de hermanos",
+  "entradilla": "Jordi Pujol Ferrusola recibe 16 años de cárcel. El tribunal no ve probado que el dinero viniera de corrupción.",
+  "parrafos": [
+   "La sentencia condena a cuatro personas, entre ellas Jordi y Josep Pujol Ferrusola, por delitos fiscales. Descarta el blanqueo y la asociación ilícita.",
+   "La familia siempre ha dicho que el dinero de Andorra era una herencia del abuelo. La causa contra Jordi Pujol padre se cerró por su estado de salud. El hijo mayor recurrió en diciembre."
+  ],
+  "partidos": [
+   "cdc"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-11-30",
+  "importancia": 5,
+  "fuentes": [
+   {
+    "medio": "Iustel",
+    "titulo": "La Audiencia Nacional condena a 16 años al primogénito",
+    "url": "https://www.iustel.com/diario_del_derecho/noticia.asp?ref_iustel=1271670"
+   },
+   {
+    "medio": "Diari Més",
+    "titulo": "Condenan a 16 años a Jordi Pujol Ferrusola",
+    "url": "https://www.diarimes.com/es/actualidad/261130/condenan-16-anos-prision-jordi-pujol-ferrusola-josep-pujol-dos-absueltos-resto-hermanos_245149.html"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/familia-pujol"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-11-29-resultados-elecciones-generales",
+  "titulo": "El PP gana las elecciones generales y suma mayoría con Vox",
+  "entradilla": "PP, 132 escaños. PSOE, 116. Vox, 52.",
+  "parrafos": [
+   "Según el recuento provisional de esa noche, el PP tuvo el 32,5 % de los votos, el PSOE el 28,9 % y Vox el 16,1 %. ERC logró 11 escaños y Frente Amplio, 10. Adelante Andalucía entró por primera vez.",
+   "PP y Vox suman 184 diputados y UPN aporta 2 más. La mayoría absoluta está en 176. Días después, el voto exterior dio un escaño más al PSOE."
+  ],
+  "partidos": [
+   "pp",
+   "psoe",
+   "vox",
+   "erc",
+   "upn"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-11-29",
+  "importancia": 5,
+  "fuentes": [
+   {
+    "medio": "LISA News",
+    "titulo": "Resultados del 29N: análisis y claves",
+    "url": "https://www.lisanews.org/elecciones-generales-2026/resultados-elecciones-generales-29n/"
+   },
+   {
+    "medio": "Política Electoral",
+    "titulo": "Resultados de las generales de 2026",
+    "url": "https://www.politicaelectoral.com/es/espana/generales-2026/nacional"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Juega con el pactómetro",
+    "ruta": "/pactometro"
+   },
+   {
+    "texto": "Ver los 350 diputados",
+    "ruta": "/congreso"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-11-23-cospedal-no-sera-imputada-kitchen",
+  "titulo": "La Audiencia Nacional rechaza volver a imputar a Cospedal en Kitchen",
+  "entradilla": "El PSOE lo pedía por unos audios con el excomisario Villarejo.",
+  "parrafos": [
+   "La Sala de lo Penal confirma lo que decidió el juez en enero. La petición también incluía al exmarido de Cospedal y al PP como partido."
+  ],
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-11-23",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "CLM24",
+    "titulo": "La Audiencia Nacional rechaza reimputar a Cospedal",
+    "url": "https://www.clm24.es/actualidad/kitchen-an-rechaza-reimputar-cospedal-audios-villarejo/20261123163649485938.html"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/kitchen"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-11-18-supremo-confirma-condena-alfonso-rus",
+  "titulo": "El Supremo confirma 5 años de cárcel para Alfonso Rus",
+  "entradilla": "El expresidente de la Diputación de Valencia fue condenado por contratar a trabajadores que no trabajaban.",
+  "parrafos": [
+   "Es el caso de los llamados «zombis» de las empresas públicas Imelsa y Ciegsa. Según el Supremo, algunos eran en realidad empleados del PP.",
+   "Rus negó cualquier irregularidad. También se le prohíbe ocupar cargos públicos durante 14 años."
+  ],
+  "partidos": [
+   "pp"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-11-18",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Poder Judicial",
+    "titulo": "El Supremo confirma cinco años de prisión a Alfonso Rus",
+    "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Noticias-Judiciales/El-Tribunal-Supremo-confirma-cinco-anos-de-prision-al-expresidente-de-la-Diputacion-de-Valencia-Alfonso-Rus-en-el-caso-de-las-contrataciones-irregulares-de-personal-en-IMELSA-y-CIEGSA"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/imelsa-rus"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-11-16-juicio-gisa-caso-3-por-ciento",
+  "titulo": "Empieza el juicio por los contratos de GISA, una parte del caso 3%",
+  "entradilla": "Hay 17 acusados.",
+  "parrafos": [
+   "Se juzgan contratos de una empresa pública de la Generalitat de Cataluña. Es una rama de la investigación sobre presuntas comisiones a Convergència.",
+   "El juicio principal está previsto del 8 de febrero al 4 de marzo de 2027."
+  ],
+  "partidos": [
+   "cdc"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-11-16",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "Estrella Digital",
+    "titulo": "Juicio a 17 acusados por los contratos de GISA",
+    "url": "https://www.estrelladigital.es/espana/tribunales/caso-3-por-ciento-juicio-audiencia-nacional-gisa-cartel-nuria-bofill/20261116090000453406.amp.html"
+   },
+   {
+    "medio": "El Món",
+    "titulo": "El juicio del caso 3%, en febrero de 2027",
+    "url": "https://elmon.cat/es/politica-es/tribunales/el-juicio-del-caso-3-en-febrero-de-2027-1108829/"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/tres-por-ciento"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-11-06-juez-rechaza-malversacion-plus-ultra",
+  "titulo": "El juez rechaza investigar malversación en el caso Plus Ultra",
+  "entradilla": "Anticorrupción no está de acuerdo y lo recurrió después.",
+  "parrafos": [
+   "El juez Calama sigue investigando otros delitos, como el tráfico de influencias y el blanqueo. Entre los investigados está José Luis Rodríguez Zapatero, que lo niega.",
+   "Días más tarde alargó la investigación hasta el 28 de mayo de 2027."
+  ],
+  "partidos": [
+   "psoe"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-11-06",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "Política Electoral",
+    "titulo": "Cronología del caso Plus Ultra",
+    "url": "https://www.politicaelectoral.com/es/espana/eventos/caso-plus-ultra-2021-2026"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/plus-ultra"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-11-03-dimite-oscar-puente",
+  "titulo": "Óscar Puente dimite como ministro de Transportes por el accidente de Urda",
+  "entradilla": "El choque entre dos trenes de alta velocidad dejó 69 muertos.",
+  "parrafos": [
+   "Puente lo anunció en el Congreso, al terminar de dar explicaciones por el accidente del 28 de octubre en Urda (Toledo). También renunció a ser candidato del PSOE en las elecciones.",
+   "Dijo que no podía seguir en el cargo con dos accidentes tan graves en menos de un año. El anterior fue en Adamuz (Córdoba), en enero."
+  ],
+  "partidos": [
+   "psoe"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-11-03",
+  "importancia": 5,
+  "fuentes": [
+   {
+    "medio": "The Objective",
+    "titulo": "Dimite Óscar Puente por el accidente de Urda",
+    "url": "https://theobjective.com/espana/politica/2026-11-03/oscar-puente-crisis-ferroviaria/"
+   },
+   {
+    "medio": "CNN en Español",
+    "titulo": "Renuncia el ministro de Transportes",
+    "url": "https://cnnespanol.cnn.com/2026/11/03/espana/dimite-oscar-puente-tren-accidente-orix"
+   },
+   {
+    "medio": "Qué!",
+    "titulo": "Óscar Puente dimite tras la tragedia de Urda",
+    "url": "https://www.que.es/2026/11/04/oscar-puente-dimite/"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-10-21-argueso-recurre-causa-de-la-dana",
+  "titulo": "El exnúmero dos de Emergencias señala a Salomé Pradas en la causa de la dana",
+  "entradilla": "Emilio Argüeso dice que enviar la alerta no era su competencia.",
+  "parrafos": [
+   "Argüeso y la exconsellera Salomé Pradas son los dos únicos investigados por la gestión de la emergencia del 29 de octubre de 2024 en Valencia.",
+   "Su defensa sostiene que convocar el centro de coordinación y mandar la alerta a los móviles le tocaba a ella. Los dos tienen la presunción de inocencia."
+  ],
+  "partidos": [
+   "pp"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-10-21",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "Moncloa.com",
+    "titulo": "Argüeso recurre y señala a la exconsellera Pradas",
+    "url": "https://www.moncloa.com/2026/10/21/argueso-pradas-dana-recurso-jueza-3452685"
+   },
+   {
+    "medio": "El Español",
+    "titulo": "La causa judicial de la dana",
+    "url": "https://www.elespanol.com/valencia/20261029/causa-judicial-dana-agil-lejos-acabar-sin-posibilidad-imputar-mazon-foco-emergencias/1003744437847_0.html"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-10-13-empieza-juicio-ignacio-gonzalez-golf",
+  "titulo": "Empieza el juicio a Ignacio González por el campo de golf del Canal de Isabel II",
+  "entradilla": "El expresidente de Madrid negó haber intervenido en los contratos.",
+  "parrafos": [
+   "Anticorrupción pedía 5 años de cárcel y la Comunidad de Madrid, 16.",
+   "El juicio terminó el 5 de noviembre. La sentencia, conocida el 23 de diciembre, absolvió a los cinco acusados."
+  ],
+  "partidos": [
+   "pp"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-10-13",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "elDiario.es",
+    "titulo": "Ignacio González se sienta en el banquillo",
+    "url": "https://www.eldiario.es/1_cf2643"
+   },
+   {
+    "medio": "Diario de León",
+    "titulo": "La fiscal pide una sentencia ejemplar",
+    "url": "https://www.diariodeleon.es/nacional/261105/2102292/fiscal-pide-sentencia-expresidente-comunidad-madrid-ignacio-gonzalez-sea-ejemplar-corrupcion.html"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/lezo-campo-de-golf"
+   },
+   {
+    "texto": "La absolución",
+    "ruta": "/noticias/2026-12-23-absuelto-ignacio-gonzalez-golf-canal"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-10-05-sanchez-convoca-elecciones-29-de-noviembre",
+  "titulo": "Pedro Sánchez disuelve las Cortes y convoca elecciones para el 29 de noviembre",
+  "entradilla": "Lo anuncia tres días después de perder los decretos de vivienda en el Congreso.",
+  "parrafos": [
+   "El presidente informó al rey y reunió un Consejo de Ministros extraordinario. El BOE publicó el decreto el 6 de octubre.",
+   "Las elecciones se adelantaron casi ocho meses. La campaña fue del 13 al 27 de noviembre."
+  ],
+  "partidos": [
+   "psoe"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-10-05",
+  "importancia": 5,
+  "fuentes": [
+   {
+    "medio": "La Moncloa",
+    "titulo": "Sánchez anuncia la convocatoria de elecciones",
+    "url": "https://www.lamoncloa.gob.es/presidente/actividades/Paginas/2026/051026-sanchez-convocatoria-elecciones.aspx"
+   },
+   {
+    "medio": "Última Hora",
+    "titulo": "El BOE publica el decreto",
+    "url": "https://www.ultimahora.es/noticias/elecciones-29n/2026/10/06/2723243/boe-publica-decreto-convoca-elecciones-generales-para-noviembre.html"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Cómo se elige al presidente",
+    "ruta": "/como-se-elige-presidente"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-10-03-ley-discapacidad-y-dependencia",
+  "titulo": "Se publica la reforma de las leyes de discapacidad y dependencia",
+  "entradilla": "Entró en vigor el 23 de octubre, aunque parte de los cambios necesita más normas.",
+  "parrafos": [
+   "La Ley 4/2026 reforma la ley de derechos de las personas con discapacidad y la de dependencia.",
+   "Uno de los cambios que ya se aplica es que desaparece el plazo de espera de dos años para cobrar la ayuda por cuidados en casa. Otros dependen de que se aprueben reglamentos."
+  ],
+  "partidos": [],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-10-03",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Fundación Pilares",
+    "titulo": "Resumen de la Ley 4/2026",
+    "url": "https://www.fundacionpilares.org/noticias/ley-4-2026-3-de-octubre/"
+   },
+   {
+    "medio": "A Cargo",
+    "titulo": "Los cambios de la ley y cuándo llegan",
+    "url": "https://acargo.org/guias/reforma-ley-dependencia-2026-novedades.html"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Cómo se votó en el Congreso en julio",
+    "ruta": "/votaciones/XV-2026-07-14-054"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-10-02-congreso-tumba-decretos-de-vivienda",
+  "titulo": "El Congreso tumba los dos decretos de vivienda del Gobierno",
+  "entradilla": "El primero cae por seis votos y el segundo por dieciocho.",
+  "parrafos": [
+   "El primer decreto tuvo 172 votos a favor y 178 en contra, los de PP, Vox, Junts y UPN. Había estado en vigor poco más de un día.",
+   "En el segundo votaron en contra también PNV y Coalición Canaria: 166 a favor y 184 en contra. Tres días después Pedro Sánchez convocó elecciones."
+  ],
+  "partidos": [
+   "psoe",
+   "pp",
+   "vox",
+   "junts",
+   "upn",
+   "pnv",
+   "cc"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-10-02",
+  "importancia": 5,
+  "fuentes": [
+   {
+    "medio": "Infobae",
+    "titulo": "El Congreso rechaza el decreto de vivienda",
+    "url": "https://www.infobae.com/america/agencias/2026/10/02/el-congreso-rechaza-el-decreto-de-medidas-de-vivienda-con-los-votos-de-pp-vox-junts-y-upn/"
+   },
+   {
+    "medio": "Heraldo de León",
+    "titulo": "Doble derrota en el Congreso",
+    "url": "https://www.heraldodeleon.es/actualidad/nacional/doble-derrota-seno-congreso-futuro-politico-que-presenta-incierto/20261002161211111164.html"
+   },
+   {
+    "medio": "ESdiario",
+    "titulo": "Sánchez pierde la batalla de la vivienda",
+    "url": "https://www.esdiario.com/nacional/261002/199264/directo-pleno-extraordinario-sobre-vivienda-desembocar-elecciones.html"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-09-29-tasa-de-alcohol-al-volante",
+  "titulo": "El Congreso acepta tramitar la bajada de la tasa de alcohol al volante",
+  "entradilla": "Sale por cinco votos, con PP y Vox en contra.",
+  "parrafos": [
+   "La propuesta del PSOE reduce la tasa máxima de alcohol permitida para conducir. Tuvo 173 votos a favor, 168 en contra y 5 abstenciones, las del PNV.",
+   "El trámite se paró seis días después, cuando se convocaron las elecciones."
+  ],
+  "partidos": [
+   "psoe",
+   "pp",
+   "vox",
+   "pnv",
+   "junts"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-09-29",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "Congreso de los Diputados",
+    "titulo": "Expediente y votación del 29 de septiembre de 2026",
+    "url": "https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=122/000300"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver el voto de cada diputado",
+    "ruta": "/votaciones/XV-2026-09-29-002"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-09-22-jubilacion-sin-penalizacion",
+  "titulo": "El Congreso acepta debatir la jubilación sin penalización",
+  "entradilla": "La propuesta pasa el primer trámite con la abstención del PP.",
+  "parrafos": [
+   "La presentó el Grupo Mixto. Tuvo 178 votos a favor, 33 en contra y 136 abstenciones.",
+   "Era solo el primer paso. Las Cortes se disolvieron dos semanas más tarde, antes de que hubiera una ley."
+  ],
+  "partidos": [
+   "psoe",
+   "pp",
+   "vox",
+   "junts"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-09-22",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "Congreso de los Diputados",
+    "titulo": "Expediente y votación del 22 de septiembre de 2026",
+    "url": "https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=122/000105"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver el voto de cada diputado",
+    "ruta": "/votaciones/XV-2026-09-22-002"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-09-21-begona-gomez-apertura-juicio-oral",
+  "titulo": "El juez Peinado envía a juicio a Begoña Gómez",
+  "entradilla": "También irá a juicio su asesora en la Moncloa, Cristina Álvarez.",
+  "parrafos": [
+   "Están acusadas de tráfico de influencias y malversación. El juez firmó la decisión antes de jubilarse.",
+   "El Gobierno habla de persecución judicial y la Fiscalía pidió el archivo. El juicio no tiene fecha: se espera para después del verano de 2027."
+  ],
+  "partidos": [
+   "psoe"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-09-21",
+  "importancia": 5,
+  "fuentes": [
+   {
+    "medio": "Ara",
+    "titulo": "Peinado envía a juicio a Begoña Gómez",
+    "url": "https://es.ara.cat/politica/peinado-envia-juicio-begona-gomez-malversacion-trafico-influencias_1_5856301.html"
+   },
+   {
+    "medio": "Demócrata",
+    "titulo": "Resumen de 2026",
+    "url": "https://democrata.es/politica/el-pp-y-vox-logran-la-mayoria-el-29-n-y-sanchez-dimite-tras-un-convulso-2026-en-espana"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/begona-gomez"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-09-16-congreso-tumba-decreto-lobbies",
+  "titulo": "El Congreso deroga el decreto que regulaba a los grupos de presión",
+  "entradilla": "PP, Vox, Junts y tres diputados más suman 179 votos en contra.",
+  "parrafos": [
+   "El decreto ley 21/2026 fijaba reglas de transparencia para los llamados lobbies, las empresas y entidades que intentan influir en las leyes.",
+   "Solo tuvo 155 votos a favor. El PNV se abstuvo y en Sumar hubo un voto en contra y tres abstenciones."
+  ],
+  "partidos": [
+   "psoe",
+   "pp",
+   "vox",
+   "junts",
+   "pnv"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-09-16",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Congreso de los Diputados",
+    "titulo": "Expediente y votación del 16 de septiembre de 2026",
+    "url": "https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=130/000052"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver el voto de cada diputado",
+    "ruta": "/votaciones/XV-2026-09-16-016"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-09-16-apoyo-a-ceuta",
+  "titulo": "El Congreso aprueba las medidas de apoyo a Ceuta",
+  "entradilla": "PP y PSOE votan a favor, Vox en contra y Junts se abstiene.",
+  "parrafos": [
+   "El decreto ley 22/2026 recoge medidas sociales y económicas urgentes para la ciudad. Tuvo 304 votos a favor, 33 en contra y 7 abstenciones."
+  ],
+  "partidos": [
+   "pp",
+   "psoe",
+   "vox",
+   "junts"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-09-16",
+  "importancia": 2,
+  "fuentes": [
+   {
+    "medio": "Congreso de los Diputados",
+    "titulo": "Expediente y votación del 16 de septiembre de 2026",
+    "url": "https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=130/000053"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver el voto de cada diputado",
+    "ruta": "/votaciones/XV-2026-09-16-017"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-09-15-sumar-vivienda-rechazada",
+  "titulo": "El Congreso no tramita la reforma de la ley de vivienda que pedía Sumar",
+  "entradilla": "El PSOE se abstiene y PP, Vox y Junts votan en contra.",
+  "parrafos": [
+   "Sumar, socio del PSOE en el Gobierno, quería cambiar la ley de vivienda de 2023. Tuvo 44 votos a favor, 175 en contra y 127 abstenciones.",
+   "Dos semanas después, el Congreso tumbó también los dos decretos de vivienda del Gobierno."
+  ],
+  "partidos": [
+   "psoe",
+   "pp",
+   "vox",
+   "junts"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-09-15",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "Congreso de los Diputados",
+    "titulo": "Expediente y votación del 15 de septiembre de 2026",
+    "url": "https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=122/000251"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver el voto de cada diputado",
+    "ruta": "/votaciones/XV-2026-09-15-002"
+   },
+   {
+    "texto": "Los decretos de vivienda que cayeron",
+    "ruta": "/noticias/2026-10-02-congreso-tumba-decretos-de-vivienda"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-09-10-nacionalidad-saharauis",
+  "titulo": "El Congreso aprueba dar la nacionalidad a saharauis nacidos bajo la administración española",
+  "entradilla": "PSOE, Sumar, ERC, EH Bildu y PNV votan a favor. PP y Junts se abstienen.",
+  "parrafos": [
+   "La proposición tuvo 168 votos a favor, 31 en contra, los de Vox, y 145 abstenciones.",
+   "Se refiere a las personas nacidas en el Sáhara Occidental cuando España lo administraba."
+  ],
+  "partidos": [
+   "psoe",
+   "pp",
+   "vox",
+   "junts"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-09-10",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "Congreso de los Diputados",
+    "titulo": "Expediente y votación del 10 de septiembre de 2026",
+    "url": "https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=122/000072"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver el voto de cada diputado",
+    "ruta": "/votaciones/XV-2026-09-10-003"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-09-10-rechazo-reforma-poder-judicial-pp",
+  "titulo": "El Congreso rechaza la propuesta del PP para cambiar cómo se elige el Consejo del Poder Judicial",
+  "entradilla": "Pierde por cinco votos: 170 a favor y 175 en contra.",
+  "parrafos": [
+   "El PP pedía cambiar el modelo de elección de los vocales del órgano que gobierna a los jueces. Vox le apoyó.",
+   "PSOE, Sumar, Junts, ERC, EH Bildu y PNV votaron en contra y la propuesta no llegó a tramitarse."
+  ],
+  "partidos": [
+   "pp",
+   "vox",
+   "psoe",
+   "junts"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-09-10",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "Congreso de los Diputados",
+    "titulo": "Expediente y votación del 10 de septiembre de 2026",
+    "url": "https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=122/000229"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver el voto de cada diputado",
+    "ruta": "/votaciones/XV-2026-09-10-015"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-09-09-ayudas-incendios-forestales",
+  "titulo": "El Congreso valida las medidas laborales y sociales por los incendios",
+  "entradilla": "Sale con 312 votos a favor. Vox vota en contra.",
+  "parrafos": [
+   "El decreto ley 20/2026, aprobado el 29 de julio, recoge medidas urgentes de protección para trabajadores y familias afectadas por los incendios forestales.",
+   "Fue la primera votación del Congreso después del verano. Hubo 30 votos en contra y una abstención."
+  ],
+  "partidos": [
+   "psoe",
+   "pp",
+   "vox"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-09-09",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "Congreso de los Diputados",
+    "titulo": "Expediente y votación del 9 de septiembre de 2026",
+    "url": "https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=130/000051"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver el voto de cada diputado",
+    "ruta": "/votaciones/XV-2026-09-09-001"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-07-31-ley-cribado-neonatal",
+  "titulo": "Sale en el BOE la ley que actualiza las pruebas a los recién nacidos",
+  "entradilla": "El Gobierno tiene doce meses para poner al día el documento que guía estos cribados.",
+  "parrafos": [
+   "La Ley 3/2026 cambia las normas del programa de cribado neonatal del Sistema Nacional de Salud. Entró en vigor el 1 de agosto.",
+   "El cribado es la prueba que se hace a los bebés para detectar pronto algunas enfermedades."
+  ],
+  "partidos": [],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-07-31",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "BOE",
+    "titulo": "Ley 3/2026, de 29 de julio",
+    "url": "https://www.boe.es/eli/es/l/2026/07/29/3/con"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-07-30-caso-azud-archivo-15-investigados",
+  "titulo": "La jueza del caso Azud archiva la causa para 15 investigados",
+  "entradilla": "Entre ellos está el extesorero de los socialistas valencianos, porque el delito había prescrito.",
+  "parrafos": [
+   "El caso investiga presuntas mordidas en operaciones urbanísticas de Valencia, con cargos del PP y del PSPV.",
+   "En septiembre la jueza decidió seguir adelante contra 38 personas. No hay sentencia."
+  ],
+  "partidos": [
+   "pp",
+   "psoe"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-07-30",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "El Español",
+    "titulo": "La jueza archiva la causa al extesorero del PSPV",
+    "url": "https://www.elespanol.com/valencia/comunitat/20260730/jueza-azud-archiva-causa-extesorero-psoe-valenciano-pepe-cataluna-prescripcion/1003744339285_0.html"
+   },
+   {
+    "medio": "El Español",
+    "titulo": "La instrucción del caso Azud llega a su fin",
+    "url": "https://www.elespanol.com/valencia/comunitat/20260731/instruccion-caso-azud-llega-fin-anos-sobreseimientos-empresarios-funcionarios-cargos-psoe/1003744339181_0.html"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/azud-valencia"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-07-29-marcos-benavent-entra-en-prision",
+  "titulo": "Marcos Benavent entra en prisión por el caso Taula",
+  "entradilla": "El Supremo confirmó este año su primera condena.",
+  "parrafos": [
+   "Benavent fue gerente de Imelsa, una empresa pública de la Diputación de Valencia. Sus grabaciones dieron origen al caso y él se llamó a sí mismo «yonqui del dinero».",
+   "Ha reconocido parte de los hechos."
+  ],
+  "partidos": [
+   "pp"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-07-29",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "elDiario.es",
+    "titulo": "El 'yonqui del dinero' ingresa en prisión",
+    "url": "https://www.eldiario.es/comunitat-valenciana/yonki-dinero-ingresa-carcel-picassent-valencia-cumplir-primera-condena-caso-taula_1_13414014.html"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/taula"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-07-28-kitchen-visto-para-sentencia",
+  "titulo": "El juicio de Kitchen queda visto para sentencia",
+  "entradilla": "La Audiencia Nacional juzgó a la cúpula de Interior del Gobierno de Rajoy.",
+  "parrafos": [
+   "El caso trata de la operación para espiar a Luis Bárcenas, extesorero del PP, con dinero reservado del Estado. Las defensas decían que fue una investigación policial legal.",
+   "La sentencia llegó el 15 de diciembre, con condenas de 12 años y 3 meses para Jorge Fernández Díaz y Francisco Martínez. Se puede recurrir."
+  ],
+  "partidos": [
+   "pp"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-07-28",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Moncloa.com",
+    "titulo": "Kitchen, visto para sentencia",
+    "url": "https://www.moncloa.com/2026/08/02/juicio-operacion-kitchen-visto-para-sentencia-3409515/"
+   },
+   {
+    "medio": "Diari de Tarragona",
+    "titulo": "La Audiencia Nacional deja visto para sentencia el juicio",
+    "url": "https://www.diaridetarragona.com/espana/266956/audiencia-nacional-deja-visto-sentencia-juicio-kitchen.html"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/kitchen"
+   },
+   {
+    "texto": "La sentencia del 15 de diciembre",
+    "ruta": "/noticias/2026-12-15-condena-kitchen-fernandez-diaz"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-07-28-indulto-parcial-laura-borras",
+  "titulo": "El Gobierno da un indulto parcial a Laura Borràs, que no entrará en prisión",
+  "entradilla": "La pena baja de 4 años y medio a 2 años.",
+  "parrafos": [
+   "Borràs, expresidenta del Parlament y de Junts, fue condenada por partir contratos para dárselos a un amigo cuando dirigía la Institució de les Lletres Catalanes.",
+   "El propio tribunal que la juzgó había pedido rebajarle la pena, y la Fiscalía estaba a favor. Ella dice que la persiguen por sus ideas."
+  ],
+  "partidos": [
+   "junts",
+   "psoe"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-07-28",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "BOE",
+    "titulo": "Real Decreto 670/2026 de indulto",
+    "url": "https://www.boe.es/boe/dias/2026/07/29/pdfs/BOE-A-2026-16525.pdf"
+   },
+   {
+    "medio": "Ara",
+    "titulo": "El Gobierno indulta parcialmente a Borràs",
+    "url": "https://es.ara.cat/politica/gobierno-espanol-indulta-laura-borras-le-rebaja-pena-prision_1_5811426.html"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/borras-lletres"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-07-23-segunda-derrota-senda-de-deficit",
+  "titulo": "El Gobierno pierde por segunda vez la votación de los objetivos de déficit",
+  "entradilla": "El resultado es casi igual que el del 14 de julio: 166 a favor y 176 en contra.",
+  "parrafos": [
+   "El Gobierno volvió a llevar los mismos objetivos para 2027-2029 y PP, Vox y Junts los rechazaron otra vez.",
+   "En ese pleno sí salieron dos decretos: el de medidas por la crisis en Oriente Medio y el de la jubilación parcial del personal laboral de las administraciones."
+  ],
+  "partidos": [
+   "psoe",
+   "pp",
+   "vox",
+   "junts"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-07-23",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "Congreso de los Diputados",
+    "titulo": "Expediente y votación del 23 de julio de 2026",
+    "url": "https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=430/000010"
+   },
+   {
+    "medio": "infoLibre",
+    "titulo": "El Congreso vuelve a rechazar la senda de déficit",
+    "url": "https://www.infolibre.es/politica/congreso-vuelve-rechazar-senda-deficit-voto-pp-vox-junts_1_2230188.html"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver el voto de cada diputado",
+    "ruta": "/votaciones/XV-2026-07-23-020"
+   },
+   {
+    "texto": "Votación del decreto de Oriente Medio",
+    "ruta": "/votaciones/XV-2026-07-23-006"
+   },
+   {
+    "texto": "Votación del decreto de jubilación parcial",
+    "ruta": "/votaciones/XV-2026-07-23-008"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-07-16-begona-gomez-jurado-popular",
+  "titulo": "La Audiencia de Madrid avala que un jurado popular juzgue a Begoña Gómez",
+  "entradilla": "La Fiscalía y la defensa habían pedido el archivo.",
+  "parrafos": [
+   "La esposa de Pedro Sánchez está acusada de tráfico de influencias y malversación. Ella lo niega y tiene la presunción de inocencia.",
+   "En un jurado popular deciden nueve ciudadanos si los hechos están probados. El juez Peinado abrió el juicio oral en septiembre."
+  ],
+  "partidos": [
+   "psoe"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-07-16",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Euronews",
+    "titulo": "La Audiencia avala juzgar a Begoña Gómez con jurado",
+    "url": "https://es.euronews.com/2026/07/16/la-audiencia-nacional-sentara-en-el-banquillo-popular-a-begona-gomez-por-2-delitos"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/begona-gomez"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-07-14-condena-david-sanchez-badajoz",
+  "titulo": "El hermano de Pedro Sánchez, condenado a 9 años de inhabilitación",
+  "entradilla": "La Audiencia de Badajoz le absuelve de tráfico de influencias. No hay pena de cárcel.",
+  "parrafos": [
+   "El tribunal cree probado que la Diputación creó una plaza pensada para David Sánchez. Le condena como cooperador en un delito de prevaricación.",
+   "La sentencia no es firme y la defensa anunció que la recurriría. El tribunal no ve probado que él presionara a nadie para tener el puesto."
+  ],
+  "partidos": [
+   "psoe"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-07-14",
+  "importancia": 5,
+  "fuentes": [
+   {
+    "medio": "Poder Judicial",
+    "titulo": "La Audiencia de Badajoz condena a los acusados",
+    "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunales-Superiores-de-Justicia/TSJ-Extremadura/Noticias-Judiciales-TSJ-Extremadura/La-Audiencia-de-Badajoz-condena-a-penas-inhabilitacion-a-los-acusados-en-la-causa-por-la-creacion-y-adjudicacion-de-una-plaza-de-coordinador-de-actividades-de-los-conservatorios-en-la-Diputacion-pacense-"
+   },
+   {
+    "medio": "Euronews",
+    "titulo": "David Sánchez, condenado a nueve años de inhabilitación",
+    "url": "https://es.euronews.com/2026/07/14/david-sanchez-condenado-a-nueve-anos-de-inhabilitacion-por-prevaricacion"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/diputacion-badajoz"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-07-14-congreso-rechaza-senda-de-deficit",
+  "titulo": "El Congreso rechaza los objetivos de déficit para los Presupuestos de 2027",
+  "entradilla": "PP, Vox, Junts y un diputado del Grupo Mixto votan en contra.",
+  "parrafos": [
+   "Los objetivos de estabilidad son el paso previo a los Presupuestos: dicen cuánto pueden gastar de más el Estado, las comunidades y los ayuntamientos. Tuvieron 167 votos a favor, 178 en contra y 5 abstenciones.",
+   "El mismo pleno derogó el decreto sobre la financiación de RTVE, por 178 votos a 172."
+  ],
+  "partidos": [
+   "psoe",
+   "pp",
+   "vox",
+   "junts"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-07-14",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Congreso de los Diputados",
+    "titulo": "Expediente y votación del 14 de julio de 2026",
+    "url": "https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=430/000009"
+   },
+   {
+    "medio": "Press Digital",
+    "titulo": "Dos nuevas derrotas del Gobierno en el pleno",
+    "url": "https://www.pressdigital.es/articulo/politica/2026-07-14/5953800-gobierno-suma-nuevas-derrotas-primer-pleno-extraordinario-congreso-verano"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver el voto de cada diputado",
+    "ruta": "/votaciones/XV-2026-07-14-050"
+   },
+   {
+    "texto": "Votación del decreto de RTVE",
+    "ruta": "/votaciones/XV-2026-07-14-051"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-07-14-decreto-dependencia-317-votos",
+  "titulo": "El Congreso respalda el decreto que refuerza las ayudas a la dependencia",
+  "entradilla": "Todos los grupos votan a favor menos Vox.",
+  "parrafos": [
+   "El decreto ley 17/2026 tuvo 317 votos a favor y 33 en contra. Recoge medidas extraordinarias para el sistema de atención a la dependencia.",
+   "En la misma sesión se aprobó el proyecto de reforma de las leyes de discapacidad y dependencia, que terminó su tramitación en septiembre."
+  ],
+  "partidos": [
+   "psoe",
+   "pp",
+   "vox"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-07-14",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "Congreso de los Diputados",
+    "titulo": "Expediente y votación del 14 de julio de 2026",
+    "url": "https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=130/000048"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver el voto de cada diputado",
+    "ruta": "/votaciones/XV-2026-07-14-052"
+   },
+   {
+    "texto": "Votación de la reforma de la dependencia",
+    "ruta": "/votaciones/XV-2026-07-14-054"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-07-02-juanma-moreno-investido-con-vox",
+  "titulo": "Juanma Moreno sigue como presidente de Andalucía tras un pacto con Vox",
+  "entradilla": "PP y Vox cerraron el acuerdo poco antes de la segunda votación.",
+  "parrafos": [
+   "El pacto da a Vox una vicepresidencia, para Manuel Gavira, y dos consejerías. También incluye la «prioridad nacional», que Vox reclama en sus acuerdos.",
+   "Con Andalucía, PP y Vox comparten gobierno en cuatro comunidades. Las otras son Extremadura, Aragón y Castilla y León."
+  ],
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-07-02",
+  "importancia": 5,
+  "fuentes": [
+   {
+    "medio": "Vozpópuli",
+    "titulo": "Juanma Moreno, investido tras un pacto con Vox",
+    "url": "https://www.vozpopuli.com/espana/andalucia/juanma-moreno-investido-presidente-de-la-junta-de-andalucia-tras-alcanzar-un-pacto-con-vox-que-incluye-a-gavira-como-vicepresidente.html"
+   },
+   {
+    "medio": "elDiario.es",
+    "titulo": "PP y Vox cierran el pacto en Andalucía",
+    "url": "https://www.eldiario.es/andalucia/moreno-acata-prioridad-nacional-vox-podra-gobernar-gracias-extrema-derecha_1_13332100.html"
+   },
+   {
+    "medio": "Moncloa.com",
+    "titulo": "Dos consejerías para Vox",
+    "url": "https://www.moncloa.com/2026/07/03/vox-andalucia-pacto-gobierno-consejerias-3393714"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Quién gobierna en cada comunidad",
+    "ruta": "/gobiernos"
+   },
+   {
+    "texto": "Todos los pactos",
+    "ruta": "/pactos"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-07-02-condena-granados-punica-fiestas",
+  "titulo": "Francisco Granados, condenado a 2 años y medio por los contratos de fiestas de la Púnica",
+  "entradilla": "La Audiencia Nacional cree que facilitó el amaño a favor de una empresa.",
+  "parrafos": [
+   "El caso trata de contratos de fiestas en municipios de Madrid que fueron a la empresa Waiter Music. Granados fue consejero con Esperanza Aguirre y secretario general del PP madrileño.",
+   "Él siempre ha negado haber intervenido. Tiene pendientes otros juicios del mismo caso."
+  ],
+  "partidos": [
+   "pp"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-07-02",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Euronews",
+    "titulo": "La Audiencia Nacional condena a Granados",
+    "url": "https://es.euronews.com/2026/07/02/la-audiencia-nacional-condena-a-granados-a-dos-anos-y-medio-de-carcel-por-la-punica"
+   },
+   {
+    "medio": "Infobae",
+    "titulo": "Granados, condenado por amañar contratos",
+    "url": "https://www.infobae.com/espana/2026/07/02/la-audiencia-nacional-condena-a-francisco-granados-a-dos-anos-y-medio-de-carcel-por-amanar-contratos-publicos-en-favor-de-una-empresa-de-festejos-del-caso-punica/"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/punica-waiter-music"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-07-02-formentera-tendra-su-propio-senador",
+  "titulo": "Formentera elegirá su propio senador",
+  "entradilla": "Hasta ahora compartía circunscripción con Ibiza.",
+  "parrafos": [
+   "El BOE publica la Ley Orgánica 2/2026, que adapta la ley electoral a la reforma del artículo 69.3 de la Constitución.",
+   "Desde ahora Ibiza y Formentera votan por separado al Senado. Se estrenó en las elecciones del 29 de noviembre."
+  ],
+  "partidos": [],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-07-02",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "BOE",
+    "titulo": "Ley Orgánica 2/2026, de 30 de junio",
+    "url": "https://www.boe.es/boe/dias/2026/07/02/pdfs/BOE-A-2026-14329.pdf"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver el Senado",
+    "ruta": "/senado"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-06-25-terapias-de-conversion-codigo-penal",
+  "titulo": "El Congreso aprueba castigar con el Código Penal las terapias de conversión",
+  "entradilla": "Votan a favor PSOE, Sumar, ERC, EH Bildu, Junts y PNV. El PP se abstiene y Vox vota en contra.",
+  "parrafos": [
+   "La reforma castiga las terapias que intentan eliminar o negar la orientación sexual de una persona. Tuvo 178 votos a favor, 32 en contra y 138 abstenciones.",
+   "Es una ley orgánica: necesitaba 176 síes y los superó por dos."
+  ],
+  "partidos": [
+   "psoe",
+   "pp",
+   "vox",
+   "erc",
+   "junts",
+   "pnv"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-06-25",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Congreso de los Diputados",
+    "titulo": "Expediente y votación del 25 de junio de 2026",
+    "url": "https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=122/000201"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver el voto de cada diputado",
+    "ruta": "/votaciones/XV-2026-06-25-022"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-06-25-traspaso-ap-9-a-galicia",
+  "titulo": "El Congreso aprueba traspasar la autopista AP-9 a Galicia",
+  "entradilla": "Sale con 179 votos a favor y 169 en contra, los de PP y Vox.",
+  "parrafos": [
+   "La ley pasa a la Xunta la titularidad y las competencias de la autopista del Atlántico.",
+   "Se publicó en el BOE el 31 de julio como Ley Orgánica 3/2026 y entró en vigor al día siguiente."
+  ],
+  "partidos": [
+   "psoe",
+   "bng",
+   "pp",
+   "vox"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-06-25",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Congreso de los Diputados",
+    "titulo": "Expediente y votación del 25 de junio de 2026",
+    "url": "https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=125/000005"
+   },
+   {
+    "medio": "BOE",
+    "titulo": "Ley Orgánica 3/2026, de 29 de julio",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-16652"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver el voto de cada diputado",
+    "ruta": "/votaciones/XV-2026-06-25-024"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-06-25-congreso-tumba-decreto-creditos-sector-publico",
+  "titulo": "El Congreso tumba el decreto de créditos extraordinarios para entidades del Estado",
+  "entradilla": "PP, Vox y Junts suman 176 votos y el decreto pierde por tres.",
+  "parrafos": [
+   "El decreto ley 15/2026 autorizaba operaciones de crédito a organismos del sector público del Estado. Tuvo 173 votos a favor y 176 en contra, así que quedó derogado.",
+   "Ese mismo día sí salió el decreto de descuentos en el transporte público para que los jóvenes viajen en verano, con la abstención de PP y Junts."
+  ],
+  "partidos": [
+   "pp",
+   "vox",
+   "junts",
+   "psoe"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-06-25",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "Congreso de los Diputados",
+    "titulo": "Expediente y votación del 25 de junio de 2026",
+    "url": "https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=130/000046"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver el voto de cada diputado",
+    "ruta": "/votaciones/XV-2026-06-25-029"
+   },
+   {
+    "texto": "Votación del decreto de transporte joven",
+    "ruta": "/votaciones/XV-2026-06-25-027"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-06-23-absueltos-pieza-cultura-caso-taula",
+  "titulo": "Absueltos los cinco acusados de la pieza de Cultura del caso Taula",
+  "entradilla": "La Audiencia de Valencia no ve delito en los contratos investigados.",
+  "parrafos": [
+   "Es una de las partes en las que se dividió la causa sobre la Diputación y el Ayuntamiento de Valencia en la etapa del PP.",
+   "Otras piezas han acabado en condena y alguna sigue abierta."
+  ],
+  "partidos": [
+   "pp"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-06-23",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "elDiario.es",
+    "titulo": "Absueltos los acusados de la pieza E",
+    "url": "https://www.eldiario.es/1_cb54c3"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/taula"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-06-23-reglamento-sesiones-de-control-al-gobierno",
+  "titulo": "El Congreso tramitará la propuesta del PP sobre las sesiones de control al Gobierno",
+  "entradilla": "El PNV vota con PP y Vox y la propuesta sale adelante por cuatro votos.",
+  "parrafos": [
+   "La propuesta cambia el Reglamento del Congreso en la parte de las sesiones de control. Se aceptó a trámite con 175 votos a favor, 171 en contra y una abstención.",
+   "Aceptar a trámite no es aprobar: solo permite que se empiece a debatir el texto."
+  ],
+  "partidos": [
+   "pp",
+   "vox",
+   "pnv",
+   "psoe"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-06-23",
+  "importancia": 2,
+  "fuentes": [
+   {
+    "medio": "Congreso de los Diputados",
+    "titulo": "Expediente y votación del 23 de junio de 2026",
+    "url": "https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=410/000010"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver el voto de cada diputado",
+    "ruta": "/votaciones/XV-2026-06-23-001"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-06-22-supremo-condena-abalos",
+  "titulo": "El Supremo condena a José Luis Ábalos a 24 años y 3 meses por las mascarillas",
+  "entradilla": "Koldo García recibe 19 años y Víctor de Aldama, 4 años y 6 meses.",
+  "parrafos": [
+   "La decisión fue unánime. Ábalos fue ministro de Transportes y secretario de Organización del PSOE. El tiempo máximo que pasará en prisión es menor que la pena total.",
+   "El juicio trató sobre comisiones por contratos de mascarillas en la pandemia. Declararon más de setenta testigos. El partido no estaba acusado."
+  ],
+  "partidos": [
+   "psoe"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-06-22",
+  "importancia": 5,
+  "fuentes": [
+   {
+    "medio": "Euronews",
+    "titulo": "El Supremo condena a Ábalos en el caso mascarillas",
+    "url": "https://es.euronews.com/2026/06/22/el-supremo-condena-a-abalos-a-24-anos-de-carcel-en-el-caso-mascarillas"
+   },
+   {
+    "medio": "Demócrata",
+    "titulo": "Resumen de 2026",
+    "url": "https://democrata.es/politica/el-pp-y-vox-logran-la-mayoria-el-29-n-y-sanchez-dimite-tras-un-convulso-2026-en-espana"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/mascarillas-koldo"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-06-18-decreto-financiacion-territorial-313-votos",
+  "titulo": "El Congreso valida el decreto sobre la financiación de comunidades y ayuntamientos",
+  "entradilla": "PP y PSOE votan juntos a favor. Solo Vox está en contra.",
+  "parrafos": [
+   "El decreto ley 13/2026 recoge medidas sobre los recursos que reciben las comunidades y las entidades locales. Tuvo 313 votos a favor y 33 en contra.",
+   "Los decretos ley valen desde que se publican, pero el Congreso tiene 30 días para confirmarlos o tumbarlos."
+  ],
+  "partidos": [
+   "pp",
+   "psoe",
+   "vox"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-06-18",
+  "importancia": 2,
+  "fuentes": [
+   {
+    "medio": "Congreso de los Diputados",
+    "titulo": "Expediente y votación del 18 de junio de 2026",
+    "url": "https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=130/000044"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver el voto de cada diputado",
+    "ruta": "/votaciones/XV-2026-06-18-016"
+   },
+   {
+    "texto": "Qué es un decreto ley",
+    "ruta": "/diccionario"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-06-17-zapatero-declara-caso-plus-ultra",
+  "titulo": "Zapatero declara ante el juez por el rescate de Plus Ultra y niega los hechos",
+  "entradilla": "Es el primer expresidente que declara como investigado en democracia.",
+  "parrafos": [
+   "El juez José Luis Calama investiga si hubo comisiones e influencias en el rescate de 53 millones de euros a la aerolínea, en 2021.",
+   "Zapatero dice que no influyó y que sus ingresos venían de trabajos de consultoría legales. El juez no le puso ninguna medida cautelar."
+  ],
+  "partidos": [
+   "psoe"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-06-17",
+  "importancia": 5,
+  "fuentes": [
+   {
+    "medio": "Política Electoral",
+    "titulo": "Cronología del caso Plus Ultra",
+    "url": "https://www.politicaelectoral.com/es/espana/eventos/caso-plus-ultra-2021-2026"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/plus-ultra"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-06-11-funcionarios-de-prisiones-agentes-de-la-autoridad",
+  "titulo": "El Congreso reconoce a los funcionarios de prisiones como agentes de la autoridad",
+  "entradilla": "PP, PSOE, Vox, Junts y PNV votan a favor. ERC y EH Bildu, en contra.",
+  "parrafos": [
+   "La reforma cambia el artículo 80 de la Ley General Penitenciaria. Al ser una ley orgánica necesitaba mayoría absoluta, 176 votos, y sacó 323.",
+   "Hubo 21 votos en contra y 2 abstenciones. En Sumar y en el Grupo Mixto el voto se dividió."
+  ],
+  "partidos": [
+   "pp",
+   "psoe",
+   "vox",
+   "junts",
+   "pnv",
+   "erc"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-06-11",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "Congreso de los Diputados",
+    "titulo": "Expediente y votación del 11 de junio de 2026",
+    "url": "https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=122/000088"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver el voto de cada diputado",
+    "ruta": "/votaciones/XV-2026-06-11-039"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-06-11-mutualistas-paso-a-la-seguridad-social",
+  "titulo": "El Congreso aprueba la ley para los mutualistas que quieren pasar a la Seguridad Social",
+  "entradilla": "Salió con 180 votos a favor y ninguno en contra. PP y Vox se abstuvieron.",
+  "parrafos": [
+   "La norma afecta a profesionales que cotizan en una mutualidad alternativa en vez de en el régimen de autónomos, algo común entre abogados y procuradores.",
+   "Se publicó en el BOE el 31 de julio como Ley 2/2026 y entró en vigor el 1 de agosto."
+  ],
+  "partidos": [
+   "psoe",
+   "pp",
+   "vox"
+  ],
+  "creada": "2026-12-30T19:30:00Z",
+  "publicada": "2026-12-30T19:30:00Z",
+  "hecho": "2026-06-11",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "Congreso de los Diputados",
+    "titulo": "Expediente y votación del 11 de junio de 2026",
+    "url": "https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=122/000143"
+   },
+   {
+    "medio": "BOE",
+    "titulo": "Ley 2/2026, de 29 de julio",
+    "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-16653"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Ver el voto de cada diputado",
+    "ruta": "/votaciones/XV-2026-06-11-040"
+   }
+  ]
  }
 ]

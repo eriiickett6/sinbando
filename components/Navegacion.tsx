@@ -15,12 +15,12 @@ const ENLACES = [
   { href: "/foro", texto: "Foro" },
 ];
 
-export function Navegacion() {
+export function Navegacion({ foro }: { foro: boolean }) {
   const ruta = usePathname();
   return (
     <nav className="navegacion" aria-label="Principal">
       <ul>
-        {ENLACES.map((e) => {
+        {ENLACES.filter((e) => foro || e.href !== "/foro").map((e) => {
           const activo = ruta === e.href || ruta.startsWith(`${e.href}/`);
           return (
             <li key={e.href}>

@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import { Anuncio } from "@/components/Anuncio";
 import { ListaHilos } from "@/components/ListaHilos";
 import { CATEGORIAS_FORO } from "@/lib/foro";
 import { hilosForo, recuentoForo } from "@/lib/foro-datos";
-import { usuarioActual } from "@/lib/sesion";
+import { clienteServicio, usuarioActual } from "@/lib/sesion";
 
 export const metadata: Metadata = {
   title: "Foro: debate de política con datos",
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
 };
 
 export default async function Foro() {
+  if (!clienteServicio()) notFound();
   const [ultimos, recuento, usuario] = await Promise.all([hilosForo(undefined, 20), recuentoForo(), usuarioActual()]);
   return (
     <div className="contenedor pagina">
