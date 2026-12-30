@@ -100,6 +100,9 @@ server {
     server_tokens off;
     client_max_body_size 100k;
 
+    # Una sola dirección para Google: www lleva al dominio sin www
+    if (\$host = www.$DOMINIO) { return 301 \$scheme://$DOMINIO\$request_uri; }
+
     location / {
 $AUTH
         limit_req zone=sinbando burst=40 nodelay;
