@@ -68,6 +68,12 @@
     "titulo": "El rechazo de Frente Amplio, Compromís y PNV",
     "url": "https://www.mundiario.com/politica/feijoo-afronta-investidura-unico-upn-rechazo-frente-amplio-compromis-pnv/20261229101801461149.html"
    }
+  ],
+  "relacionado": [
+   {
+    "texto": "Fecha, hora y voto de cada partido",
+    "ruta": "/investidura-feijoo"
+   }
   ]
  },
  {
@@ -129,6 +135,12 @@
     "medio": "La Portada de Extremadura",
     "titulo": "Feijóo quiere un Gobierno de coalición con Vox",
     "url": "https://www.laportadadeextremadura.com/actualidad/nacional/feijoo-se-sometera-a-la-investidura-los-dias-12-y-13-de-enero-con-la-intencion-de-formar-un-gobierno-de-coalicion-con-vox_10759_102.html"
+   }
+  ],
+  "relacionado": [
+   {
+    "texto": "Todo lo que se sabe del pacto",
+    "ruta": "/negociacion"
    }
   ]
  },
@@ -199,6 +211,12 @@
     "titulo": "Abascal no aclara si Vox entrará en el Gobierno",
     "url": "https://www.estrelladigital.es/espana/vox-entrara-gobierno-feijoo-abascal-coalicion-apoyo-externo/20261226121000455708.html"
    }
+  ],
+  "relacionado": [
+   {
+    "texto": "Todo lo que se sabe del pacto",
+    "ruta": "/negociacion"
+   }
   ]
  },
  {
@@ -226,7 +244,13 @@
     "url": "https://www.elespanol.com/espana/tribunales/20261225/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-anos-investigado/1003744507553_0.html"
    }
   ],
-  "hecho": "2026-12-25"
+  "hecho": "2026-12-25",
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/begona-gomez"
+   }
+  ]
  },
  {
   "tipo": "prensa",
@@ -330,7 +354,13 @@
     "url": "https://estrelladigital.es/espana/tribunales/audiencia-nacional-absuelve-ignacio-gonzalez-caso-lezo-campo-golf-canal-isabel-ii/20261224061500455629.html"
    }
   ],
-  "hecho": "2026-12-23"
+  "hecho": "2026-12-23",
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/lezo-campo-de-golf"
+   }
+  ]
  },
  {
   "tipo": "prensa",
@@ -362,7 +392,13 @@
     "url": "https://elprogreso.es/espana/psoe-pide-ingreso-provisional-prision-fernandez-diaz-otros-condenados-caso-kitchen/202612231337562022843.html"
    }
   ],
-  "hecho": "2026-12-23"
+  "hecho": "2026-12-23",
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/kitchen"
+   }
+  ]
  },
  {
   "tipo": "prensa",
@@ -393,7 +429,13 @@
     "url": "https://www.infobae.com/espana/agencias/2026/12/23/la-investigacion-del-caso-montoro-seguira-en-manos-de-un-juez-de-tarragona/"
    }
   ],
-  "hecho": "2026-12-23"
+  "hecho": "2026-12-23",
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/montoro"
+   }
+  ]
  },
  {
   "tipo": "prensa",
@@ -428,7 +470,13 @@
     "url": "https://www.infobae.com/espana/agencias/2026/12/22/el-nuevo-congreso-tendra-diez-grupos-parlamentarios-uno-mas-que-la-pasada-legislatura-e-igualando-el-record-de-2019/"
    }
   ],
-  "hecho": "2026-12-22"
+  "hecho": "2026-12-22",
+  "relacionado": [
+   {
+    "texto": "Ver los 350 diputados",
+    "ruta": "/congreso"
+   }
+  ]
  },
  {
   "tipo": "prensa",
@@ -515,7 +563,13 @@
     "url": "https://www.democrata.es/tribunales/caso-azud-anticorrupcion-cunado-rita-barbera-alfonso-grau/"
    }
   ],
-  "hecho": "2026-12-18"
+  "hecho": "2026-12-18",
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/azud-valencia"
+   }
+  ]
  },
  {
   "tipo": "prensa",
@@ -547,7 +601,13 @@
    }
   ],
   "modelo": "claude-opus-5-5",
-  "hecho": "2026-12-15"
+  "hecho": "2026-12-15",
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/kitchen"
+   }
+  ]
  },
  {
   "tipo": "prensa",
@@ -579,7 +639,13 @@
    }
   ],
   "modelo": "claude-opus-5-5",
-  "hecho": "2026-12-15"
+  "hecho": "2026-12-15",
+  "relacionado": [
+   {
+    "texto": "Ver la ficha completa del caso",
+    "ruta": "/casos/begona-gomez"
+   }
+  ]
  },
  {
   "slug": "2026-12-07-pp-y-vox-pactan-recurrir-melilla-y-una-comision-sobre-el-sistema-electoral",

@@ -8,8 +8,8 @@ import { PROXIMAS_CITAS } from "@/lib/data/gobiernos";
 import { resultadoDe, tipoDe } from "@/lib/votaciones";
 
 export const metadata: Metadata = {
-  title: "Leyes: qué se aprueba, qué se deroga y qué viene",
-  description: "Las leyes y decretos aprobados, los decretos derogados y lo que se votará próximamente en las Cortes.",
+  title: "Leyes aprobadas y derogadas en 2026 por el Congreso",
+  description: "Qué leyes y decretos se han aprobado, cuáles ha tumbado el Congreso y qué estaba pendiente de votarse.",
 };
 
 const fechaCita = (f: string) => (f.length === 7 ? new Date(`${f}-01`).toLocaleDateString("es-ES", { month: "long", year: "numeric" }) : fechaLarga(f));

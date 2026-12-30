@@ -8,8 +8,8 @@ import { PARTIDOS, PARTIDOS_PENDIENTES } from "@/lib/data/partidos";
 import { PARTIDOS_PROGRAMA } from "@/lib/data/programas";
 
 export const metadata: Metadata = {
-  title: "Partidos",
-  description: "Casos documentados de cada partido, con su estado judicial, sus escaños y su programa.",
+  title: "Casos de corrupción por partido: PP, PSOE, Vox y más",
+  description: "Compara los casos documentados de cada partido: cuántos son, cuántos acabaron en condena firme y cuántos siguen abiertos. Con fuentes.",
 };
 
 export default function Partidos() {
@@ -24,7 +24,7 @@ export default function Partidos() {
   return (
     <div className="contenedor pagina">
       <header className="pagina-cabeza">
-        <h1>Partidos</h1>
+        <h1>Casos de corrupción por partido</h1>
         <p>
           Un partido aparece aquí cuando tiene al menos un caso que cumple nuestro criterio. Que tenga menos fichas no
           significa que esté limpio: puede que aún no lo hayamos documentado.

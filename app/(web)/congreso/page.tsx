@@ -9,8 +9,8 @@ import { fechaLarga } from "@/lib/formato";
 import { euros, sueldoMensual } from "@/lib/sueldos";
 
 export const metadata: Metadata = {
-  title: "Los 350 diputados del Congreso y cuánto cobran",
-  description: "Lista de los 350 diputados de la XVI Legislatura con su sueldo, su cargo, su partido y su provincia. Busca los de la tuya.",
+  title: "Lista de los 350 diputados de 2026 y cuánto cobran",
+  description: "Los 350 diputados de la XVI Legislatura con su sueldo, su cargo, su partido y su provincia. Busca los de la tuya.",
 };
 
 type Busqueda = Promise<{ provincia?: string; partido?: string; q?: string; cargo?: string }>;

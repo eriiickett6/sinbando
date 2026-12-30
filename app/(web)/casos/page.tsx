@@ -5,8 +5,8 @@ import { todosLosCasos } from "@/lib/consultas";
 import { PARTIDOS } from "@/lib/data/partidos";
 
 export const metadata: Metadata = {
-  title: "Casos",
-  description: "Todos los casos de corrupción documentados, con su estado judicial y sus fuentes oficiales.",
+  title: "Casos de corrupción en España: lista por partido",
+  description: "Lista de casos de corrupción política en España: Gürtel, ERE, Koldo, Kitchen, Púnica, Pujol y más. Filtra por partido y mira si hay condena, juicio o archivo.",
 };
 
 type Params = Promise<{ estado?: string | string[]; partido?: string | string[] }>;
@@ -18,7 +18,7 @@ export default async function Casos({ searchParams }: { searchParams: Params }) 
   return (
     <div className="contenedor pagina">
       <header className="pagina-cabeza">
-        <h1>Casos</h1>
+        <h1>Casos de corrupción en España</h1>
         <p>
           {casos.length} casos de {PARTIDOS.length} partidos, ordenados de la situación más definitiva a la menos:
           primero las condenas firmes, al final los archivos.

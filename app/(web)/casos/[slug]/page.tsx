@@ -18,15 +18,32 @@ import { TarjetaCaso } from "@/components/TarjetaCaso";
 import { casoPorSlug, partidoPorSlug, todosLosCasos } from "@/lib/consultas";
 import { ESTADOS } from "@/lib/estado";
 import { eurosCortos, fechaLarga } from "@/lib/formato";
+import { diaNoticia, noticiasPublicadas } from "@/lib/noticias";
+import type { Estado } from "@/lib/types";
 
 type Params = Promise<{ slug: string }>;
+
+const COLETILLA: Record<Estado, string> = {
+  condena_firme: "resumen, condenados y sentencia",
+  condena_supremo: "resumen, condenados y sentencia",
+  condena_recurrible: "resumen, condenados y sentencia",
+  anulada_parcial: "resumen y qué anularon los tribunales",
+  pendiente_sentencia: "resumen y cuándo sale la sentencia",
+  pendiente_juicio: "resumen, acusados y juicio",
+  investigado: "qué se investiga y a quién",
+  sancion_administrativa: "qué pasó y qué sanción hubo",
+  sobreseido: "qué pasó y por qué se cerró",
+  absuelto: "resumen y por qué hubo absolución",
+  archivado: "qué pasó y por qué se archivó",
+};
+const recorta = (t: string, n = 158) => (t.length <= n ? t : `${t.slice(0, n).replace(/\s+\S*$/, "").replace(/[,;:.]$/, "")}…`);
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const caso = casoPorSlug((await params).slug);
   if (!caso) return {};
   return {
-    title: `${caso.titulo}: ${ESTADOS[caso.estado].etiqueta.toLowerCase()}`,
-    description: caso.entradilla,
+    title: { absolute: `${caso.titulo}: ${COLETILLA[caso.estado]}` },
+    description: recorta(caso.entradilla),
     alternates: { canonical: `/casos/${caso.slug}` },
     openGraph: { title: caso.titulo, description: caso.entradilla, type: "article" },
   };
@@ -38,6 +55,7 @@ export default async function FichaCaso({ params }: { params: Params }) {
   const relacionados = todosLosCasos()
     .filter((c) => c.slug !== caso.slug && c.partidos.some((p) => caso.partidos.includes(p)))
     .slice(0, 3);
+  const noticias = noticiasPublicadas().filter((n) => n.relacionado?.some((r) => r.ruta === `/casos/${caso.slug}`)).slice(0, 5);
   const video = videoDeCaso(caso.slug);
   const documental = documentalDeCaso(caso.slug);
   const importe = IMPORTES.find((i) => i.slug === caso.slug);
@@ -200,6 +218,17 @@ export default async function FichaCaso({ params }: { params: Params }) {
               ))}
             </ol>
           </section>
+
+          {noticias.length > 0 && (
+            <section aria-labelledby="t-noticias-caso">
+              <h2 id="t-noticias-caso">Noticias de este caso</h2>
+              <ul className="lista-simple">
+                {noticias.map((n) => (
+                  <li key={n.slug}><Link href={`/noticias/${n.slug}`}>{n.titulo}</Link> <span className="nota">{fechaLarga(diaNoticia(n))}</span></li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           <section aria-labelledby="t-defensa">
             <h2 id="t-defensa">La otra versión</h2>

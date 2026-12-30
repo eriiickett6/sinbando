@@ -5,9 +5,8 @@ import { NEGOCIACION as N } from "@/lib/data/negociacion";
 import { fechaLarga } from "@/lib/formato";
 
 export const metadata: Metadata = {
-  title: "PP y Vox: lo que se sabe de la negociación",
-  description:
-    "La negociación entre Feijóo y Abascal para formar Gobierno: lo que confirman los partidos, lo que cuenta la prensa, lo que piden y el calendario.",
+  title: "Pacto PP y Vox: qué se sabe de la negociación",
+  description: "Qué han acordado Feijóo y Abascal y qué falta: lo que confirman los partidos, lo que cuenta la prensa, lo que pide cada uno y las fechas.",
 };
 
 function Fuente({ f }: { f: { titulo: string; url: string } }) {
@@ -23,7 +22,7 @@ export default function Negociacion() {
   return (
     <div className="contenedor pagina estrecha negociacion">
       <header className="pagina-cabeza">
-        <h1>PP y Vox: lo que se sabe de la negociación</h1>
+        <h1>Pacto PP y Vox: qué se sabe de la negociación</h1>
         <p>{N.resumen}</p>
         <p className="nota">
           Los dos partidos han pactado negociar con discreción, así que aquí solo hay lo que se ha publicado: separamos lo que confirman
@@ -111,8 +110,8 @@ export default function Negociacion() {
       </section>
 
       <p className="nota">
-        Más contexto: <Link href="/pactos">todos los pactos desde 2023</Link>, <Link href="/gobiernos">quién gobierna en cada comunidad</Link>{" "}
-        (PP y Vox ya gobiernan juntos en Aragón) y las <Link href="/noticias">últimas noticias</Link>.
+        Más contexto: <Link href="/investidura-feijoo">fecha, hora y votos de la investidura</Link>, <Link href="/pactos">todos los pactos desde 2023</Link>, <Link href="/gobiernos">quién gobierna en cada comunidad</Link>{" "}
+        (PP y Vox ya gobiernan juntos en Andalucía, Aragón, Castilla y León y Extremadura) y las <Link href="/noticias">últimas noticias</Link>.
       </p>
     </div>
   );

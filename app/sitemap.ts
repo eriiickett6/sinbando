@@ -14,10 +14,11 @@ import { noticiasPublicadas } from "@/lib/noticias";
 import { clienteServicio } from "@/lib/sesion";
 import { TITULAR } from "@/lib/monetizacion";
 import { SITE } from "@/lib/site";
+import { paraBuscadores } from "@/lib/votaciones";
 
 export const dynamic = "force-dynamic";
 
-const FIJAS = ["", "/noticias", "/casos", "/guias", "/pactometro", "/como-se-elige-presidente", "/mocion-de-censura", "/diccionario", "/como-funciona", "/test", "/programas", "/partidos", "/personas", "/dinero", "/videos", "/documentales", "/negociacion", "/gobiernos", "/pactos", "/comunidades", "/congreso", "/sueldo-diputados", "/sueldos", "/senado", "/parlamentos", "/votaciones", "/leyes", "/municipios", "/documentos", ...(clienteServicio() ? ["/foro", "/normas"] : []), ...(TITULAR ? ["/miembros", "/anunciate"] : []), "/metodologia", "/financiacion"];
+const FIJAS = ["", "/noticias", "/casos", "/guias", "/pactometro", "/como-se-elige-presidente", "/mocion-de-censura", "/diccionario", "/como-funciona", "/test", "/programas", "/partidos", "/personas", "/dinero", "/videos", "/documentales", "/investidura-feijoo", "/negociacion", "/gobiernos", "/pactos", "/comunidades", "/congreso", "/sueldo-diputados", "/sueldos", "/senado", "/parlamentos", "/votaciones", "/leyes", "/municipios", "/documentos", ...(clienteServicio() ? ["/foro", "/normas"] : []), ...(TITULAR ? ["/miembros", "/anunciate"] : []), "/metodologia", "/financiacion"];
 
 // Solo entran páginas con contenido propio. Los municipios sin cargos ni contratos no se envían: a Google le parecerían páginas vacías.
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -35,7 +36,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...diputados().lista.map((d) => u(`/congreso/${d.slug}`)),
     ...senadoXVI().lista.map((s) => u(`/senado/${s.slug}`)),
     ...PARLAMENTOS.map((p) => u(`/parlamentos/${p.comunidad}`)),
-    ...(votacionesCongreso()?.votaciones ?? []).slice(0, 5000).map((v) => u(`/votaciones/${v.id}`)),
+    ...(votacionesCongreso()?.votaciones ?? []).filter(paraBuscadores).map((v) => u(`/votaciones/${v.id}`, v.fecha)),
     ...conContenido.map((m) => u(`/municipios/${idMunicipio(m)}`)),
     ...CIUDADES_DISTRITOS.flatMap((c) => c.distritos.filter((d) => d.detalle).map((d) => u(`/municipios/${c.ine}/distritos/${d.slug}`))),
     ...CATEGORIAS_FORO.filter((c) => hilos.some((h) => h.categoria === c.slug)).map((c) => u(`/foro/${c.slug}`)),

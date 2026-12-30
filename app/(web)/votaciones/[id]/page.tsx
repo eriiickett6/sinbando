@@ -8,14 +8,20 @@ import { BarraVoto, Punto } from "@/components/Graficos";
 import { votacionCongreso } from "@/lib/datos";
 import { familiaDeGrupo, nombreGrupo } from "@/lib/familias";
 import { fechaLarga } from "@/lib/formato";
-import { posicion, resultadoDe } from "@/lib/votaciones";
+import { nombreCorto, paraBuscadores, posicion, resultadoDe } from "@/lib/votaciones";
 
 type Params = Promise<{ id: string }>;
 
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const v = votacionCongreso((await params).id);
   if (!v) return { title: "Votación no encontrada" };
-  return { title: `${resultadoDe(v.resumen)}: ${v.resumen.titulo || v.resumen.encabezado}`.slice(0, 110), description: `Qué votó cada grupo y cada diputado el ${fechaLarga(v.resumen.fecha)}.` };
+  const r = v.resumen;
+  const t = r.totales;
+  return {
+    title: { absolute: `${nombreCorto(r)}: qué votó cada partido` },
+    description: `${resultadoDe(r)} en el Congreso el ${fechaLarga(r.fecha)}: ${t.si} a favor, ${t.no} en contra y ${t.abst} abstenciones. Mira qué votó cada partido y cada diputado.`,
+    ...(paraBuscadores(r) ? {} : { robots: { index: false, follow: true } }),
+  };
 }
 
 const VOTO = { S: "Sí", N: "No", A: "Abstención", X: "No vota" } as Record<string, string>;

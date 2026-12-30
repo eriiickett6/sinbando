@@ -5,9 +5,8 @@ import { ETIQUETAS_UE, FUENTES, MEDIDAS, OBLIGACIONES_UE, PARTIDOS_PROGRAMA, PER
 import { Comparador } from "./Comparador";
 
 export const metadata: Metadata = {
-  title: "¿Qué te da y qué te quita cada partido?",
-  description:
-    "Los programas del 29-N según tu situación: alquiler, hijos, autónomo, pensionista, joven… Qué ayudas promete cada partido y qué quiere eliminar.",
+  title: "Programas electorales comparados: qué te da cada partido",
+  description: "Compara los programas de las elecciones de 2026 según tu situación: alquiler, hijos, autónomo, pensionista o joven. Qué promete cada partido y qué quitaría.",
 };
 
 export default function Programas() {

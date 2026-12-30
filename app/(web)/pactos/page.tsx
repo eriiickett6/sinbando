@@ -6,15 +6,15 @@ import { CONGRESO_2026, PACTOS } from "@/lib/data/pactos";
 import { fechaLarga } from "@/lib/formato";
 
 export const metadata: Metadata = {
-  title: "Pactos de gobierno",
-  description: "Investiduras, acuerdos y resultados electorales desde 2023, y el reparto del Congreso tras el 29-N.",
+  title: "Pactos de gobierno en España: qué se firmó y quién",
+  description: "Los pactos de investidura y de gobierno desde 2023, con lo que se firmó en cada uno, y cómo queda el Congreso tras las elecciones de 2026.",
 };
 
 export default function Pactos() {
   return (
     <div className="contenedor pagina">
       <header className="pagina-cabeza">
-        <h1>Pactos de gobierno</h1>
+        <h1>Pactos de gobierno en España</h1>
         <p>Quién ha apoyado a quién para gobernar, y a cambio de qué, desde las elecciones de 2023.</p>
       </header>
 

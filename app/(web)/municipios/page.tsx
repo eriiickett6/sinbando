@@ -9,8 +9,8 @@ import { CifrasPartidos, Fuentes, Tarjetas } from "@/components/Contexto";
 import { MUNICIPALES_2023 } from "@/lib/data/instituciones";
 
 export const metadata: Metadata = {
-  title: "Ayuntamientos: alcalde y concejales de cada municipio",
-  description: "Los 8.132 ayuntamientos de España: quién es el alcalde, de qué partido y qué concejales tiene cada uno.",
+  title: "Quién es el alcalde de mi pueblo: buscador de ayuntamientos",
+  description: "Busca cualquiera de los 8.132 ayuntamientos de España: alcalde, partido, concejales y contratos, según los datos que hay de cada uno.",
 };
 
 const norma = (t: string) =>

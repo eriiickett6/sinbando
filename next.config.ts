@@ -18,6 +18,8 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
+  // Título y descripción siempre dentro de <head>, para todos. Sin esto Next los manda al final y un buscador puede leer antes el <title> de un gráfico.
+  htmlLimitedBots: /.*/,
   experimental: {
     serverActions: {
       bodySizeLimit: "64kb",

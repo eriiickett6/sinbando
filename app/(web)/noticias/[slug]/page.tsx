@@ -6,7 +6,7 @@ import { Comentarios } from "@/components/Comentarios";
 import { Opinion } from "@/components/Opinion";
 import { Anuncio } from "@/components/Anuncio";
 import { fechaLarga } from "@/lib/formato";
-import { noticia } from "@/lib/noticias";
+import { noticia, diaNoticia, noticiasPublicadas } from "@/lib/noticias";
 import { partidoPorSlug } from "@/lib/consultas";
 import { SITE } from "@/lib/site";
 
@@ -24,6 +24,11 @@ export default async function PaginaNoticia({ params }: Props) {
   const n = noticia(slug);
   if (!n || n.estado !== "publicada") notFound();
   const nonce = (await headers()).get("x-nonce") ?? undefined;
+  // Primero las que comparten ficha o votación, luego las del mismo partido y las más cercanas en el tiempo
+  const rutas = new Set(n.relacionado?.map((r) => r.ruta));
+  const lejos = (o: typeof n) => Math.abs(Date.parse(diaNoticia(o)) - Date.parse(diaNoticia(n))) / 86400000;
+  const puntos = (o: typeof n) => (o.relacionado?.some((r) => rutas.has(r.ruta)) ? 100 : 0) + (o.partidos.some((p) => n.partidos.includes(p)) ? 10 : 0) + (o.tipo === n.tipo ? 5 : 0) - Math.min(lejos(o) / 10, 20);
+  const otras = noticiasPublicadas().filter((o) => o.slug !== n.slug).sort((a, b) => puntos(b) - puntos(a)).slice(0, 5);
   const fecha = n.publicada ?? n.creada;
   const partidos = n.partidos.map(partidoPorSlug).filter((p) => p !== undefined);
 
@@ -108,6 +113,17 @@ export default async function PaginaNoticia({ params }: Props) {
           <Link href="/rectificar">Avísanos si ves un error</Link>.
         </p>
       </aside>
+
+      {otras.length > 0 && (
+        <section className="bloque" aria-labelledby="t-otras">
+          <h2 id="t-otras">Sigue leyendo</h2>
+          <ul className="lista-simple">
+            {otras.map((o) => (
+              <li key={o.slug}><Link href={`/noticias/${o.slug}`}>{o.titulo}</Link> <span className="nota">{fechaLarga(diaNoticia(o))}</span></li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <Anuncio hueco="articulo" />
       <Opinion hilo={n.slug} ruta={`/noticias/${n.slug}`} pregunta="¿Qué te parece esta noticia?" />

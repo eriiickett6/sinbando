@@ -15,8 +15,8 @@ import { euros, sueldoSenado } from "@/lib/sueldos";
 import { posicion } from "@/lib/votaciones";
 
 export const metadata: Metadata = {
-  title: "Los senadores y cuánto cobran",
-  description: "Lista de senadores de la XVI Legislatura con su sueldo, su cargo, su partido y quién los eligió: las urnas o su parlamento autonómico.",
+  title: "Lista de senadores de 2026 y cuánto cobran",
+  description: "Todos los senadores de la XVI Legislatura con su sueldo, su partido, su cargo y su provincia o comunidad.",
 };
 
 type Busqueda = Promise<{ lugar?: string; partido?: string; q?: string }>;

@@ -6,8 +6,8 @@ import { diaNoticia, noticiasPublicadas } from "@/lib/noticias";
 import { ultimosMovimientos } from "@/lib/consultas";
 
 export const metadata: Metadata = {
-  title: "Noticias de política",
-  description: "Lo último de tribunales, Gobierno y Parlamento, redactado de forma neutral y siempre con enlace a la fuente original.",
+  title: "Noticias de política en España hoy",
+  description: "Últimas noticias de política: Congreso, Gobierno, tribunales y casos de corrupción. Resúmenes cortos y neutrales con enlace a la fuente.",
 };
 
 const POR_PAGINA = 30;
@@ -39,7 +39,7 @@ export default async function PaginaNoticias({ searchParams }: { searchParams: P
   return (
     <div className="contenedor pagina">
       <header className="pagina-cabeza">
-        <h1>Noticias</h1>
+        <h1>Noticias de política</h1>
         <p>
           Lo último de los tribunales, el Gobierno y la prensa, contado sin opinión y con el enlace a cada fuente. Las redacta una IA a
           partir de esas fuentes y se indica en cada noticia.

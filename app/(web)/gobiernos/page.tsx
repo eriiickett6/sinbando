@@ -11,8 +11,8 @@ import { familia, familiaDe } from "@/lib/familias";
 import { fechaLarga } from "@/lib/formato";
 
 export const metadata: Metadata = {
-  title: "Quién gobierna dónde",
-  description: "Qué partido gobierna en España, en cada comunidad autónoma, en cada capital de provincia y en cada ayuntamiento.",
+  title: "Quién gobierna en cada comunidad autónoma en 2026",
+  description: "Mapa de quién gobierna en España: presidente y partido de cada comunidad autónoma, alcaldes de las capitales y apoyos de cada gobierno.",
 };
 
 const norma = (t: string) =>
@@ -47,7 +47,7 @@ export default function Gobiernos() {
   return (
     <div className="contenedor pagina">
       <header className="pagina-cabeza">
-        <h1>Quién gobierna dónde</h1>
+        <h1>Quién gobierna en España, comunidad por comunidad</h1>
         <p>El Gobierno de España, las 17 comunidades, Ceuta y Melilla, las capitales de provincia y cada uno de los ayuntamientos.</p>
       </header>
 

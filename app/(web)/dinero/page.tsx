@@ -7,8 +7,8 @@ import { casoPorSlug, partidoPorSlug, todosLosCasos } from "@/lib/consultas";
 import { familiaDe } from "@/lib/familias";
 
 export const metadata: Metadata = {
-  title: "El dinero de la corrupción, partido por partido",
-  description: "Cuánto dinero han fijado los tribunales en los casos de corrupción de cada partido, solo con sentencias firmes.",
+  title: "Cuánto dinero ha costado la corrupción por partido",
+  description: "El dinero que han fijado los tribunales en cada caso de corrupción, partido por partido. Solo cuentan las sentencias firmes.",
 };
 
 const euros = (n: number) => n.toLocaleString("es-ES", { maximumFractionDigits: 0 }) + " €";
@@ -43,7 +43,7 @@ export default function Dinero() {
   return (
     <div className="contenedor pagina">
       <header className="pagina-cabeza">
-        <h1>El dinero de la corrupción</h1>
+        <h1>Cuánto dinero ha costado la corrupción</h1>
         <p>
           Lo que los tribunales han fijado en sentencias firmes en los casos de esta web: dinero desviado, malversado, defraudado, cobrado en
           comisiones o devuelto por los partidos. En total, al menos <strong>{millones(total)}</strong>.

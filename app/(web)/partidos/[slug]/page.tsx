@@ -19,7 +19,12 @@ type Params = Promise<{ slug: string }>;
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const p = partidoPorSlug((await params).slug);
   if (!p) return {};
-  return { title: `${p.nombre}: casos documentados`, description: `Casos de ${p.siglas} con su estado judicial y fuentes.` };
+  const de = ["pp", "psoe", "pnv", "gil", "pil"].includes(p.slug) ? "del" : "de";
+  const n = todosLosCasos({ partido: p.slug }).length;
+  return {
+    title: `Casos judiciales y de corrupción ${de} ${p.siglas}`,
+    description: `${n} ${n === 1 ? "caso documentado" : "casos documentados"} ${de} ${p.nombre}: cuáles acabaron en condena, cuáles siguen abiertos y cuáles se archivaron, con fuentes. Y cómo vota y dónde gobierna.`,
+  };
 }
 
 export default async function FichaPartido({ params }: { params: Params }) {
@@ -49,7 +54,7 @@ export default async function FichaPartido({ params }: { params: Params }) {
           <div className="partido-heroe-fila">
             <Insignia clave={partido.slug} siglas={partido.siglas} tam="grande" />
             <div>
-              <h1>{partido.nombre}</h1>
+              <h1>{partido.nombre}: casos, votos y gobiernos</h1>
               {partido.nota && <p className="partido-nota">{partido.nota}</p>}
             </div>
           </div>

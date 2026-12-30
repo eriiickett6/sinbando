@@ -5,8 +5,8 @@ import { Sello } from "@/components/Sello";
 import { nombresPartidos, todasLasPersonas } from "@/lib/consultas";
 
 export const metadata: Metadata = {
-  title: "Personas",
-  description: "Todas las personas que aparecen en los casos, con su situación judicial exacta.",
+  title: "Políticos condenados, investigados y absueltos: lista",
+  description: "Todas las personas que aparecen en los casos de corrupción, con su situación exacta: condenadas, investigadas, pendientes de juicio o absueltas.",
 };
 
 export default function Personas() {
@@ -14,7 +14,7 @@ export default function Personas() {
   return (
     <div className="contenedor pagina">
       <header className="pagina-cabeza">
-        <h1>Personas</h1>
+        <h1>Condenados, investigados y absueltos</h1>
         <p>
           {personas.length} personas y organizaciones, cada una con su propia situación judicial. En un mismo caso puede
           haber condenados, absueltos e investigados.

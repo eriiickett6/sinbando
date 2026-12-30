@@ -8,8 +8,8 @@ import { fechaLarga } from "@/lib/formato";
 import { TIPOS, coincide, posicion, resultadoDe, tipoDe, type TipoVotacion } from "@/lib/votaciones";
 
 export const metadata: Metadata = {
-  title: "Votaciones del Congreso",
-  description: "Todo lo que se vota en el Pleno del Congreso: qué se aprueba, qué se rechaza y qué votó cada grupo.",
+  title: "Qué ha votado cada partido en el Congreso",
+  description: "Buscador de votaciones del Congreso: qué votaron PP, PSOE, Vox, Sumar, Junts, ERC, PNV y EH Bildu en cada ley y decreto, y cada diputado.",
 };
 
 const POR_PAGINA = 25;
@@ -21,7 +21,7 @@ export default async function Votaciones({ searchParams }: { searchParams: Busqu
   if (!datos) {
     return (
       <div className="contenedor pagina">
-        <h1>Votaciones del Congreso</h1>
+        <h1>Qué ha votado cada partido en el Congreso</h1>
         <SinDatos que="votaciones" />
       </div>
     );
@@ -48,7 +48,7 @@ export default async function Votaciones({ searchParams }: { searchParams: Busqu
   return (
     <div className="contenedor pagina">
       <header className="pagina-cabeza">
-        <h1>Votaciones del Congreso</h1>
+        <h1>Qué ha votado cada partido en el Congreso</h1>
         <p>
           {datos.votaciones.length.toLocaleString("es-ES")} votaciones del Pleno de la {datos.legislatura} Legislatura, con lo que votó cada
           grupo y cada diputado. Datos abiertos del Congreso, actualizados el {fechaLarga(datos.actualizado.slice(0, 10))}. ¿Con quién coincides tú? <Link href="/test">Haz el test</Link>.

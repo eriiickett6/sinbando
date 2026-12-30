@@ -26,15 +26,16 @@ export function Pie() {
           <h2 id="pie-explora">Explora</h2>
           <ul>
             <li><Link href="/noticias">Noticias</Link></li>
-            <li><Link href="/casos">Casos</Link></li>
+            <li><Link href="/casos">Casos de corrupción</Link></li>
             <li><Link href="/dinero">El dinero de la corrupción</Link></li>
             <li><Link href="/videos">Vídeos</Link></li>
             <li><Link href="/documentales">Documentales</Link></li>
-            <li><Link href="/personas">Personas</Link></li>
-            <li><Link href="/partidos">Partidos</Link></li>
-            <li><Link href="/comunidades">Deuda</Link></li>
+            <li><Link href="/personas">Condenados e investigados</Link></li>
+            <li><Link href="/partidos">Casos por partido</Link></li>
+            <li><Link href="/comunidades">Deuda de las comunidades</Link></li>
             <li><Link href="/pactos">Pactos</Link></li>
-            <li><Link href="/negociacion">Negociación PP y Vox</Link></li>
+            <li><Link href="/investidura-feijoo">Investidura de Feijóo</Link></li>
+            <li><Link href="/negociacion">Pacto PP y Vox</Link></li>
             <li><Link href="/programas">Qué te da cada partido</Link></li>
             <li><Link href="/documentos">Documentos oficiales</Link></li>
           </ul>
@@ -49,7 +50,7 @@ export function Pie() {
             <li><Link href="/creditos-fotos">Autores de las fotos</Link></li>
             <li><Link href="/senado">Senado</Link></li>
             <li><Link href="/parlamentos">Parlamentos autonómicos</Link></li>
-            <li><Link href="/votaciones">Votaciones</Link></li>
+            <li><Link href="/votaciones">Qué vota cada partido</Link></li>
             <li><Link href="/leyes">Leyes</Link></li>
           </ul>
         </nav>

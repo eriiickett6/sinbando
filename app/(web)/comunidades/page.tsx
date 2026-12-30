@@ -5,8 +5,8 @@ import { GraficoDeuda } from "@/components/GraficoDeuda";
 import { DEUDA_CCAA, DEUDA_FUENTE, DEUDA_TOTAL } from "@/lib/data/deuda";
 
 export const metadata: Metadata = {
-  title: "Deuda de las comunidades autónomas",
-  description: "Cuánto deben las comunidades autónomas sobre su PIB, con datos del Banco de España.",
+  title: "Deuda de las comunidades autónomas: lista y porcentaje",
+  description: "Qué comunidades autónomas deben más dinero en relación con su economía, con los datos del Banco de España.",
 };
 
 export default function Comunidades() {
@@ -17,7 +17,7 @@ export default function Comunidades() {
     <>
       <div className="contenedor pagina">
         <header className="pagina-cabeza">
-          <h1>Lo que deben las comunidades</h1>
+          <h1>Deuda de las comunidades autónomas</h1>
           <p>
             La Ley de Estabilidad Presupuestaria fija que la deuda de una comunidad no debe pasar del{" "}
             {DEUDA_TOTAL.limiteLegalPct} % de su PIB. Datos del Banco de España del {DEUDA_FUENTE.periodo}.

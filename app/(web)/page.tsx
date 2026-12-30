@@ -283,6 +283,7 @@ export default function Portada() {
           </div>
           <div className="heroe-acciones">
             <Link className="boton boton-claro" href="/pactometro">Abrir el pactómetro</Link>
+            <Link className="boton boton-fantasma" href="/investidura-feijoo">Investidura: fecha y votos</Link>
             <Link className="boton boton-fantasma" href="/como-se-elige-presidente">Ver los seis pasos</Link>
           </div>
         </div>

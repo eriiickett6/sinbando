@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const vacia = m.cargos.length === 0 && contratos === 0 && !ciudadConDistritos(m.ine);
   return {
     ...(vacia ? { robots: { index: false, follow: true } } : {}),
-    title: `${m.nombre}: ${m.cargos.length ? "alcalde, concejales y contratos" : "ayuntamiento, contratos y dónde ver lo que aprueba"}`,
+    title: m.cargos.length ? `Alcalde de ${m.nombre}, concejales y contratos` : `Ayuntamiento de ${m.nombre}: contratos y plenos`,
     description: `Ayuntamiento de ${m.nombre} (${m.provincia}): ${m.cargos.length ? "alcalde, partido y concejales" : "contratos, comunidad"} y dónde se publica lo que aprueba.`,
   };
 }

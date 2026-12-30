@@ -7,8 +7,8 @@ import { nombresPartidos, todosLosCasos } from "@/lib/consultas";
 import { videoDeCaso } from "@/lib/videos";
 
 export const metadata: Metadata = {
-  title: "Vídeos",
-  description: "Cada caso explicado en menos de un minuto, con su estado judicial.",
+  title: "Casos de corrupción explicados en vídeo",
+  description: "Los casos de corrupción explicados en vídeos de menos de un minuto, con su estado judicial y sus fuentes.",
 };
 
 export default function Videos() {
@@ -21,7 +21,7 @@ export default function Videos() {
   return (
     <div className="contenedor pagina">
       <header className="pagina-cabeza">
-        <h1>Vídeos</h1>
+        <h1>Casos de corrupción explicados en vídeo</h1>
         <p>
           Cada caso explicado en un minuto, en vertical como en las redes. Si quieres verlo a fondo, mira los{" "}
           <Link href="/documentales">documentales</Link>.
