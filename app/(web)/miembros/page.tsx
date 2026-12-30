@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PLANES } from "@/lib/monetizacion";
+import { notFound } from "next/navigation";
+import { TITULAR, PLANES } from "@/lib/monetizacion";
 
 export const metadata: Metadata = {
   title: "Hazte miembro",
@@ -22,6 +23,7 @@ const PREGUNTAS = [
 ];
 
 export default function Miembros() {
+  if (!TITULAR) notFound();
   return (
     <div className="contenedor pagina">
       <header className="pagina-cabeza">

@@ -2,6 +2,7 @@ import "server-only";
 import { appendFileSync, mkdirSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import { z } from "zod";
+import { TITULAR } from "@/lib/monetizacion";
 
 // Anuncios vendidos directamente a una marca, sin Google de por medio. Se gestionan en
 // datos/vivos/patrocinios.json (hay un ejemplo en datos/ejemplo-patrocinios.json) y tienen preferencia sobre AdSense.
@@ -25,6 +26,7 @@ const CLICS = path.join(process.cwd(), "datos/vivos/patrocinios-clics.log");
 let cache: { mtime: number; datos: Patrocinio[] } | undefined;
 
 export function patrocinios(): Patrocinio[] {
+  if (!TITULAR) return [];
   try {
     const mtime = statSync(ARCHIVO).mtimeMs;
     if (cache?.mtime === mtime) return cache.datos;

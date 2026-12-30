@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ADSENSE_CLIENT } from "@/lib/monetizacion";
+import { ADSENSE_CLIENT, TITULAR } from "@/lib/monetizacion";
 import { SITE } from "@/lib/site";
 
 export const metadata: Metadata = { title: "Privacidad", robots: { index: false } };
@@ -51,9 +51,16 @@ export default function Privacidad() {
         Las noticias de la sección Noticias las redacta una IA a partir de fuentes públicas enlazadas en cada una. Las de fuentes
         oficiales se publican solas; las basadas en prensa las revisa una persona antes de publicarse.
       </p>
+      <h2>Datos técnicos</h2>
       <p>
-        Pendiente de revisión por un abogado: responsable del tratamiento, base legal, plazos de conservación y
-        encargados (proveedor de hosting, Supabase y Anthropic).
+        El servidor anota durante un tiempo limitado las visitas, con la dirección IP, para detectar ataques y errores. No usamos esos
+        datos para saber quién eres.
+      </p>
+      <h2>Quién responde de tus datos y tus derechos</h2>
+      <p>
+        {TITULAR ? `El responsable es ${TITULAR.nombre} (${TITULAR.nif}), ${TITULAR.domicilio}. ` : ""}
+        Para ver, corregir o borrar tus datos, u oponerte a que los usemos, escribe a {SITE.correo}. Si crees que no te hemos atendido
+        bien, puedes reclamar ante la <a href="https://www.aepd.es" rel="noopener" target="_blank">Agencia Española de Protección de Datos</a>.
       </p>
     </div>
   );

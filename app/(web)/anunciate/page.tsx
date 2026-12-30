@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import { Tarjetas } from "@/components/Contexto";
-import { PUBLICIDAD_CORREO } from "@/lib/monetizacion";
+import { TITULAR, PUBLICIDAD_CORREO } from "@/lib/monetizacion";
 
 export const metadata: Metadata = {
   title: "Anúnciate en Sin Bando",
@@ -23,6 +24,7 @@ const REGLAS = [
 ];
 
 export default function Anunciate() {
+  if (!TITULAR) notFound();
   return (
     <div className="contenedor pagina">
       <header className="pagina-cabeza">

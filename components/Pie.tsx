@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Boletin } from "./Boletin";
+import { TITULAR } from "@/lib/monetizacion";
 import { SITE } from "@/lib/site";
 import { fechaLarga } from "@/lib/formato";
 import { ultimaActualizacion } from "@/lib/consultas";
@@ -7,9 +8,11 @@ import { ultimaActualizacion } from "@/lib/consultas";
 export function Pie() {
   return (
     <footer className="pie">
-      <div className="contenedor pie-boletin">
-        <Boletin variante="pie" />
-      </div>
+      {process.env.SUPABASE_URL && process.env.SUPABASE_SERVICE_ROLE_KEY && (
+        <div className="contenedor pie-boletin">
+          <Boletin variante="pie" />
+        </div>
+      )}
       <div className="contenedor">
         <div className="pie-marca">
           <Link href="/" className="marca">
@@ -61,8 +64,8 @@ export function Pie() {
             <li><Link href="/normas">Normas de los comentarios</Link></li>
             <li><Link href="/cuenta">Tu cuenta</Link></li>
             <li><Link href="/foro">Foro</Link></li>
-            <li><Link href="/miembros">Hazte miembro</Link></li>
-            <li><Link href="/anunciate">Anúnciate</Link></li>
+            {TITULAR && <li><Link href="/miembros">Hazte miembro</Link></li>}
+            {TITULAR && <li><Link href="/anunciate">Anúnciate</Link></li>}
           </ul>
         </nav>
         <nav aria-labelledby="pie-legal">

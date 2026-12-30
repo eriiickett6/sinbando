@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Tarjetas } from "@/components/Contexto";
+import { TITULAR } from "@/lib/monetizacion";
 
 export const metadata: Metadata = {
   title: "Quién nos paga",
@@ -32,11 +33,13 @@ export default function Financiacion() {
       <header className="pagina-cabeza">
         <h1>Quién nos paga</h1>
         <p>
-          Una web que cuenta lo que hacen todos los partidos no puede depender del dinero de ninguno. Por eso se financia con tres fuentes y
-          rechaza otras tres.
+          Una web que cuenta lo que hacen todos los partidos no puede depender del dinero de ninguno.{" "}
+          {TITULAR
+            ? "Por eso se financia con tres fuentes y rechaza otras tres."
+            : "Hoy no tiene ningún ingreso: ni anuncios, ni cuotas, ni patrocinios. Los gastos los paga su autor. Si algún día eso cambia, estas serán las reglas."}
         </p>
       </header>
-      <Tarjetas titulo="De dónde sale el dinero" items={INGRESOS} />
+      <Tarjetas titulo={TITULAR ? "De dónde sale el dinero" : "De dónde podría salir el dinero"} items={INGRESOS} />
       <Tarjetas titulo="Lo que no aceptamos" items={NO_ACEPTAMOS} />
       <div className="dos-columnas bloque">
         <section aria-labelledby="t-gratis">
