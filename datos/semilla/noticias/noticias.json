@@ -4,13 +4,66 @@
   "estado": "pendiente",
   "motivoRevision": "Fuente de prensa: la aprueba el editor",
   "modelo": "claude-opus-5-6",
+  "slug": "2026-12-31-quien-ira-a-la-ronda-de-feijoo",
+  "titulo": "El PSOE irá a la ronda de Feijóo; ERC, Junts, BNG y Compromís, no",
+  "entradilla": "Las reuniones empiezan el 7 de enero, antes del debate de investidura. Frente Amplio aún no ha decidido si acudirá.",
+  "parrafos": [
+   "El PSOE se reunirá con Alberto Núñez Feijóo en la ronda que empieza el 7 de enero. Lo ha confirmado Arcadi España, que pregunta de qué quiere hablar el PP mientras no se conozca su acuerdo con Vox. UPN también irá, según ha dicho Cristina Ibarrola.",
+   "ERC, BNG y Compromís han rechazado la invitación. Gabriel Rufián, de ERC, lo explica por la exclusión de EH Bildu. El PP no ha invitado a ese grupo porque sostiene que no condena el terrorismo.",
+   "Junts no prevé un encuentro en persona y contactará con Feijóo por otra vía, según fuentes del partido. El PNV busca fecha para la reunión y los diputados canarios Cristina Valido y Teodoro Sosa están dispuestos a hablar con él. Frente Amplio lo decidirá en su próxima mesa de partidos."
+  ],
+  "partidos": [
+   "pp",
+   "psoe",
+   "erc",
+   "junts",
+   "upn",
+   "pnv",
+   "cc"
+  ],
+  "creada": "2026-12-31T19:46:54Z",
+  "publicada": "2026-12-31T19:46:54Z",
+  "relacionado": [
+   {
+    "texto": "Fecha, hora y voto de cada partido",
+    "ruta": "/investidura-feijoo"
+   },
+   {
+    "texto": "Todo lo que se sabe del pacto",
+    "ruta": "/negociacion"
+   }
+  ],
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "Infobae, con agencias",
+    "titulo": "Feijóo abre ronda con los grupos menos Bildu a la que ERC, Junts, Compromís y BNG no irán",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/31/feijoo-abre-ronda-con-los-grupos-menos-bildu-a-la-que-erc-junts-compromis-y-bng-no-iran/"
+   },
+   {
+    "medio": "Demócrata",
+    "titulo": "Ampliación | PSOE, PNV y UPN aceptan reunirse con Feijóo; ERC, BNG y Compromís rechazan la cita",
+    "url": "https://democrata.es/politica/ampliacion-psoe-pnv-y-upn-aceptan-reunirse-con-feijoo-erc-bng-y-compromis-rechazan-la-cita"
+   },
+   {
+    "medio": "Naiz",
+    "titulo": "Feijóo anuncia una ronda sin EH Bildu, a la que ERC, Junts, Compromís y BNG tampoco irán",
+    "url": "https://www.naiz.eus/info/noticia/20261231/feijoo-anuncia-una-ronda-sin-eh-bildu-a-la-que-erc-junts-compromis-y-bng-tampoco-iran"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "pendiente",
+  "motivoRevision": "Fuente de prensa: la aprueba el editor",
+  "modelo": "claude-opus-5-6",
   "slug": "2026-12-31-feijoo-ronda-contactos-7-de-enero",
   "titulo": "Feijóo verá a los grupos desde el 7 de enero, sin EH Bildu",
   "entradilla": "El candidato ha enviado una carta a los grupos del Congreso antes del debate de investidura del 12 y el 13 de enero.",
   "parrafos": [
    "Alberto Núñez Feijóo empezará el 7 de enero las reuniones con los grupos del Congreso, según fuentes del PP. El equipo del partido en la Cámara acordará el día con cada uno.",
    "El PP deja fuera a EH Bildu, que tiene siete diputados, porque sostiene que no ha condenado el terrorismo. El portavoz de EH Bildu Oskar Matute respondió con ironía que es un «orgullo» quedar fuera.",
-   "ERC, Junts, BNG y Adelante Andalucía no fueron a las consultas del rey y tienen que decidir si se reúnen con el candidato. PP, Vox y UPN suman 186 diputados, por encima de los 176 necesarios."
+   "ERC, Junts, BNG y Adelante Andalucía no fueron a las consultas del rey. PP, Vox y UPN suman 186 diputados, por encima de los 176 necesarios."
   ],
   "partidos": [
    "pp",

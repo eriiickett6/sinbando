@@ -96,8 +96,8 @@ export const NEGOCIACION = {
     },
     {
       fecha: "2026-12-31",
-      texto: "Feijóo escribe a los grupos del Congreso para reunirse con ellos a partir del 7 de enero. El PP deja fuera a EH Bildu.",
-      fuente: { titulo: "Feijóo abre una ronda para la investidura (El Plural)", url: "https://www.elplural.com/politica/espana/feijoo-abre-ronda-investidura-partir-7-enero-deja-fuera-bildu_808625102" },
+      texto: "Feijóo escribe a los grupos del Congreso para reunirse con ellos a partir del 7 de enero. El PP deja fuera a EH Bildu. El PSOE irá. ERC, BNG y Compromís lo rechazan y Junts no prevé acudir, según fuentes del partido.",
+      fuente: { titulo: "Feijóo abre ronda con los grupos menos Bildu (Infobae, con agencias)", url: "https://www.infobae.com/espana/agencias/2026/12/31/feijoo-abre-ronda-con-los-grupos-menos-bildu-a-la-que-erc-junts-compromis-y-bng-no-iran/" },
     },
   ],
 
