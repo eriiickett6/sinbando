@@ -3,7 +3,7 @@
 export type Fuente = { titulo: string; url: string };
 
 export const NEGOCIACION = {
-  revisado: "2026-12-29",
+  revisado: "2026-12-31",
   escanos: { pp: 132, upn: 2, vox: 52, mayoria: 176 },
   resumen:
     "El rey ha propuesto a Alberto Núñez Feijóo como candidato a presidente. El debate de investidura será el 12 y el 13 de enero de 2027. PP, UPN y Vox suman 186 de 350 diputados y los tres han dicho que votarán a favor. El programa común sigue sin cerrar y Vox no ha decidido si entrará en el Gobierno.",
@@ -94,6 +94,11 @@ export const NEGOCIACION = {
       texto: "El Supremo rechaza el recurso de Vox y da por válidos los resultados de Melilla. No habrá que repetir las elecciones y el escaño sigue siendo del PSOE. Contra la sentencia no cabe recurso, aunque Vox puede pedir amparo al Constitucional.",
       fuente: { titulo: "El Supremo valida los resultados en Melilla (Infobae)", url: "https://www.infobae.com/espana/2026/12/29/el-supremo-aprueba-los-resultados-del-29-n-en-melilla-y-rechaza-el-recurso-de-vox-que-reclamaba-la-repeticion-electoral/" },
     },
+    {
+      fecha: "2026-12-31",
+      texto: "Feijóo escribe a los grupos del Congreso para reunirse con ellos a partir del 7 de enero. El PP deja fuera a EH Bildu.",
+      fuente: { titulo: "Feijóo abre una ronda para la investidura (El Plural)", url: "https://www.elplural.com/politica/espana/feijoo-abre-ronda-investidura-partir-7-enero-deja-fuera-bildu_808625102" },
+    },
   ],
 
   segunPrensa: [
@@ -178,7 +183,7 @@ export const NEGOCIACION = {
 
   calendario: [
     { fecha: "2027-01-04", texto: "Acaba el plazo para registrar los grupos del Congreso, a las 18:00." },
-    { fecha: "2027-01-07", texto: "La Mesa del Congreso prevé revisar los grupos." },
+    { fecha: "2027-01-07", texto: "La Mesa del Congreso prevé revisar los grupos. Feijóo empieza sus reuniones con ellos." },
     { fecha: "2027-01-12", texto: "Empieza el debate de investidura a las 12:00. Feijóo presenta su programa y por la tarde hablan los grupos." },
     { fecha: "2027-01-13", texto: "Primera votación, prevista hacia el mediodía. Hacen falta 176 síes." },
     { fecha: "2027-01-15", texto: "Segunda votación, solo si no se llega a 176 en la primera. Basta con más síes que noes." },

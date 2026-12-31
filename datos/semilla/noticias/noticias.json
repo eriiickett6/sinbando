@@ -1,6 +1,88 @@
 [
  {
   "tipo": "prensa",
+  "estado": "pendiente",
+  "motivoRevision": "Fuente de prensa: la aprueba el editor",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-12-31-feijoo-ronda-contactos-7-de-enero",
+  "titulo": "Feijóo verá a los grupos desde el 7 de enero, sin EH Bildu",
+  "entradilla": "El candidato ha enviado una carta a los grupos del Congreso antes del debate de investidura del 12 y el 13 de enero.",
+  "parrafos": [
+   "Alberto Núñez Feijóo empezará el 7 de enero las reuniones con los grupos del Congreso, según fuentes del PP. El equipo del partido en la Cámara acordará el día con cada uno.",
+   "El PP deja fuera a EH Bildu, que tiene siete diputados, porque sostiene que no ha condenado el terrorismo. El portavoz de EH Bildu Oskar Matute respondió con ironía que es un «orgullo» quedar fuera.",
+   "ERC, Junts, BNG y Adelante Andalucía no fueron a las consultas del rey y tienen que decidir si se reúnen con el candidato. PP, Vox y UPN suman 186 diputados, por encima de los 176 necesarios."
+  ],
+  "partidos": [
+   "pp",
+   "erc",
+   "junts"
+  ],
+  "creada": "2026-12-31T12:50:06Z",
+  "publicada": "2026-12-31T12:50:06Z",
+  "relacionado": [
+   {
+    "texto": "Fecha, hora y voto de cada partido",
+    "ruta": "/investidura-feijoo"
+   },
+   {
+    "texto": "Todo lo que se sabe del pacto",
+    "ruta": "/negociacion"
+   }
+  ],
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "ElNacional.cat",
+    "titulo": "Feijóo comenzará la ronda de contactos con los grupos el 7 de enero, sin EH Bildu",
+    "url": "https://www.elnacional.cat/es/politica/feijoo-comenzara-ronda-contactos-con-grupos-7-enero-sin-bildu_1746966_102.html"
+   },
+   {
+    "medio": "El Plural",
+    "titulo": "Feijóo abre una ronda para la investidura a partir del 7 de enero y deja fuera a Bildu",
+    "url": "https://www.elplural.com/politica/espana/feijoo-abre-ronda-investidura-partir-7-enero-deja-fuera-bildu_808625102"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "pendiente",
+  "motivoRevision": "Fuente de prensa: la aprueba el editor",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-12-31-presupuestos-prorrogados-2027",
+  "titulo": "España empieza 2027 con los Presupuestos de 2023 prorrogados",
+  "entradilla": "Es la cuarta prórroga seguida de las mismas cuentas. El Gobierno en funciones ya aprobó cómo se aplicará.",
+  "parrafos": [
+   "El 1 de enero se prorrogan otra vez los Presupuestos Generales del Estado de 2023. No se aprobaron cuentas nuevas para 2024, 2025 ni 2026, y tampoco las hay para 2027.",
+   "La prórroga es automática. El artículo 134 de la Constitución dice que, si no hay una ley nueva el primer día del año, siguen en vigor las cuentas anteriores.",
+   "El Consejo de Ministros en funciones aprobó los criterios para aplicarla el 21 de diciembre. Si es investido, Feijóo prevé presentar en primavera unos Presupuestos para 2027."
+  ],
+  "partidos": [
+   "psoe",
+   "pp"
+  ],
+  "creada": "2026-12-31T12:50:06Z",
+  "publicada": "2026-12-31T12:50:06Z",
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "eldiariocantabria",
+    "titulo": "España entrará en 2027 con los Presupuestos prorrogados por cuarta vez consecutiva",
+    "url": "https://eldiariocantabria.publico.es/espanha/espana-entrara-2027-presupuestos-prorrogados-cuarta-vez-consecutiva-espera-cuentas-que-pueda-aprobar-nuevo-gobierno/20261230130211203971.html"
+   },
+   {
+    "medio": "Diario Sabemos",
+    "titulo": "El Gobierno en funciones prorroga los presupuestos de 2023 a 2027",
+    "url": "https://diariosabemos.com/nacional/el-gobierno-en-funciones-prorroga-los-presupuestos-de-2023-a-2027_520569_102.html"
+   },
+   {
+    "medio": "Demócrata",
+    "titulo": "Acuerdos del Consejo de Ministros del 21 de diciembre",
+    "url": "https://www.democrata.es/actualidad/consejo-ministros-21-diciembre-2026/"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
   "estado": "publicada",
   "modelo": "claude-opus-5-6",
   "slug": "2026-12-30-supremo-archiva-denuncia-sanchez-amnistia",
