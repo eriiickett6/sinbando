@@ -44,9 +44,8 @@
   ]
  },
  {
-  "tipo": "prensa",
-  "estado": "pendiente",
-  "motivoRevision": "Fuente de prensa: la aprueba el editor",
+  "tipo": "oficial",
+  "estado": "publicada",
   "modelo": "claude-opus-5-6",
   "slug": "2026-12-31-presupuestos-prorrogados-2027",
   "titulo": "España empieza 2027 con los Presupuestos de 2023 prorrogados",
@@ -54,16 +53,20 @@
   "parrafos": [
    "El 1 de enero se prorrogan otra vez los Presupuestos Generales del Estado de 2023. No se aprobaron cuentas nuevas para 2024, 2025 ni 2026, y tampoco las hay para 2027.",
    "La prórroga es automática. El artículo 134 de la Constitución dice que, si no hay una ley nueva el primer día del año, siguen en vigor las cuentas anteriores.",
-   "El Consejo de Ministros en funciones aprobó los criterios para aplicarla el 21 de diciembre. Si es investido, Feijóo prevé presentar en primavera unos Presupuestos para 2027."
+   "El Consejo de Ministros en funciones aprobó los criterios para aplicarla el 21 de diciembre. Uno de ellos elimina los créditos iniciales ligados al Plan de Recuperación, porque ya ha terminado su plazo."
   ],
   "partidos": [
-   "psoe",
-   "pp"
+   "psoe"
   ],
   "creada": "2026-12-31T12:50:06Z",
-  "publicada": "2026-12-31T12:50:06Z",
+  "publicada": "2026-12-31T13:54:27Z",
   "importancia": 3,
   "fuentes": [
+   {
+    "medio": "La Moncloa",
+    "titulo": "Referencia del Consejo de Ministros del 21 de diciembre de 2026",
+    "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261221-referencia-rueda-de-prensa-ministros.aspx"
+   },
    {
     "medio": "eldiariocantabria",
     "titulo": "España entrará en 2027 con los Presupuestos prorrogados por cuarta vez consecutiva",
@@ -73,11 +76,6 @@
     "medio": "Diario Sabemos",
     "titulo": "El Gobierno en funciones prorroga los presupuestos de 2023 a 2027",
     "url": "https://diariosabemos.com/nacional/el-gobierno-en-funciones-prorroga-los-presupuestos-de-2023-a-2027_520569_102.html"
-   },
-   {
-    "medio": "Demócrata",
-    "titulo": "Acuerdos del Consejo de Ministros del 21 de diciembre",
-    "url": "https://www.democrata.es/actualidad/consejo-ministros-21-diciembre-2026/"
    }
   ]
  },
@@ -634,6 +632,43 @@
    {
     "texto": "Ver los 350 diputados",
     "ruta": "/congreso"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2026-12-21-indulto-parcial-garcia-ortiz",
+  "titulo": "El Gobierno da un indulto parcial al ex fiscal general García Ortiz",
+  "entradilla": "La inhabilitación para ser fiscal general baja de dos años a un mes. La multa se mantiene.",
+  "parrafos": [
+   "El Supremo condenó a Álvaro García Ortiz el 9 de diciembre de 2025 por revelar datos reservados. Le impuso una multa de 12 meses, a 20 euros al día, y dos años de inhabilitación para el cargo de fiscal general del Estado.",
+   "El Consejo de Ministros en funciones aprobó el indulto el 21 de diciembre y el BOE lo publicó al día siguiente. El decreto alega razones de justicia y equidad. El Supremo había informado en contra porque no veía motivos para concederlo.",
+   "El colectivo Manos Limpias ha recurrido el indulto ante el Supremo."
+  ],
+  "partidos": [
+   "psoe"
+  ],
+  "creada": "2026-12-31T13:54:27Z",
+  "publicada": "2026-12-31T13:54:27Z",
+  "hecho": "2026-12-21",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "BOE",
+    "titulo": "Real Decreto 1146/2026, de 21 de diciembre, por el que se indulta a don Álvaro García Ortiz",
+    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26887"
+   },
+   {
+    "medio": "Poder Judicial",
+    "titulo": "El Supremo informa en contra del indulto a García Ortiz",
+    "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Tribunal-Supremo/Oficina-de-Comunicacion/Notas-de-prensa/El-Tribunal-Supremo-informa-desfavorablemente-al-indulto-del-exfiscal-general-del-Estado-Alvaro-Garcia-Ortiz-al-no-apreciar-razones-de-justicia--equidad-o-utilidad-publica"
+   },
+   {
+    "medio": "Confilegal",
+    "titulo": "Balance judicial de 2026",
+    "url": "https://confilegal.com/20261231-balance-judicial-espana-2026-principales-hitos/"
    }
   ]
  },
