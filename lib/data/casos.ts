@@ -519,7 +519,8 @@ export const CASOS: Caso[] = [
       "No se probó que en la dirección del Canal conocieran los vínculos familiares ocultos de Tecnoconcret.",
       "El tribunal ve maniobras aparentemente ilícitas para ocultar esa identidad ante el Canal, pero no el delito del que se acusaba.",
     ],
-    pendiente: ["Si las acusaciones recurren la absolución ante la Sala de Apelación de la Audiencia Nacional.", "Las otras piezas de Lezo que afectan a González."],
+    pendiente: ["Si las acusaciones recurren la absolución ante la Sala de Apelación de la Audiencia Nacional.", "El juicio por la compra de la empresa brasileña Emissao, previsto para el 12 de enero de 2027. González está acusado.",
+      "El juicio por el tren de Móstoles a Navalcarnero, previsto para junio de 2027."],
     personas: [
       { nombre: "Ignacio González", papel: "Expresidente de la Comunidad de Madrid (PP)", estado: "absuelto", detalle: "Absuelto en esta pieza. La Fiscalía pedía 5 años." },
       { nombre: "Ildefonso de Miguel", papel: "Exdirector gerente del Canal de Isabel II", estado: "absuelto", detalle: "Absuelto en la misma sentencia." },
@@ -529,6 +530,7 @@ export const CASOS: Caso[] = [
       { fecha: "2026-10-13", texto: "Empieza el juicio por el campo de golf en la Audiencia Nacional." },
       { fecha: "2026-11-05", texto: "El juicio queda visto para sentencia." },
       { fecha: "2026-12-23", texto: "Se conoce la sentencia: la Audiencia Nacional absuelve a los cinco acusados." },
+      { fecha: "2027-01-12", texto: "Fecha prevista para empezar el juicio de otra pieza, la compra de la empresa brasileña Emissao por el Canal." },
     ],
     defensa: "González declaró que nunca intervino en ningún contrato del Canal y desvinculó a su familia de la empresa adjudicataria. Esperanza Aguirre declaró como testigo que la idea del campo de golf fue suya.",
     fuentes: [
@@ -536,8 +538,10 @@ export const CASOS: Caso[] = [
       { titulo: "La prueba «engendra dudas y no certezas» (Estrella Digital)", url: "https://estrelladigital.es/espana/tribunales/audiencia-nacional-absuelve-ignacio-gonzalez-caso-lezo-campo-golf-canal-isabel-ii/20261224061500455629.html", tipo: "prensa" },
       { titulo: "Ignacio González se sienta en el banquillo por el campo de golf (elDiario.es)", url: "https://www.eldiario.es/1_cf2643", tipo: "prensa" },
       { titulo: "La fiscal pide una sentencia ejemplar para Ignacio González (Diario de León)", url: "https://www.diariodeleon.es/nacional/261105/2102292/fiscal-pide-sentencia-expresidente-comunidad-madrid-ignacio-gonzalez-sea-ejemplar-corrupcion.html", tipo: "prensa" },
+      { titulo: "Las causas pendientes de 2027 (El Plural)", url: "https://www.elplural.com/sociedad/tribunales/causas-pendientes-2027-seguira-anclado-guerra-lawfare_808406102", tipo: "prensa" },
+      { titulo: "El caso Lezo llega a juicio diez años después (El Constitucional)", url: "https://www.elconstitucional.es/es/nacional/tribunales/caso-lezo-llega-juicio-diez-anos-despues-por-presunto-sobreprecio-hasta-29-millones-en-compra-inassa-durante-etapa-gallardon_7683_102.html", tipo: "prensa" },
     ],
-    actualizado: "2026-12-25",
+    actualizado: "2027-01-01",
   },
   {
     slug: "erial-zaplana",

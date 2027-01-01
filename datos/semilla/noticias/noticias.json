@@ -1,5 +1,85 @@
 [
  {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
+  "slug": "2027-01-01-suben-las-pensiones",
+  "titulo": "Las pensiones contributivas suben un 3,5 % en 2027",
+  "entradilla": "Las mínimas suben un 8,8 % con carácter general. El Congreso ya dio el visto bueno al decreto en diciembre.",
+  "parrafos": [
+   "Las pensiones contributivas y las de clases pasivas suben un 3,5 % desde el 1 de enero. El porcentaje sale del IPC medio entre diciembre de 2025 y noviembre de 2026, como marca la ley.",
+   "Las pensiones mínimas suben un 8,8 % con carácter general y un 14,2 % en algunos casos, como las que tienen cónyuge a cargo. Las no contributivas y el Ingreso Mínimo Vital suben un 14,1 %. La pensión máxima queda en 3.481 euros al mes.",
+   "El Gobierno en funciones aprobó la subida por decreto el 15 de diciembre. La Diputación Permanente del Congreso lo convalidó el día 22 con 63 votos a favor y los 6 de Vox en contra."
+  ],
+  "partidos": [
+   "psoe",
+   "vox"
+  ],
+  "creada": "2027-01-01T12:46:23Z",
+  "publicada": "2027-01-01T12:46:23Z",
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "La Moncloa",
+    "titulo": "Pensiones 2027: subida y revalorización",
+    "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/paginas/2026/171226-revalorizacion-pensiones.aspx"
+   },
+   {
+    "medio": "La Moncloa",
+    "titulo": "El Gobierno aprueba la revalorización de casi 13 millones de pensiones y prestaciones en 2027",
+    "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/paginas/2026/151226-rueda-prensa-ministros.aspx"
+   },
+   {
+    "medio": "Infobae, con agencias",
+    "titulo": "Congreso convalida la subida del 3,5 % de pensiones con el apoyo de todos grupos menos Vox",
+    "url": "https://www.infobae.com/espana/agencias/2026/12/22/congreso-convalida-la-subida-del-35-de-pensiones-con-el-apoyo-de-todos-grupos-menos-vox/"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "pendiente",
+  "motivoRevision": "Fuente de prensa: la aprueba el editor",
+  "modelo": "claude-opus-5-6",
+  "slug": "2027-01-01-ignacio-gonzalez-juicio-emissao",
+  "titulo": "Ignacio González vuelve a juicio el 12 de enero por el caso Lezo",
+  "entradilla": "Se juzga la compra de la empresa brasileña Emissao por el Canal de Isabel II. En diciembre fue absuelto en otra pieza.",
+  "parrafos": [
+   "La Audiencia Nacional tiene previsto empezar el 12 de enero otro juicio del caso Lezo. Ignacio González, expresidente de la Comunidad de Madrid con el PP, está entre los acusados. No hay sentencia sobre estos hechos y se le presume inocente.",
+   "Esta pieza trata de la compra de la empresa brasileña Emissao por el Canal de Isabel II, la empresa pública de aguas de Madrid. Se espera que el juicio acabe en febrero.",
+   "En diciembre, el mismo tribunal absolvió a González y a otros cuatro acusados por los contratos del campo de golf del Canal. Tiene otro juicio previsto para junio, sobre el tren de Móstoles a Navalcarnero."
+  ],
+  "partidos": [
+   "pp"
+  ],
+  "creada": "2027-01-01T12:46:23Z",
+  "publicada": "2027-01-01T12:46:23Z",
+  "relacionado": [
+   {
+    "texto": "La absolución por el campo de golf",
+    "ruta": "/casos/lezo-campo-de-golf"
+   }
+  ],
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "El Plural",
+    "titulo": "Las causas pendientes de un 2027 que seguirá anclado a la guerra por el lawfare",
+    "url": "https://www.elplural.com/sociedad/tribunales/causas-pendientes-2027-seguira-anclado-guerra-lawfare_808406102"
+   },
+   {
+    "medio": "Infobae, con agencias",
+    "titulo": "El 2027 judicial: del futuro de Pedro Sánchez a la incógnita del nuevo fiscal general",
+    "url": "https://www.infobae.com/espana/agencias/2027/01/01/el-2027-judicial-del-futuro-de-pedro-sanchez-a-la-incognita-del-nuevo-fiscal-general/"
+   },
+   {
+    "medio": "El Constitucional",
+    "titulo": "El 'caso Lezo' llega a juicio diez años después",
+    "url": "https://www.elconstitucional.es/es/nacional/tribunales/caso-lezo-llega-juicio-diez-anos-despues-por-presunto-sobreprecio-hasta-29-millones-en-compra-inassa-durante-etapa-gallardon_7683_102.html"
+   }
+  ]
+ },
+ {
   "tipo": "prensa",
   "estado": "pendiente",
   "motivoRevision": "Fuente de prensa: la aprueba el editor",
