@@ -3,6 +3,80 @@
   "tipo": "oficial",
   "estado": "publicada",
   "modelo": "claude-opus-5-6",
+  "slug": "2027-01-01-edad-de-jubilacion-67-anos",
+  "titulo": "La edad ordinaria de jubilación llega a los 67 años",
+  "entradilla": "Quien haya cotizado 38 años y 6 meses o más puede retirarse a los 65. Es el último paso de la subida que empezó en 2013.",
+  "parrafos": [
+   "Desde el 1 de enero, la edad ordinaria de jubilación es de 67 años para quien haya cotizado menos de 38 años y 6 meses. En 2026 era de 66 años y 10 meses.",
+   "Con 38 años y 6 meses cotizados, o más, la edad ordinaria es de 65 años. En 2026 bastaba con 38 años y 3 meses.",
+   "El cambio viene de la Ley 27/2011, que fijó una subida gradual entre 2013 y 2027. El calendario de la Seguridad Social no prevé más aumentos después de este año."
+  ],
+  "partidos": [],
+  "creada": "2027-01-01T19:45:43Z",
+  "publicada": "2027-01-01T19:45:43Z",
+  "relacionado": [
+   {
+    "texto": "Cuánto suben las pensiones en 2027",
+    "ruta": "/noticias/2027-01-01-suben-las-pensiones"
+   }
+  ],
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Seguridad Social",
+    "titulo": "Edad ordinaria de jubilación",
+    "url": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/10963/28393/28396/28472"
+   },
+   {
+    "medio": "BOE",
+    "titulo": "Ley 27/2011, de 1 de agosto, sobre actualización, adecuación y modernización del sistema de Seguridad Social",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-13242"
+   }
+  ]
+ },
+ {
+  "tipo": "prensa",
+  "estado": "pendiente",
+  "motivoRevision": "Fuente de prensa: la aprueba el editor",
+  "modelo": "claude-opus-5-6",
+  "slug": "2027-01-01-subvencion-grupos-del-congreso",
+  "titulo": "PP y Vox quieren reducir la ayuda fija a los grupos del Congreso",
+  "entradilla": "Pasaría de unos 30.000 a unos 15.000 euros al mes por grupo. A cambio, subiría la parte que depende del número de diputados.",
+  "parrafos": [
+   "PP y Vox, que tienen mayoría en la Mesa del Congreso, quieren bajar a cerca de la mitad la ayuda fija que cobra cada grupo parlamentario. La legislatura pasada era de 30.346,72 euros al mes. La Mesa se reúne el 7 de enero y tiene previsto tratar las subvenciones.",
+   "Los grupos reciben también una cantidad por diputado, que era de 1.746,16 euros al mes. El PP propone subirla, lo que favorece a los grupos con más escaños.",
+   "El PP dice que busca ahorrar y que los derechos de los diputados no cambian. Algunos grupos minoritarios se quejaron de la medida al rey durante la ronda de consultas."
+  ],
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "creada": "2027-01-01T19:45:43Z",
+  "publicada": "2027-01-01T19:45:43Z",
+  "relacionado": [
+   {
+    "texto": "Los diez grupos del nuevo Congreso",
+    "ruta": "/noticias/2026-12-22-diez-grupos-en-el-congreso"
+   }
+  ],
+  "importancia": 3,
+  "fuentes": [
+   {
+    "medio": "Infobae, con Europa Press",
+    "titulo": "El Congreso ultima detalles organizativos antes de la investidura constituyendo los grupos y el reparto de escaños",
+    "url": "https://www.infobae.com/espana/agencias/2027/01/01/el-congreso-ultima-detalles-organizativos-antes-de-la-investidura-constituyendo-los-grupos-y-el-reparto-de-escanos/"
+   },
+   {
+    "medio": "Estrella Digital",
+    "titulo": "PP y Vox quieren recortar 182.000 euros al año de la ayuda fija de cada grupo",
+    "url": "https://www.estrelladigital.es/espana/pp-vox-recorte-mitad-subvencion-fija-grupos-parlamentarios-congreso-mesa-7-enero/20261225114454455668.html"
+   }
+  ]
+ },
+ {
+  "tipo": "oficial",
+  "estado": "publicada",
+  "modelo": "claude-opus-5-6",
   "slug": "2027-01-01-suben-las-pensiones",
   "titulo": "Las pensiones contributivas suben un 3,5 % en 2027",
   "entradilla": "Las mínimas suben un 8,8 % con carácter general. El Congreso ya dio el visto bueno al decreto en diciembre.",
