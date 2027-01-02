@@ -1,5 +1,53 @@
 [
  {
+  "tipo": "prensa",
+  "estado": "pendiente",
+  "motivoRevision": "Fuente de prensa: la aprueba el editor",
+  "modelo": "claude-opus-5-6",
+  "slug": "2027-01-02-vox-pide-garantias-al-pp",
+  "titulo": "Vox pide garantías al PP antes de decidir si entra en el Gobierno",
+  "entradilla": "Fuentes de Vox proponen un comité que resuelva los desacuerdos. El PP quiere que se comprometa a aprobar cinco Presupuestos.",
+  "parrafos": [
+   "PP y Vox siguen sin cerrar su programa común a diez días del debate de investidura. Vox tampoco ha decidido si tendrá ministros. Abascal dijo el 29 de diciembre, después de ver al rey, que quiere garantías de que haya un solo Gobierno y no dos.",
+   "Fuentes de Vox citadas por la prensa temen que sus ministros queden arrinconados. Ven conveniente crear un comité de arbitraje que trate las discrepancias y vigile que se cumpla el acuerdo, también si el partido se queda fuera del Gobierno.",
+   "El PP pide a Vox que se comprometa ya a aprobar cinco Presupuestos. Fuentes de Vox responden que no pueden apoyar por adelantado unas cuentas que no conocen, aunque no descartan algún gesto en el pacto. Feijóo mantiene que prefiere una coalición."
+  ],
+  "partidos": [
+   "pp",
+   "vox"
+  ],
+  "creada": "2027-01-02T12:50:55Z",
+  "publicada": "2027-01-02T12:50:55Z",
+  "relacionado": [
+   {
+    "texto": "Todo lo que se sabe del pacto",
+    "ruta": "/negociacion"
+   },
+   {
+    "texto": "La investidura de Feijóo",
+    "ruta": "/investidura-feijoo"
+   }
+  ],
+  "importancia": 4,
+  "fuentes": [
+   {
+    "medio": "Infobae, con Europa Press",
+    "titulo": "Feijóo y Abascal afrontan la recta final de su negociación mientras Vox pide garantías por temor a perder peso político",
+    "url": "https://www.infobae.com/espana/agencias/2027/01/02/feijoo-y-abascal-afrontan-la-recta-final-de-su-negociacion-mientras-vox-pide-garantias-por-temor-a-perder-peso-politico/"
+   },
+   {
+    "medio": "Demócrata",
+    "titulo": "PP y Vox negocian garantías antes de la investidura",
+    "url": "https://www.democrata.es/politica/feijoo-y-abascal-encaran-el-tramo-final-de-la-negociacion-con-vox-pendiente-de-garantias/"
+   },
+   {
+    "medio": "El Independiente",
+    "titulo": "Un mes de negociación entre PP y Vox: programa a medio gas, fuera de fechas y sin arquitectura de Gobierno",
+    "url": "https://www.elindependiente.com/espana/2027/01/02/pp-vox-mes-negociacion-programa-mitad-fuera-fechas-sin-arquitectura-gobierno/"
+   }
+  ]
+ },
+ {
   "tipo": "oficial",
   "estado": "publicada",
   "modelo": "claude-opus-5-6",

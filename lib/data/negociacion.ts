@@ -3,7 +3,7 @@
 export type Fuente = { titulo: string; url: string };
 
 export const NEGOCIACION = {
-  revisado: "2026-12-31",
+  revisado: "2027-01-02",
   escanos: { pp: 132, upn: 2, vox: 52, mayoria: 176 },
   resumen:
     "El rey ha propuesto a Alberto Núñez Feijóo como candidato a presidente. El debate de investidura será el 12 y el 13 de enero de 2027. PP, UPN y Vox suman 186 de 350 diputados y los tres han dicho que votarán a favor. El programa común sigue sin cerrar y Vox no ha decidido si entrará en el Gobierno.",
@@ -102,6 +102,10 @@ export const NEGOCIACION = {
   ],
 
   segunPrensa: [
+    {
+      texto: "Fuentes de Vox piden garantías para no perder peso si entran en el Gobierno y ven conveniente un comité de arbitraje que trate los desacuerdos. El PP quiere que Vox se comprometa a aprobar cinco Presupuestos. Vox no quiere apoyarlos por adelantado.",
+      fuente: { titulo: "Recta final de la negociación (Infobae, con Europa Press, 2 de enero)", url: "https://www.infobae.com/espana/agencias/2027/01/02/feijoo-y-abascal-afrontan-la-recta-final-de-su-negociacion-mientras-vox-pide-garantias-por-temor-a-perder-peso-politico/" },
+    },
     {
       texto: "Los puntos que más cuestan son tres: la «remigración», la «prioridad nacional» y la política exterior. El programa incluiría aprobar los Presupuestos cada año. Vox prevé decir en la primera quincena de enero si entra en el Gobierno.",
       fuente: { titulo: "PP y Vox alargan los plazos (Infobae, con agencias)", url: "https://www.infobae.com/espana/agencias/2026/12/26/pp-y-vox-alargan-los-plazos-para-su-pacto-programatico-mientras-abascal-mantiene-la-incognita-de-si-gobernara-con-feijoo/" },
